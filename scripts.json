@@ -157,6 +157,55 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "license_checked_utc": "2026-11-25T18:30:12Z"
    }
+  },
+  {
+   "id": "sc-05-dslr-workshop",
+   "type": "showcase",
+   "file": "videos/showcase/sc-05-dslr-workshop.mp4",
+   "caption": "One 20-minute episode, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Stephen Zeller Photography, CC BY. framerelay.app",
+   "yt_title": "One long episode, 3 ready-to-post clips #shorts",
+   "source": {
+    "page": "https://archive.org/details/Episode12-TheDSLRWorkshop",
+    "title": "Episode 12 - The DSLR Workshop",
+    "credited_as": "Stephen Zeller Photography",
+    "license": "CC BY 3.0",
+    "license_url": "http://creativecommons.org/licenses/by/3.0/",
+    "license_checked_utc": "2026-11-29T20:33:33Z"
+   },
+   "hold": true,
+   "note": "Speaker's T-shirt shows a Monterey Bay Aquarium logo; recommend skipping."
+  },
+  {
+   "id": "sc-06-cantor-radio",
+   "type": "showcase",
+   "file": "videos/showcase/sc-06-cantor-radio.mp4",
+   "caption": "One 2-hour interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Yiddish Book Center's Wexler Oral History Project, CC BY. framerelay.app",
+   "yt_title": "One long interview, 3 ready-to-post clips #shorts",
+   "source": {
+    "page": "https://archive.org/details/BenzionMiller13june2012YiddishBookCenter",
+    "title": "Benzion Miller 13June2012 Yiddish Book Center",
+    "credited_as": "Yiddish Book Center's Wexler Oral History Project",
+    "license": "CC BY 3.0",
+    "license_url": "http://creativecommons.org/licenses/by/3.0/",
+    "license_checked_utc": "2026-11-29T21:04:27Z"
+   },
+   "hold": true
+  },
+  {
+   "id": "sc-07-cantor-favorites",
+   "type": "showcase",
+   "file": "videos/showcase/sc-07-cantor-favorites.mp4",
+   "caption": "One 2-hour interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Yiddish Book Center's Wexler Oral History Project, CC BY. framerelay.app",
+   "yt_title": "One long interview, 3 ready-to-post clips #shorts",
+   "source": {
+    "page": "https://archive.org/details/BenzionMiller13june2012YiddishBookCenter",
+    "title": "Benzion Miller 13June2012 Yiddish Book Center",
+    "credited_as": "Yiddish Book Center's Wexler Oral History Project",
+    "license": "CC BY 3.0",
+    "license_url": "http://creativecommons.org/licenses/by/3.0/",
+    "license_checked_utc": "2026-11-29T21:06:59Z"
+   },
+   "hold": true
   }
  ],
  "hashtags": "#podcasting #youtubeshorts #contentcreator #repurposing"
