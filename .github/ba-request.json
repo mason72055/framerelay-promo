@@ -1,3 +1,5 @@
-{"mode": "find", "min_minutes": 15, "max": 40, "rows": 50,
- "ia_queries": ["creator:\"Princeton University Art Museum\"", "creator:(Yiddish Book Center*)", "title:\"DSLR Workshop\"",
-                "collection:yiddishbookcenter", "creator:(stephenzellerphotography*) OR uploader:(stephenzeller*)"]}
+{"mode": "inspect", "transcribe_from_minute": 3, "transcribe_minutes": 30,
+ "frames_at": [300, 600, 900, 1200, 1500, 1800, 2100],
+ "sources": ["ia:zo_013_An_Art_Historical_Tasting__Food_and_Drink_in_Italian_Renaissance_and_Baroque_Art", "ia:zo_103_Guided_Listening__Medieval_Music_and_Art",
+             "ia:zo_102_Lecture___Being_There__Listening_in_on_Maya_Glyphic_Writing", "ia:zo_112",
+             "ia:Episode12-TheDSLRWorkshop", "ia:BenzionMiller13june2012YiddishBookCenter"]}
