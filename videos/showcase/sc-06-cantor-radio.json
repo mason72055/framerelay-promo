@@ -2,10 +2,10 @@
  "name": "sc-06-cantor-radio",
  "style": "showcase",
  "file": "videos/showcase/sc-06-cantor-radio.mp4",
- "seconds": 30.4,
+ "seconds": 22.2,
  "caption": "One 2-hour interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Yiddish Book Center's Wexler Oral History Project, CC BY. framerelay.app",
  "yt_title": "One long interview, 3 ready-to-post clips #shorts",
- "captions_text": "And when I wasn't in school, I was glued to that radio. And I used to pick up songs after hearing it once. So when I heard a song once, I had it. Whether it was a melody, an Israeli tune, or it was a Yiddish song, or it was cantorial music, I just picked it up like that.",
+ "captions_text": "And when I wasn't in school, I was glued to that radio. And I used to pick up songs after hearing it once. So when I heard a song once, I had it.",
  "cutaways_in_clip": [],
  "moments": [
   {
@@ -33,9 +33,9 @@
   "license": "CC BY 3.0",
   "license_url": "http://creativecommons.org/licenses/by/3.0/",
   "credited_as": "Yiddish Book Center's Wexler Oral History Project",
-  "license_checked_utc": "2026-11-29T20:36:18Z",
+  "license_checked_utc": "2026-11-29T20:43:26Z",
   "featured_clip_start": 204.03,
-  "featured_clip_end": 226.48,
+  "featured_clip_end": 218.24,
   "crop_x": 0.57
  },
  "words": [
@@ -203,136 +203,6 @@
    "w": "it.",
    "s": 13.57,
    "e": 13.97
-  },
-  {
-   "w": "Whether",
-   "s": 14.23,
-   "e": 14.47
-  },
-  {
-   "w": "it",
-   "s": 14.47,
-   "e": 14.57
-  },
-  {
-   "w": "was",
-   "s": 14.57,
-   "e": 14.73
-  },
-  {
-   "w": "a",
-   "s": 14.73,
-   "e": 14.870000000000001
-  },
-  {
-   "w": "melody,",
-   "s": 14.870000000000001,
-   "e": 15.17
-  },
-  {
-   "w": "an",
-   "s": 15.950000000000001,
-   "e": 16.049999999999997
-  },
-  {
-   "w": "Israeli",
-   "s": 16.049999999999997,
-   "e": 16.349999999999998
-  },
-  {
-   "w": "tune,",
-   "s": 16.349999999999998,
-   "e": 16.75
-  },
-  {
-   "w": "or",
-   "s": 17.29,
-   "e": 17.59
-  },
-  {
-   "w": "it",
-   "s": 17.59,
-   "e": 17.709999999999997
-  },
-  {
-   "w": "was",
-   "s": 17.709999999999997,
-   "e": 17.849999999999998
-  },
-  {
-   "w": "a",
-   "s": 17.849999999999998,
-   "e": 17.99
-  },
-  {
-   "w": "Yiddish",
-   "s": 17.99,
-   "e": 18.23
-  },
-  {
-   "w": "song,",
-   "s": 18.23,
-   "e": 18.59
-  },
-  {
-   "w": "or",
-   "s": 19.13,
-   "e": 19.41
-  },
-  {
-   "w": "it",
-   "s": 19.41,
-   "e": 19.57
-  },
-  {
-   "w": "was",
-   "s": 19.57,
-   "e": 19.77
-  },
-  {
-   "w": "cantorial",
-   "s": 19.77,
-   "e": 20.33
-  },
-  {
-   "w": "music,",
-   "s": 20.33,
-   "e": 20.73
-  },
-  {
-   "w": "I",
-   "s": 20.99,
-   "e": 21.169999999999998
-  },
-  {
-   "w": "just",
-   "s": 21.169999999999998,
-   "e": 21.33
-  },
-  {
-   "w": "picked",
-   "s": 21.33,
-   "e": 21.529999999999998
-  },
-  {
-   "w": "it",
-   "s": 21.529999999999998,
-   "e": 21.689999999999998
-  },
-  {
-   "w": "up",
-   "s": 21.689999999999998,
-   "e": 21.89
-  },
-  {
-   "w": "like",
-   "s": 21.89,
-   "e": 22.189999999999998
-  },
-  {
-   "w": "that.",
-   "s": 22.189999999999998,
-   "e": 22.45
   }
  ]
 }
