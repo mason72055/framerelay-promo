@@ -1,0 +1,303 @@
+{
+ "name": "sc-07-cantor-favorites",
+ "style": "showcase",
+ "file": "videos/showcase/sc-07-cantor-favorites.mp4",
+ "seconds": 30.7,
+ "caption": "One 2-hour interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Yiddish Book Center's Wexler Oral History Project, CC BY. framerelay.app",
+ "yt_title": "One long interview, 3 ready-to-post clips #shorts",
+ "captions_text": "I look at it as, let's say, food. Is there a favorite food? There is no favorite food. Today you like this, tomorrow you like this, and if you like steak, doesn't mean you can't like chocolate. If you like chocolate, doesn't mean you can't like fruits. So, all singers inspired me.",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 270.4,
+   "label": "Quotable",
+   "hook": "Favorite singer? \"Is there a favorite food?\""
+  },
+  {
+   "at": 410.0,
+   "label": "Big idea",
+   "hook": "Why he never sings it the same way twice"
+  },
+  {
+   "at": 882.0,
+   "label": "Milestone",
+   "hook": "47 years as a cantor"
+  }
+ ],
+ "source": {
+  "spec": "ia:BenzionMiller13june2012YiddishBookCenter/FI312-Ben Zion Miller-Full Interview-corrected.mp4",
+  "page": "https://archive.org/details/BenzionMiller13june2012YiddishBookCenter",
+  "media": "https://archive.org/download/BenzionMiller13june2012YiddishBookCenter/FI312-Ben%20Zion%20Miller-Full%20Interview-corrected.mp4",
+  "title": "Benzion Miller 13June2012 Yiddish Book Center",
+  "creator": "Yiddish Book Center (Emily)",
+  "license": "CC BY 3.0",
+  "license_url": "http://creativecommons.org/licenses/by/3.0/",
+  "credited_as": "Yiddish Book Center's Wexler Oral History Project",
+  "license_checked_utc": "2026-11-29T20:38:55Z",
+  "featured_clip_start": 270.38,
+  "featured_clip_end": 293.07,
+  "crop_x": 0.57
+ },
+ "words": [
+  {
+   "w": "I",
+   "s": 0.0,
+   "e": 1.4800000000000004
+  },
+  {
+   "w": "look",
+   "s": 1.4800000000000004,
+   "e": 1.6799999999999997
+  },
+  {
+   "w": "at",
+   "s": 1.6799999999999997,
+   "e": 1.88
+  },
+  {
+   "w": "it",
+   "s": 1.88,
+   "e": 2.0600000000000005
+  },
+  {
+   "w": "as,",
+   "s": 2.0600000000000005,
+   "e": 2.4800000000000004
+  },
+  {
+   "w": "let's",
+   "s": 2.7199999999999998,
+   "e": 3.7
+  },
+  {
+   "w": "say,",
+   "s": 3.7,
+   "e": 3.8600000000000003
+  },
+  {
+   "w": "food.",
+   "s": 3.9799999999999995,
+   "e": 4.159999999999999
+  },
+  {
+   "w": "Is",
+   "s": 5.7,
+   "e": 5.8999999999999995
+  },
+  {
+   "w": "there",
+   "s": 5.8999999999999995,
+   "e": 6.04
+  },
+  {
+   "w": "a",
+   "s": 6.04,
+   "e": 6.2
+  },
+  {
+   "w": "favorite",
+   "s": 6.2,
+   "e": 6.44
+  },
+  {
+   "w": "food?",
+   "s": 6.44,
+   "e": 6.86
+  },
+  {
+   "w": "There",
+   "s": 7.8,
+   "e": 7.9799999999999995
+  },
+  {
+   "w": "is",
+   "s": 7.9799999999999995,
+   "e": 8.100000000000001
+  },
+  {
+   "w": "no",
+   "s": 8.100000000000001,
+   "e": 8.239999999999998
+  },
+  {
+   "w": "favorite",
+   "s": 8.239999999999998,
+   "e": 8.52
+  },
+  {
+   "w": "food.",
+   "s": 8.52,
+   "e": 8.96
+  },
+  {
+   "w": "Today",
+   "s": 10.54,
+   "e": 10.580000000000002
+  },
+  {
+   "w": "you",
+   "s": 10.580000000000002,
+   "e": 10.739999999999998
+  },
+  {
+   "w": "like",
+   "s": 10.739999999999998,
+   "e": 10.879999999999999
+  },
+  {
+   "w": "this,",
+   "s": 10.879999999999999,
+   "e": 11.239999999999998
+  },
+  {
+   "w": "tomorrow",
+   "s": 11.54,
+   "e": 11.7
+  },
+  {
+   "w": "you",
+   "s": 11.7,
+   "e": 11.84
+  },
+  {
+   "w": "like",
+   "s": 11.84,
+   "e": 12.0
+  },
+  {
+   "w": "this,",
+   "s": 12.0,
+   "e": 12.34
+  },
+  {
+   "w": "and",
+   "s": 12.440000000000001,
+   "e": 12.7
+  },
+  {
+   "w": "if",
+   "s": 12.7,
+   "e": 12.82
+  },
+  {
+   "w": "you",
+   "s": 12.82,
+   "e": 12.920000000000002
+  },
+  {
+   "w": "like",
+   "s": 12.920000000000002,
+   "e": 13.120000000000001
+  },
+  {
+   "w": "steak,",
+   "s": 13.120000000000001,
+   "e": 13.600000000000001
+  },
+  {
+   "w": "doesn't",
+   "s": 13.82,
+   "e": 13.900000000000002
+  },
+  {
+   "w": "mean",
+   "s": 13.900000000000002,
+   "e": 14.02
+  },
+  {
+   "w": "you",
+   "s": 14.02,
+   "e": 14.14
+  },
+  {
+   "w": "can't",
+   "s": 14.14,
+   "e": 14.34
+  },
+  {
+   "w": "like",
+   "s": 14.34,
+   "e": 14.440000000000001
+  },
+  {
+   "w": "chocolate.",
+   "s": 14.440000000000001,
+   "e": 14.84
+  },
+  {
+   "w": "If",
+   "s": 15.780000000000001,
+   "e": 15.940000000000001
+  },
+  {
+   "w": "you",
+   "s": 15.940000000000001,
+   "e": 16.02
+  },
+  {
+   "w": "like",
+   "s": 16.02,
+   "e": 16.16
+  },
+  {
+   "w": "chocolate,",
+   "s": 16.16,
+   "e": 16.400000000000002
+  },
+  {
+   "w": "doesn't",
+   "s": 16.540000000000003,
+   "e": 16.62
+  },
+  {
+   "w": "mean",
+   "s": 16.62,
+   "e": 16.740000000000002
+  },
+  {
+   "w": "you",
+   "s": 16.740000000000002,
+   "e": 16.82
+  },
+  {
+   "w": "can't",
+   "s": 16.82,
+   "e": 17.14
+  },
+  {
+   "w": "like",
+   "s": 17.14,
+   "e": 17.26
+  },
+  {
+   "w": "fruits.",
+   "s": 17.26,
+   "e": 17.580000000000002
+  },
+  {
+   "w": "So,",
+   "s": 18.8,
+   "e": 18.84
+  },
+  {
+   "w": "all",
+   "s": 19.540000000000003,
+   "e": 21.28
+  },
+  {
+   "w": "singers",
+   "s": 21.28,
+   "e": 21.64
+  },
+  {
+   "w": "inspired",
+   "s": 21.64,
+   "e": 22.040000000000003
+  },
+  {
+   "w": "me.",
+   "s": 22.040000000000003,
+   "e": 22.34
+  }
+ ]
+}

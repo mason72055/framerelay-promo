@@ -1,0 +1,208 @@
+{
+ "name": "sc-05-dslr-workshop",
+ "style": "showcase",
+ "file": "videos/showcase/sc-05-dslr-workshop.mp4",
+ "seconds": 18.8,
+ "caption": "One 20-minute episode, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Stephen Zeller Photography, CC BY. framerelay.app",
+ "yt_title": "One long episode, 3 ready-to-post clips #shorts",
+ "captions_text": "cameras don't make pictures people do okay photographers they make pictures the camera is just a tool okay so we use the tool we're effective with the tool we can make great images",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 389.0,
+   "label": "Clear explanation",
+   "hook": "Pixels, explained with buckets of water"
+  },
+  {
+   "at": 847.1,
+   "label": "Useful tip",
+   "hook": "Cameras don't make pictures. People do."
+  },
+  {
+   "at": 924.0,
+   "label": "Quotable",
+   "hook": "Bad photos on a $500 camera? Same on a $5,000 one."
+  }
+ ],
+ "source": {
+  "spec": "ia:Episode12-TheDSLRWorkshop/episode12.mp4",
+  "page": "https://archive.org/details/Episode12-TheDSLRWorkshop",
+  "media": "https://archive.org/download/Episode12-TheDSLRWorkshop/episode12.mp4",
+  "title": "Episode 12 - The DSLR Workshop",
+  "creator": "photos@stephenzellerphotography.com",
+  "license": "CC BY 3.0",
+  "license_url": "http://creativecommons.org/licenses/by/3.0/",
+  "credited_as": "Stephen Zeller Photography",
+  "license_checked_utc": "2026-11-29T20:33:33Z",
+  "featured_clip_start": 847.06,
+  "featured_clip_end": 857.84,
+  "crop_x": 0.25
+ },
+ "words": [
+  {
+   "w": "cameras",
+   "s": 0.0,
+   "e": 1.58
+  },
+  {
+   "w": "don't",
+   "s": 1.58,
+   "e": 1.8800000000000008
+  },
+  {
+   "w": "make",
+   "s": 1.8800000000000008,
+   "e": 2.3200000000000003
+  },
+  {
+   "w": "pictures",
+   "s": 2.3200000000000003,
+   "e": 2.6800000000000006
+  },
+  {
+   "w": "people",
+   "s": 2.6800000000000006,
+   "e": 3.1400000000000006
+  },
+  {
+   "w": "do",
+   "s": 3.1400000000000006,
+   "e": 3.46
+  },
+  {
+   "w": "okay",
+   "s": 3.46,
+   "e": 3.9000000000000004
+  },
+  {
+   "w": "photographers",
+   "s": 3.9000000000000004,
+   "e": 4.44
+  },
+  {
+   "w": "they",
+   "s": 4.44,
+   "e": 4.900000000000001
+  },
+  {
+   "w": "make",
+   "s": 4.900000000000001,
+   "e": 5.1000000000000005
+  },
+  {
+   "w": "pictures",
+   "s": 5.1000000000000005,
+   "e": 5.56
+  },
+  {
+   "w": "the",
+   "s": 5.56,
+   "e": 6.160000000000001
+  },
+  {
+   "w": "camera",
+   "s": 6.160000000000001,
+   "e": 6.36
+  },
+  {
+   "w": "is",
+   "s": 6.36,
+   "e": 6.5200000000000005
+  },
+  {
+   "w": "just",
+   "s": 6.5200000000000005,
+   "e": 6.64
+  },
+  {
+   "w": "a",
+   "s": 6.64,
+   "e": 6.78
+  },
+  {
+   "w": "tool",
+   "s": 6.78,
+   "e": 7.000000000000001
+  },
+  {
+   "w": "okay",
+   "s": 7.000000000000001,
+   "e": 7.840000000000001
+  },
+  {
+   "w": "so",
+   "s": 7.840000000000001,
+   "e": 8.100000000000001
+  },
+  {
+   "w": "we",
+   "s": 8.100000000000001,
+   "e": 8.240000000000002
+  },
+  {
+   "w": "use",
+   "s": 8.240000000000002,
+   "e": 8.400000000000002
+  },
+  {
+   "w": "the",
+   "s": 8.400000000000002,
+   "e": 8.54
+  },
+  {
+   "w": "tool",
+   "s": 8.54,
+   "e": 8.82
+  },
+  {
+   "w": "we're",
+   "s": 8.82,
+   "e": 9.100000000000001
+  },
+  {
+   "w": "effective",
+   "s": 9.100000000000001,
+   "e": 9.36
+  },
+  {
+   "w": "with",
+   "s": 9.36,
+   "e": 9.559999999999999
+  },
+  {
+   "w": "the",
+   "s": 9.559999999999999,
+   "e": 9.68
+  },
+  {
+   "w": "tool",
+   "s": 9.68,
+   "e": 9.879999999999999
+  },
+  {
+   "w": "we",
+   "s": 9.879999999999999,
+   "e": 10.059999999999999
+  },
+  {
+   "w": "can",
+   "s": 10.059999999999999,
+   "e": 10.18
+  },
+  {
+   "w": "make",
+   "s": 10.18,
+   "e": 10.34
+  },
+  {
+   "w": "great",
+   "s": 10.34,
+   "e": 10.52
+  },
+  {
+   "w": "images",
+   "s": 10.52,
+   "e": 10.780000000000001
+  }
+ ]
+}
