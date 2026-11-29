@@ -179,8 +179,9 @@ def find(req):
     OUT.mkdir(parents=True, exist_ok=True); (OUT / "thumbs").mkdir(exist_ok=True)
     min_s = 60 * req.get("min_minutes", 15)
     found, specs = [], []
-    for term in req.get("terms", ["interview", "podcast", "lecture", "talk"]):
-        q = f'mediatype:movies AND (subject:"{term}" OR title:"{term}") AND licenseurl:*'
+    queries = [f'mediatype:movies AND (subject:"{t}" OR title:"{t}") AND licenseurl:*' for t in req.get("terms", [])]
+    queries += [f"mediatype:movies AND ({q}) AND licenseurl:*" for q in req.get("ia_queries", [])]
+    for term, q in zip(req.get("terms", []) + req.get("ia_queries", []), queries):
         url = "https://archive.org/advancedsearch.php?" + urllib.parse.urlencode(
             [("q", q), ("fl[]", "identifier"), ("rows", req.get("rows", 60)), ("output", "json"), ("sort[]", "downloads desc")])
         try:

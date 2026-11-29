@@ -3,6 +3,7 @@ name: Before/after demo (posts nothing)
 # and saves the result in previews/ba/ on the same branch. Never posts, never uses paid tools.
 on:
   push:
+    branches-ignore: [main]          # build on review branches only; merging approved videos never rebuilds them
     paths: [".github/ba-request.json"]
 permissions:
   contents: write
