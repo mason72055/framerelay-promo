@@ -691,7 +691,9 @@ def build_showcase(req):
     total = s["duration"] or probe_duration(s["media"])
     if not s["creator"] and s["license"].startswith("CC BY"):
         raise SystemExit("REFUSED: CC BY needs a named creator to credit")
-    who = s["creator"] or ("Internet Archive" if s["kind"] == "ia" else "Wikimedia Commons")
+    # "credit" names the creator as their own video credits itself, when the archive's creator field is
+    # an email address or a staff name; the archive's field is kept in the record as "creator".
+    who = req.get("credit") or s["creator"] or ("Internet Archive" if s["kind"] == "ia" else "Wikimedia Commons")
     label = f"{who} ({s['license']})"
     kind = req.get("kind", "talk"); cx = float(req.get("crop_x", 0.5))
     ms = sorted(req["moments"], key=lambda m: m["clip_start"]); feat = next(i for i, m in enumerate(ms) if m.get("feature"))
