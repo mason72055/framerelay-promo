@@ -680,6 +680,7 @@ def clip_layers(tmp, hook, n, of, label, badge, top=230):
     pill(d, W // 2, top + 6, f"CLIP {n} OF {of}", (255, 214, 63, 240), (30, 20, 40), 34)
     for i, ln in enumerate(lines):
         shadow_text(d, (W // 2, top + 90 + lh * i), ln, f, TEXT, off=3)
+    d.rectangle([0, 1745, W, 1868], fill=(8, 12, 22, 200))     # keeps the disclaimer readable over any picture
     disclaimer(d); credit(d, label, 1830)
     ov.save(tmp / "clip_ov.png")
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
