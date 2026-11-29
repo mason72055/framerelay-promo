@@ -675,7 +675,7 @@ def clip_layers(tmp, hook, n, of, label, badge, top=230):
     """top: where the hook title sits; move it lower when the speaker's face is high in the frame."""
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     f = font(70); lines = wrap(hook, f, W - 200)[:3]; lh = 84
- bottom = top + 90 + lh * len(lines)
+    bottom = top + 90 + lh * len(lines)
     d.rounded_rectangle([60, top - 40, W - 60, bottom], 36, fill=(8, 12, 22, 165))
     pill(d, W // 2, top + 6, f"CLIP {n} OF {of}", (255, 214, 63, 240), (30, 20, 40), 34)
     for i, ln in enumerate(lines):
