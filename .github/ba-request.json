@@ -1,3 +1,3 @@
-{"mode": "find", "min_minutes": 20, "max": 40, "rows": 40,
- "terms": ["oral history", "author talk", "workshop", "storytelling"],
- "ia_queries": ["creator:\"Yiddish Book Center\"", "uploader:\"Yiddish Book Center\"", "subject:\"Wexler Oral History Project\""]}
+{"mode": "find", "min_minutes": 15, "max": 40, "rows": 50,
+ "ia_queries": ["creator:\"Princeton University Art Museum\"", "creator:(Yiddish Book Center*)", "title:\"DSLR Workshop\"",
+                "collection:yiddishbookcenter", "creator:(stephenzellerphotography*) OR uploader:(stephenzeller*)"]}
