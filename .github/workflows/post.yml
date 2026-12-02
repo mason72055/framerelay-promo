@@ -1,7 +1,7 @@
 name: Schedule next promo video
 on:
   schedule:
-    - cron: "7 15 * * *"   # every day ~9:07 AM Central; post.py schedules the post for 6:37 PM Central
+    - cron: "7 22 * * *"   # every day ~4:07 PM Central (after the Sunday batch lands); post.py schedules the post for 6:37 PM Central
   workflow_dispatch:
     inputs:
       video:
