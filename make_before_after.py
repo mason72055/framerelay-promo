@@ -235,6 +235,73 @@ def inspect(req):
             print("inspect failed:", spec, e)
 
 
+# Topics and names a promo must never feature (owner rules): politics/policy, religion, brands, violence, etc.
+AVOID = re.compile(r"\b(politic\w*|elect\w*|president\w*|government\w*|congress\w*|senat\w*|parliament\w*|minister\w*|"
+                   r"laws?|legislat\w*|regulat\w*|polic(y|ies)|vot(e|es|ed|ing)|trump|biden|obama|democrat\w*|republican\w*|"
+                   r"wars?|army|armies|military|soldier\w*|guns?|abortion|immigra\w*|climate|israel\w*|palestin\w*|gaza|"
+                   r"ukrain\w*|russia\w*|god|gods|jesus|christ\w*|church\w*|bible\w*|pray\w*|torah|shul|synagog\w*|rabbi\w*|"
+                   r"cantor\w*|hasid\w*|mosque\w*|islam\w*|muslim\w*|jew\w*|judaism|hindu\w*|buddh\w*|relig\w*|holy|sacred|"
+                   r"sins?|heaven|hell|sex\w*|drugs?|suicid\w*|kill\w*|death|died|dead|murder\w*|nazi\w*|holocaust|racis\w*|"
+                   r"apple|google|amazon|microsoft|facebook|meta|instagram|tiktok|youtube|netflix|disney|nike|nikon|canon|sony|"
+                   r"samsung|coca|pepsi|mcdonald\w*|starbucks|walmart|tesla|twitter|iphone|ipad)\b", re.I)
+
+
+_cascade = {}
+
+
+def faces(img):
+    """Frontal faces in a PIL image, as (x, y, w, h) fractions of the frame (free OpenCV detector)."""
+    import cv2, numpy as np
+    for k in ("frontalface_default", "profileface"):
+        if k not in _cascade:
+            _cascade[k] = cv2.CascadeClassifier(cv2.data.haarcascades + f"haarcascade_{k}.xml")
+    g = cv2.cvtColor(np.array(img.convert("RGB").resize((960, int(960 * img.height / img.width)))), cv2.COLOR_RGB2GRAY)
+    g = cv2.equalizeHist(g)
+    found = list(_cascade["frontalface_default"].detectMultiScale(g, 1.08, 5, minSize=(56, 56)))
+    if not found:                                  # turned heads: try the profile detector, both directions
+        found = list(_cascade["profileface"].detectMultiScale(g, 1.08, 5, minSize=(56, 56)))
+        if not found:
+            fl = cv2.flip(g, 1)
+            found = [(g.shape[1] - x - w, y, w, h) for (x, y, w, h) in _cascade["profileface"].detectMultiScale(fl, 1.08, 5, minSize=(56, 56))]
+    big = [f for f in found if f[2] >= 0.12 * g.shape[1]]       # ignore small faces (thumbnails, photos on slides, audience)
+    return [(float(x) / g.shape[1], float(y) / g.shape[0], float(w) / g.shape[1], float(h) / g.shape[0]) for (x, y, w, h) in big]
+
+
+def framing(img):
+    """crop_x and hook_top that keep a single face in the vertical frame and the hook title off it; None if not 1 face."""
+    f = faces(img)
+    if len(f) != 1:
+        return None
+    x, y, w, h = f[0]
+    cw = (img.height * 9 / 16) / img.width
+    crop_x = float(round(min(1.0, max(0.0, (x + w / 2 - cw / 2) / (1 - cw))), 2)) if cw < 1 else 0.5
+    top_px, bottom_px = y * H, (y + h) * H
+    hook_top = 230 if top_px > 600 else int(min(900, bottom_px + 60))
+    return {"crop_x": crop_x, "hook_top": hook_top}
+
+
+def quotes(segs, start_off):
+    """Self-contained 9-20 s stretches of speech that end a sentence and avoid the forbidden topics."""
+    segs = [(sg.start + start_off, sg.end + start_off, sg.text.strip()) for sg in segs]
+    out = []
+    for i in range(len(segs)):
+        text, j, best = "", i, None
+        while j < len(segs) and segs[j][1] - segs[i][0] <= 20:
+            text = (text + " " + segs[j][2]).strip()
+            if segs[j][1] - segs[i][0] >= 9 and re.search(r"[.?!]$", text) and len(text.split()) >= 18 \
+                    and segs[i][2][:1].isupper():
+                best = {"start": round(segs[i][0], 1), "end": round(segs[j][1], 1), "text": text}   # longest wins
+            j += 1
+        if best and not AVOID.search(best["text"]):
+            out.append(best)
+    out.sort(key=lambda q: q["start"])
+    keep, last = [], -99
+    for q in out:                                # at most one quote per ~25 s, so the list stays short
+        if q["start"] - last >= 25:
+            keep.append(q); last = q["start"]
+    return keep
+
+
 def inspect_one(spec, req):
     s = source(spec)
     d = OUT / slug(s["spec"]); d.mkdir(parents=True, exist_ok=True)
@@ -242,13 +309,34 @@ def inspect_one(spec, req):
     start = 60 * req.get("transcribe_from_minute", 0)
     upto = min(total - start, 60 * req.get("transcribe_minutes", 20))
     with tempfile.TemporaryDirectory() as tmp:
-        wav = pathlib.Path(tmp) / "a.wav"
+        tmp = pathlib.Path(tmp)
+        wav = tmp / "a.wav"
         run(["ffmpeg", "-y", "-user_agent", UA, "-ss", f"{start:.0f}", "-i", s["media"], "-t", f"{upto:.0f}", "-vn", "-ac", "1", "-ar", "16000", str(wav)])
         from faster_whisper import WhisperModel
         model = WhisperModel("base.en", device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(str(wav), language="en", vad_filter=True)
+        segs = list(model.transcribe(str(wav), language="en", vad_filter=True)[0])
         name = "transcript.txt" if not start else f"transcript_from_{int(start)}.txt"
         (d / name).write_text("\n".join(f"[{sg.start + start:7.1f}] {sg.text.strip()}" for sg in segs))
+        good = []
+        for q in quotes(segs, start)[: req.get("max_quotes", 40)]:   # keep only quotes with exactly one face on screen
+            fr = []
+            for k, t in enumerate((q["start"] + 1.5, (q["start"] + q["end"]) / 2, q["end"] - 1.5)):
+                try:
+                    fr.append(grab(s["media"], t, tmp / f"q{k}.png"))
+                except Exception:
+                    fr = []; break
+            fx = [framing(im) for im in fr]
+            moving = False
+            if len(fr) == 3:                                     # a talking head moves; a slide with a photo does not
+                import numpy as np
+                a, b = (np.asarray(im.convert("L").resize((160, 90)), dtype=float) for im in (fr[0], fr[2]))
+                moving = float(np.abs(a - b).mean()) > 1.5
+            if fr and all(fx) and moving:
+                q.update(crop_x=round(sorted(f["crop_x"] for f in fx)[1], 2), hook_top=max(f["hook_top"] for f in fx))
+                good.append(q)
+                fr[1].resize((320, 180)).save(d / f"q_{int(q['start']):05d}.jpg")
+        (d / "quotes.json").write_text(json.dumps(good, indent=1, ensure_ascii=False))
+        print(f"{len(good)} usable quotes (one face, allowed topic) in {s['spec']}")
     for t in req.get("frames_at") or [total * f for f in (0.05, 0.25, 0.5, 0.75)]:
         try:
             run(["ffmpeg", "-y", "-user_agent", UA, "-ss", f"{t:.1f}", "-i", s["media"], "-frames:v", "1", "-vf", "scale=640:-2",
@@ -258,6 +346,27 @@ def inspect_one(spec, req):
     s["duration"] = total
     (d / "info.json").write_text(json.dumps(s, indent=1, ensure_ascii=False))
     print("inspected", s["spec"], s["license"], hms(total))
+
+
+def scout(req):
+    """find + inspect in one run: search, skip sources already used, transcribe up to N new ones, keep good quotes."""
+    find(req)
+    used = {v.get("source", {}).get("page", "") for v in json.loads((ROOT / "scripts.json").read_text())["videos"]}
+    cands = json.loads((OUT / "candidates.json").read_text())
+    picked = [c for c in cands if c["page"] not in used and c["spec"].split("/")[0] not in req.get("skip", [])][: req.get("inspect", 4)]
+    for c in picked:
+        try:
+            inspect_one(c["spec"], req)
+        except Exception as e:
+            print("inspect failed:", c["spec"], e)
+    summary = []
+    for c in picked:
+        d = OUT / slug(c["spec"])
+        qf = d / "quotes.json"
+        summary.append({"spec": c["spec"], "title": c["title"], "creator": c["creator"], "license": c["license"],
+                        "minutes": c["minutes"], "dir": d.name, "quotes": json.loads(qf.read_text()) if qf.exists() else []})
+    (OUT / "scout.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False))
+    print("scouted", [(x["spec"], len(x["quotes"])) for x in summary])
 
 
 # ---------------------------------------------------------------- rendering pieces (no network)
@@ -743,6 +852,9 @@ def build_showcase(req):
         lst = tmp / "list.txt"; lst.write_text("".join(f"file '{tmp / p}'\n" for p in ("clip_out.mp4", "intro.mp4", "end.mp4")))
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), *ENC, "-movflags", "+faststart", str(out_dir / f"{name}.mp4")])
         cuts = cutaways(clip)
+    if cuts and req.get("strict", True):                # unattended: a clip that switches to someone else is dropped
+        (out_dir / f"{name}.mp4").unlink(missing_ok=True)
+        raise SystemExit(f"{name}: featured clip switches to another shot at {cuts}; dropped")
     secs = intro_s + clip_len + END_SECONDS
     caption = (f"One {length}, {len(ms)} moments worth posting, each turned into a vertical clip with captions.\n"
                f"{DISCLAIMER}\nSource: {who}, {caption_license(s['license'])}. {SITE}")
@@ -763,6 +875,6 @@ def build_showcase(req):
 if __name__ == "__main__":
     req = json.loads(pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / ".github" / "ba-request.json").read_text())
     try:
-        {"find": find, "inspect": inspect, "build": build}[req["mode"]](req)
+        {"find": find, "inspect": inspect, "build": build, "scout": scout}[req["mode"]](req)
     except Refused as e:
         raise SystemExit(f"REFUSED: {e}")
