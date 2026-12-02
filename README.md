@@ -15,6 +15,8 @@ Public Domain only; CC BY-SA, NC, ND and unclear licenses are refused, as are re
 No well-known brands/logos or famous people as the main subject (checked by a person). Source link + license saved per video.
 
 ## Posting
-`post.py` + `.github/workflows/post.yml` post one video on Mon/Tue/Thu/Fri, exactly as committed (no voiceover).
+`post.py` + `.github/workflows/post.yml` post one video every day (scheduled for 6:37 PM Central), exactly as committed (no voiceover).
+Each platform gets its own link: framerelay.app/?ref=tiktok, ?ref=ig, ?ref=yt. A video marked `"promo": "holiday50"`
+gets the holiday line in its caption, only through Dec 31, 2026.
 Entries in `scripts.json` with `"hold": true` are never posted, not even by a manual run. Finished videos live in `videos/showcase/`.
 Older text-card videos (`make_videos.py`) are kept for history only.
