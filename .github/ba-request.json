@@ -1,3 +1,4 @@
-{"mode": "scout", "min_minutes": 20, "max": 30, "rows": 60, "inspect": 6,
- "transcribe_from_minute": 4, "transcribe_minutes": 25, "max_quotes": 30,
- "ia_queries": ["description:\"Wexler Oral History Project\"", "title:\"Yiddish Book Center\"", "subject:\"oral history\" AND subject:\"interview\""]}
+{"mode": "scout", "min_minutes": 15, "max": 40, "rows": 100, "inspect": 6,
+ "transcribe_from_minute": 2, "transcribe_minutes": 25, "max_quotes": 30,
+ "skip": ["WoolwichMaineTownClock", "SeguinIslandALoftyGemNearGeorgetownMaine"],
+ "ia_queries": ["creator:\"Patti Mikkelsen\"", "creator:(Bob MacGregor*)", "creator:(*Mikkelsen*) AND mediatype:movies"]}
