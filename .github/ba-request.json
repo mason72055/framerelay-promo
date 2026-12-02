@@ -1,9 +1,40 @@
-{"mode": "build", "builds": [
- {"style": "showcase", "out": "videos/showcase", "name": "sc-08-mapmaker", "source": "ia:MosesGreenleafMainesFirstMapmaker_109",
-  "credit": "Richard Erwin & Patti Mikkelsen", "kind": "talk", "crop_x": 0.52, "hook_top": 870,
-  "moments": [
-   {"label": "Big question", "hook": "Maine's greatest mapmaker?", "clip_start": 120.0, "clip_end": 137.0, "lead": 8.0},
-   {"label": "Great story", "hook": "$10,000 in debt, he found a better way to make a living", "feature": true,
-    "clip_start": 809.5, "clip_end": 832.0, "start_text": "So he realized that", "end_after": "the resident land agent"},
-   {"label": "Behind the scenes", "hook": "Piecing together old maps and surveys", "clip_start": 1458.0, "clip_end": 1475.0, "lead": 1.0}]}
-]}
+{
+ "mode": "build",
+ "builds": [
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "name": "sc-08-mapmaker",
+   "source": "ia:MosesGreenleafMainesFirstMapmaker_109",
+   "credit": "Richard Erwin & Patti Mikkelsen",
+   "kind": "talk",
+   "crop_x": 0.52,
+   "hook_top": 870,
+   "moments": [
+    {
+     "label": "Big question",
+     "hook": "Maine's greatest mapmaker?",
+     "clip_start": 120.0,
+     "clip_end": 137.0,
+     "lead": 8.0
+    },
+    {
+     "label": "Great story",
+     "hook": "$10,000 in debt, he found a better way to make a living",
+     "feature": true,
+     "clip_start": 809.5,
+     "clip_end": 829.0,
+     "start_text": "So he realized that",
+     "end_after": "this great deal"
+    },
+    {
+     "label": "Behind the scenes",
+     "hook": "Piecing together old maps and surveys",
+     "clip_start": 1458.0,
+     "clip_end": 1475.0,
+     "lead": 1.0
+    }
+   ]
+  }
+ ]
+}
