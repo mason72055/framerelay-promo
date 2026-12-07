@@ -1,0 +1,37 @@
+name: last30days research (posts nothing)
+# Runs when .github/l30-request.json changes on a non-main branch (used by the Sunday idea hub).
+# Cloud Claude sessions can't reach TikTok/Reddit, so the research runs here and the results
+# are saved to previews/l30/ on the same branch. Read-only research: never posts anything.
+# TikTok needs the repo secret SCRAPECREATORS_API_KEY; without it TikTok is skipped and
+# Reddit/YouTube still run.
+on:
+  push:
+    branches-ignore: [main]
+    paths: [".github/l30-request.json"]
+permissions:
+  contents: write
+concurrency: {group: last30days, cancel-in-progress: false}
+jobs:
+  l30:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -U yt-dlp
+      - name: Get last30days (pinned)
+        run: |
+          git clone -q https://github.com/mvanhorn/last30days-skill /tmp/l30
+          git -C /tmp/l30 checkout -q 7b4eb89f74979945734c6c8601ef25f78e5ce476
+      - name: Run request
+        env:
+          SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
+        run: python run_last30days.py .github/l30-request.json
+      - name: Save results to this branch
+        if: always()
+        run: |
+          git config user.name framerelay-promo-bot; git config user.email bot@users.noreply.github.com
+          git add previews/l30 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -qm "last30days results"; git pull -q --rebase; git push -q
