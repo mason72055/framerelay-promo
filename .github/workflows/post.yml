@@ -13,7 +13,7 @@ on:
         default: ""
         required: false
       check_only:
-        description: "Type yes to only list the channels (posts nothing)"
+        description: "Type yes to only list the channels, or status to list Buffer post results (posts nothing)"
         default: "no"
         required: false
 permissions:
@@ -33,7 +33,7 @@ jobs:
           VIDEO: ${{ inputs.video }}
           CHECK_ONLY: ${{ inputs.check_only }}
           CONFIRM_POST: ${{ inputs.confirm }}
-        run: python post.py
+        run: if [ "$CHECK_ONLY" = status ]; then python buffer_status.py; else python post.py; fi
       - name: Save which videos were posted
         if: always()          # keep the record even when a channel failed, so nothing is posted twice
         run: |
