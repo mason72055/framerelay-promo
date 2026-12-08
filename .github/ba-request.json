@@ -1,40 +1,38 @@
 {
- "mode": "build",
- "builds": [
-  {
-   "style": "showcase",
-   "out": "videos/showcase",
-   "name": "sc-08-mapmaker",
-   "source": "ia:MosesGreenleafMainesFirstMapmaker_109",
-   "credit": "Richard Erwin & Patti Mikkelsen",
-   "kind": "talk",
-   "crop_x": 0.52,
-   "hook_top": 870,
-   "moments": [
-    {
-     "label": "Big question",
-     "hook": "Maine's greatest mapmaker?",
-     "clip_start": 120.0,
-     "clip_end": 137.0,
-     "lead": 8.0
-    },
-    {
-     "label": "Great story",
-     "hook": "$10,000 in debt, he found a better way to make a living",
-     "feature": true,
-     "clip_start": 809.5,
-     "clip_end": 829.0,
-     "start_text": "So he realized that",
-     "end_after": "this great deal"
-    },
-    {
-     "label": "Behind the scenes",
-     "hook": "Piecing together old maps and surveys",
-     "clip_start": 1458.0,
-     "clip_end": 1475.0,
-     "lead": 1.0
-    }
-   ]
-  }
+ "mode": "scout",
+ "min_minutes": 20,
+ "max": 40,
+ "rows": 60,
+ "inspect": 6,
+ "transcribe_from_minute": 3,
+ "transcribe_minutes": 25,
+ "max_quotes": 30,
+ "skip": [
+  "ia:ACloserLookAtMalagaIsland",
+  "ia:BenzionMiller13june2012YiddishBookCenter",
+  "ia:Episode12-TheDSLRWorkshop",
+  "ia:MaineInTheWarOf1812",
+  "ia:MosesGreenleafMainesFirstMapmaker_109",
+  "ia:NathanielHawthorneAmongTheShakers",
+  "ia:OurBarnsAHistoryOfTheBarnsOfMaine_471",
+  "ia:SeguinIslandALoftyGemNearGeorgetownMaine",
+  "ia:TraditionalShakerCooking_78",
+  "ia:WoolwichMaineTownClock",
+  "ia:ai-tools-not-gods-book-talk",
+  "ia:athena-unbound",
+  "ia:in-through-the-side-door",
+  "ia:preserving-government-information-book-talk",
+  "ia:the-public-domain",
+  "ia:the-publisher-playbook",
+  "ia:zo_013_An_Art_Historical_Tasting__Food_and_Drink_in_Italian_Renaissance_and_Baroque_Art",
+  "ia:zo_102_Lecture___Being_There__Listening_in_on_Maya_Glyphic_Writing",
+  "ia:zo_103_Guided_Listening__Medieval_Music_and_Art",
+  "ia:zo_112"
+ ],
+ "ia_queries": [
+  "description:\"Wexler Oral History Project\"",
+  "subject:\"oral history\" AND subject:\"interview\"",
+  "subject:\"workshop\" AND subject:\"how to\"",
+  "subject:\"artist talk\" OR subject:\"author talk\""
  ]
 }
