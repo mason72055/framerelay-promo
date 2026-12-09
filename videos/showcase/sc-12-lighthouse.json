@@ -11,7 +11,7 @@
   {
    "at": 715.1,
    "label": "Island life",
-   "hook": "What it's like to be a lighthouse keeper on an island"
+   "hook": "Island lighthouse life"
   }
  ],
  "source": {
@@ -23,7 +23,7 @@
   "license": "Public Domain",
   "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
   "credited_as": "Patti Mikkelsen",
-  "license_checked_utc": "2026-12-09T17:58:46Z",
+  "license_checked_utc": "2026-12-09T18:10:17Z",
   "featured_clip_start": 715.09,
   "featured_clip_end": 732.26,
   "crop_x": 0.58
