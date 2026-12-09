@@ -1,0 +1,273 @@
+{
+ "name": "sc-12-lighthouse",
+ "style": "showcase",
+ "file": "videos/showcase/sc-12-lighthouse.mp4",
+ "seconds": 25.2,
+ "caption": "One 55-minute documentary, one moment worth posting, turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Patti Mikkelsen, Public Domain. framerelay.app",
+ "yt_title": "One long documentary into a ready-to-post clip #shorts",
+ "captions_text": "We do go to the grocery store for our food. They had to grow it and graze animals and farm and it was a hard hard life that saved lives and it's an incredible feeling when you sleep here and it's an honor to be a lighthouse keeper",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 715.1,
+   "label": "Island life",
+   "hook": "What it's like to be a lighthouse keeper on an island"
+  }
+ ],
+ "source": {
+  "spec": "ia:SeguinIslandALoftyGemNearGeorgetownMaine/seguinCompressed.mp4",
+  "page": "https://archive.org/details/SeguinIslandALoftyGemNearGeorgetownMaine",
+  "media": "https://archive.org/download/SeguinIslandALoftyGemNearGeorgetownMaine/seguinCompressed.mp4",
+  "title": "Seguin Island: A Lofty Gem Near Georgetown, Maine",
+  "creator": "Patti Mikkelsen",
+  "license": "Public Domain",
+  "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "credited_as": "Patti Mikkelsen",
+  "license_checked_utc": "2026-12-09T17:58:46Z",
+  "featured_clip_start": 715.09,
+  "featured_clip_end": 732.26,
+  "crop_x": 0.58
+ },
+ "words": [
+  {
+   "w": "We",
+   "s": 0.15000000000000002,
+   "e": 0.25
+  },
+  {
+   "w": "do",
+   "s": 0.25,
+   "e": 0.44999999999999996
+  },
+  {
+   "w": "go",
+   "s": 0.44999999999999996,
+   "e": 0.6100000000000001
+  },
+  {
+   "w": "to",
+   "s": 0.6100000000000001,
+   "e": 0.73
+  },
+  {
+   "w": "the",
+   "s": 0.73,
+   "e": 0.8300000000000001
+  },
+  {
+   "w": "grocery",
+   "s": 0.8300000000000001,
+   "e": 1.05
+  },
+  {
+   "w": "store",
+   "s": 1.05,
+   "e": 1.53
+  },
+  {
+   "w": "for",
+   "s": 1.53,
+   "e": 1.7500000000000002
+  },
+  {
+   "w": "our",
+   "s": 1.7500000000000002,
+   "e": 1.8699999999999999
+  },
+  {
+   "w": "food.",
+   "s": 1.8699999999999999,
+   "e": 2.1900000000000004
+  },
+  {
+   "w": "They",
+   "s": 2.67,
+   "e": 2.83
+  },
+  {
+   "w": "had",
+   "s": 2.83,
+   "e": 3.01
+  },
+  {
+   "w": "to",
+   "s": 3.01,
+   "e": 3.1500000000000004
+  },
+  {
+   "w": "grow",
+   "s": 3.1500000000000004,
+   "e": 3.3899999999999997
+  },
+  {
+   "w": "it",
+   "s": 3.3899999999999997,
+   "e": 3.63
+  },
+  {
+   "w": "and",
+   "s": 3.63,
+   "e": 4.069999999999999
+  },
+  {
+   "w": "graze",
+   "s": 4.069999999999999,
+   "e": 4.51
+  },
+  {
+   "w": "animals",
+   "s": 4.51,
+   "e": 4.95
+  },
+  {
+   "w": "and",
+   "s": 4.95,
+   "e": 5.37
+  },
+  {
+   "w": "farm",
+   "s": 5.37,
+   "e": 5.83
+  },
+  {
+   "w": "and",
+   "s": 5.83,
+   "e": 6.85
+  },
+  {
+   "w": "it",
+   "s": 6.85,
+   "e": 7.069999999999999
+  },
+  {
+   "w": "was",
+   "s": 7.069999999999999,
+   "e": 7.2299999999999995
+  },
+  {
+   "w": "a",
+   "s": 7.2299999999999995,
+   "e": 7.41
+  },
+  {
+   "w": "hard",
+   "s": 7.41,
+   "e": 7.8100000000000005
+  },
+  {
+   "w": "hard",
+   "s": 7.8100000000000005,
+   "e": 8.09
+  },
+  {
+   "w": "life",
+   "s": 8.09,
+   "e": 8.57
+  },
+  {
+   "w": "that",
+   "s": 8.57,
+   "e": 9.129999999999999
+  },
+  {
+   "w": "saved",
+   "s": 9.129999999999999,
+   "e": 9.549999999999999
+  },
+  {
+   "w": "lives",
+   "s": 9.549999999999999,
+   "e": 10.01
+  },
+  {
+   "w": "and",
+   "s": 10.01,
+   "e": 10.45
+  },
+  {
+   "w": "it's",
+   "s": 10.45,
+   "e": 11.19
+  },
+  {
+   "w": "an",
+   "s": 11.19,
+   "e": 11.31
+  },
+  {
+   "w": "incredible",
+   "s": 11.31,
+   "e": 11.89
+  },
+  {
+   "w": "feeling",
+   "s": 11.89,
+   "e": 13.01
+  },
+  {
+   "w": "when",
+   "s": 13.01,
+   "e": 13.69
+  },
+  {
+   "w": "you",
+   "s": 13.69,
+   "e": 13.81
+  },
+  {
+   "w": "sleep",
+   "s": 13.81,
+   "e": 14.15
+  },
+  {
+   "w": "here",
+   "s": 14.15,
+   "e": 14.51
+  },
+  {
+   "w": "and",
+   "s": 14.51,
+   "e": 15.01
+  },
+  {
+   "w": "it's",
+   "s": 15.01,
+   "e": 15.19
+  },
+  {
+   "w": "an",
+   "s": 15.19,
+   "e": 15.29
+  },
+  {
+   "w": "honor",
+   "s": 15.29,
+   "e": 15.790000000000001
+  },
+  {
+   "w": "to",
+   "s": 15.790000000000001,
+   "e": 16.21
+  },
+  {
+   "w": "be",
+   "s": 16.21,
+   "e": 16.330000000000002
+  },
+  {
+   "w": "a",
+   "s": 16.330000000000002,
+   "e": 16.450000000000003
+  },
+  {
+   "w": "lighthouse",
+   "s": 16.450000000000003,
+   "e": 16.71
+  },
+  {
+   "w": "keeper",
+   "s": 16.71,
+   "e": 17.17
+  }
+ ]
+}

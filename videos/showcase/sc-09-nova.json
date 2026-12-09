@@ -1,0 +1,243 @@
+{
+ "name": "sc-09-nova",
+ "style": "showcase",
+ "file": "videos/showcase/sc-09-nova.mp4",
+ "seconds": 22.6,
+ "caption": "One 10-minute interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: NASA's Scientific Visualization Studio, Public Domain. framerelay.app",
+ "yt_title": "One long interview, 3 ready-to-post clips #shorts",
+ "captions_text": "So why are we interested in this particular system? Well, this is only 3 ,000 light years away, and the outburst is going to be particularly bright. It's going to be comparative to Polaris, which is about a second magnitude.",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 75.4,
+   "label": "Big question",
+   "hook": "Why astronomers are watching a star 3,000 light-years away"
+  },
+  {
+   "at": 236.0,
+   "label": "Rare event",
+   "hook": "It only happens about every 80 years"
+  },
+  {
+   "at": 534.9,
+   "label": "Big idea",
+   "hook": "Novas make lithium for our galaxy"
+  }
+ ],
+ "source": {
+  "spec": "commons:File:NASA Interview Opportunity- Star light, star bright, check out the evening sky on your Halloween walk tonight (SVS14704 - RebekahCannedInterview).webm",
+  "page": "https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Star_light,_star_bright,_check_out_the_evening_sky_on_your_Halloween_walk_tonight_(SVS14704_-_RebekahCannedInterview).webm",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/6/68/NASA_Interview_Opportunity-_Star_light%2C_star_bright%2C_check_out_the_evening_sky_on_your_Halloween_walk_tonight_%28SVS14704_-_RebekahCannedInterview%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "title": "NASA Interview Opportunity- Star light, star bright, check out the evening sky on your Halloween walk tonight (SVS14704 - RebekahCannedInterview).webm",
+  "creator": "NASA's Scientific Visualization Studio - eMITS/Michelle Handleman, NASA/GSFC/Lau",
+  "license": "Public Domain",
+  "license_url": "",
+  "credited_as": "NASA's Scientific Visualization Studio",
+  "license_checked_utc": "2026-12-09T17:53:57Z",
+  "featured_clip_start": 75.4,
+  "featured_clip_end": 90.01,
+  "crop_x": 0.5
+ },
+ "words": [
+  {
+   "w": "So",
+   "s": 0.0,
+   "e": 0.64
+  },
+  {
+   "w": "why",
+   "s": 0.64,
+   "e": 0.9
+  },
+  {
+   "w": "are",
+   "s": 0.9,
+   "e": 1.0
+  },
+  {
+   "w": "we",
+   "s": 1.0,
+   "e": 1.08
+  },
+  {
+   "w": "interested",
+   "s": 1.08,
+   "e": 1.34
+  },
+  {
+   "w": "in",
+   "s": 1.34,
+   "e": 1.54
+  },
+  {
+   "w": "this",
+   "s": 1.54,
+   "e": 1.7
+  },
+  {
+   "w": "particular",
+   "s": 1.7,
+   "e": 2.16
+  },
+  {
+   "w": "system?",
+   "s": 2.16,
+   "e": 2.82
+  },
+  {
+   "w": "Well,",
+   "s": 3.36,
+   "e": 3.46
+  },
+  {
+   "w": "this",
+   "s": 3.52,
+   "e": 3.78
+  },
+  {
+   "w": "is",
+   "s": 3.78,
+   "e": 4.14
+  },
+  {
+   "w": "only",
+   "s": 4.14,
+   "e": 4.78
+  },
+  {
+   "w": "3",
+   "s": 4.78,
+   "e": 5.1
+  },
+  {
+   "w": ",000",
+   "s": 5.1,
+   "e": 5.46
+  },
+  {
+   "w": "light",
+   "s": 5.46,
+   "e": 5.66
+  },
+  {
+   "w": "years",
+   "s": 5.66,
+   "e": 5.84
+  },
+  {
+   "w": "away,",
+   "s": 5.84,
+   "e": 6.24
+  },
+  {
+   "w": "and",
+   "s": 6.64,
+   "e": 6.94
+  },
+  {
+   "w": "the",
+   "s": 6.94,
+   "e": 7.1
+  },
+  {
+   "w": "outburst",
+   "s": 7.1,
+   "e": 7.46
+  },
+  {
+   "w": "is",
+   "s": 7.46,
+   "e": 7.66
+  },
+  {
+   "w": "going",
+   "s": 7.66,
+   "e": 7.78
+  },
+  {
+   "w": "to",
+   "s": 7.78,
+   "e": 7.92
+  },
+  {
+   "w": "be",
+   "s": 7.92,
+   "e": 8.0
+  },
+  {
+   "w": "particularly",
+   "s": 8.0,
+   "e": 8.54
+  },
+  {
+   "w": "bright.",
+   "s": 8.54,
+   "e": 9.02
+  },
+  {
+   "w": "It's",
+   "s": 9.18,
+   "e": 9.3
+  },
+  {
+   "w": "going",
+   "s": 9.3,
+   "e": 9.38
+  },
+  {
+   "w": "to",
+   "s": 9.38,
+   "e": 9.54
+  },
+  {
+   "w": "be",
+   "s": 9.54,
+   "e": 9.6
+  },
+  {
+   "w": "comparative",
+   "s": 9.6,
+   "e": 10.16
+  },
+  {
+   "w": "to",
+   "s": 10.16,
+   "e": 10.66
+  },
+  {
+   "w": "Polaris,",
+   "s": 10.66,
+   "e": 11.12
+  },
+  {
+   "w": "which",
+   "s": 11.7,
+   "e": 11.92
+  },
+  {
+   "w": "is",
+   "s": 11.92,
+   "e": 12.26
+  },
+  {
+   "w": "about",
+   "s": 12.26,
+   "e": 12.86
+  },
+  {
+   "w": "a",
+   "s": 12.86,
+   "e": 13.04
+  },
+  {
+   "w": "second",
+   "s": 13.04,
+   "e": 13.58
+  },
+  {
+   "w": "magnitude.",
+   "s": 13.58,
+   "e": 14.26
+  }
+ ]
+}

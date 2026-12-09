@@ -1,0 +1,408 @@
+{
+ "name": "sc-10-red-moon",
+ "style": "showcase",
+ "file": "videos/showcase/sc-10-red-moon.mp4",
+ "seconds": 31.2,
+ "caption": "One 10-minute interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: NASA's Scientific Visualization Studio, Public Domain. framerelay.app",
+ "yt_title": "One long interview, 3 ready-to-post clips #shorts",
+ "captions_text": "The moon turns this beautiful red color during the eclipse because of this really special connection between the earth and the moon. Just the same reason why when you go out at sunset or sunrise the horizon turns that beautiful red orange color. Well now imagine all of the sunrises and sunsets from the earth get projected onto the surface of the moon when it passes in to the shadow of the earth",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 100.1,
+   "label": "Viewing tip",
+   "hook": "Find a spot with a clear view of the sky"
+  },
+  {
+   "at": 120.4,
+   "label": "Great explainer",
+   "hook": "Why the Moon turns red during a lunar eclipse"
+  },
+  {
+   "at": 548.6,
+   "label": "Science",
+   "hook": "Measuring water on the Moon"
+  }
+ ],
+ "source": {
+  "spec": "commons:File:NASA Interview Opportunity- Skywatchers’ Delight! Chat with NASA About How YOU Can See Next Weekend’s Total Lunar Eclipse (SVS14151 - NoahPetro 1).webm",
+  "page": "https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Skywatchers%E2%80%99_Delight!_Chat_with_NASA_About_How_YOU_Can_See_Next_Weekend%E2%80%99s_Total_Lunar_Eclipse_(SVS14151_-_NoahPetro_1).webm",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/a/a1/NASA_Interview_Opportunity-_Skywatchers%E2%80%99_Delight%21_Chat_with_NASA_About_How_YOU_Can_See_Next_Weekend%E2%80%99s_Total_Lunar_Eclipse_%28SVS14151_-_NoahPetro_1%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "title": "NASA Interview Opportunity- Skywatchers’ Delight! Chat with NASA About How YOU Can See Next Weekend’s Total Lunar Eclipse (SVS14151 - NoahPetro 1).webm",
+  "creator": "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Michelle Handlem",
+  "license": "Public Domain",
+  "license_url": "",
+  "credited_as": "NASA's Scientific Visualization Studio",
+  "license_checked_utc": "2026-12-09T17:55:13Z",
+  "featured_clip_start": 120.4,
+  "featured_clip_end": 143.64,
+  "crop_x": 0.42
+ },
+ "words": [
+  {
+   "w": "The",
+   "s": 0.0,
+   "e": 0.66
+  },
+  {
+   "w": "moon",
+   "s": 0.66,
+   "e": 0.84
+  },
+  {
+   "w": "turns",
+   "s": 0.84,
+   "e": 1.16
+  },
+  {
+   "w": "this",
+   "s": 1.16,
+   "e": 1.36
+  },
+  {
+   "w": "beautiful",
+   "s": 1.36,
+   "e": 1.74
+  },
+  {
+   "w": "red",
+   "s": 1.74,
+   "e": 2.24
+  },
+  {
+   "w": "color",
+   "s": 2.24,
+   "e": 2.6
+  },
+  {
+   "w": "during",
+   "s": 2.6,
+   "e": 2.96
+  },
+  {
+   "w": "the",
+   "s": 2.96,
+   "e": 3.18
+  },
+  {
+   "w": "eclipse",
+   "s": 3.18,
+   "e": 3.38
+  },
+  {
+   "w": "because",
+   "s": 3.38,
+   "e": 3.7
+  },
+  {
+   "w": "of",
+   "s": 3.7,
+   "e": 3.86
+  },
+  {
+   "w": "this",
+   "s": 3.86,
+   "e": 4.04
+  },
+  {
+   "w": "really",
+   "s": 4.04,
+   "e": 4.5
+  },
+  {
+   "w": "special",
+   "s": 4.5,
+   "e": 4.96
+  },
+  {
+   "w": "connection",
+   "s": 4.96,
+   "e": 5.42
+  },
+  {
+   "w": "between",
+   "s": 5.42,
+   "e": 5.78
+  },
+  {
+   "w": "the",
+   "s": 5.78,
+   "e": 5.96
+  },
+  {
+   "w": "earth",
+   "s": 5.96,
+   "e": 6.26
+  },
+  {
+   "w": "and",
+   "s": 6.26,
+   "e": 6.92
+  },
+  {
+   "w": "the",
+   "s": 6.92,
+   "e": 7.04
+  },
+  {
+   "w": "moon.",
+   "s": 7.04,
+   "e": 7.28
+  },
+  {
+   "w": "Just",
+   "s": 8.02,
+   "e": 8.2
+  },
+  {
+   "w": "the",
+   "s": 8.2,
+   "e": 8.38
+  },
+  {
+   "w": "same",
+   "s": 8.38,
+   "e": 8.58
+  },
+  {
+   "w": "reason",
+   "s": 8.58,
+   "e": 8.88
+  },
+  {
+   "w": "why",
+   "s": 8.88,
+   "e": 9.14
+  },
+  {
+   "w": "when",
+   "s": 9.14,
+   "e": 9.32
+  },
+  {
+   "w": "you",
+   "s": 9.32,
+   "e": 9.46
+  },
+  {
+   "w": "go",
+   "s": 9.46,
+   "e": 9.58
+  },
+  {
+   "w": "out",
+   "s": 9.58,
+   "e": 9.74
+  },
+  {
+   "w": "at",
+   "s": 9.74,
+   "e": 9.96
+  },
+  {
+   "w": "sunset",
+   "s": 9.96,
+   "e": 10.34
+  },
+  {
+   "w": "or",
+   "s": 10.34,
+   "e": 10.54
+  },
+  {
+   "w": "sunrise",
+   "s": 10.54,
+   "e": 11.02
+  },
+  {
+   "w": "the",
+   "s": 11.02,
+   "e": 11.32
+  },
+  {
+   "w": "horizon",
+   "s": 11.32,
+   "e": 11.72
+  },
+  {
+   "w": "turns",
+   "s": 11.72,
+   "e": 12.26
+  },
+  {
+   "w": "that",
+   "s": 12.26,
+   "e": 12.5
+  },
+  {
+   "w": "beautiful",
+   "s": 12.5,
+   "e": 12.78
+  },
+  {
+   "w": "red",
+   "s": 12.78,
+   "e": 13.16
+  },
+  {
+   "w": "orange",
+   "s": 13.16,
+   "e": 13.48
+  },
+  {
+   "w": "color.",
+   "s": 13.48,
+   "e": 13.92
+  },
+  {
+   "w": "Well",
+   "s": 14.38,
+   "e": 14.5
+  },
+  {
+   "w": "now",
+   "s": 14.5,
+   "e": 14.64
+  },
+  {
+   "w": "imagine",
+   "s": 14.64,
+   "e": 15.12
+  },
+  {
+   "w": "all",
+   "s": 15.12,
+   "e": 15.94
+  },
+  {
+   "w": "of",
+   "s": 15.94,
+   "e": 16.14
+  },
+  {
+   "w": "the",
+   "s": 16.14,
+   "e": 16.26
+  },
+  {
+   "w": "sunrises",
+   "s": 16.26,
+   "e": 16.86
+  },
+  {
+   "w": "and",
+   "s": 16.86,
+   "e": 17.1
+  },
+  {
+   "w": "sunsets",
+   "s": 17.1,
+   "e": 17.7
+  },
+  {
+   "w": "from",
+   "s": 17.7,
+   "e": 17.9
+  },
+  {
+   "w": "the",
+   "s": 17.9,
+   "e": 18.02
+  },
+  {
+   "w": "earth",
+   "s": 18.02,
+   "e": 18.22
+  },
+  {
+   "w": "get",
+   "s": 18.22,
+   "e": 18.4
+  },
+  {
+   "w": "projected",
+   "s": 18.4,
+   "e": 18.96
+  },
+  {
+   "w": "onto",
+   "s": 18.96,
+   "e": 19.52
+  },
+  {
+   "w": "the",
+   "s": 19.52,
+   "e": 19.8
+  },
+  {
+   "w": "surface",
+   "s": 19.8,
+   "e": 20.02
+  },
+  {
+   "w": "of",
+   "s": 20.02,
+   "e": 20.32
+  },
+  {
+   "w": "the",
+   "s": 20.32,
+   "e": 20.44
+  },
+  {
+   "w": "moon",
+   "s": 20.44,
+   "e": 20.7
+  },
+  {
+   "w": "when",
+   "s": 20.7,
+   "e": 21.06
+  },
+  {
+   "w": "it",
+   "s": 21.06,
+   "e": 21.18
+  },
+  {
+   "w": "passes",
+   "s": 21.18,
+   "e": 21.52
+  },
+  {
+   "w": "in",
+   "s": 21.52,
+   "e": 21.96
+  },
+  {
+   "w": "to",
+   "s": 21.96,
+   "e": 22.38
+  },
+  {
+   "w": "the",
+   "s": 22.38,
+   "e": 22.5
+  },
+  {
+   "w": "shadow",
+   "s": 22.5,
+   "e": 22.74
+  },
+  {
+   "w": "of",
+   "s": 22.74,
+   "e": 22.94
+  },
+  {
+   "w": "the",
+   "s": 22.94,
+   "e": 23.04
+  },
+  {
+   "w": "earth",
+   "s": 23.04,
+   "e": 23.240000000000002
+  }
+ ]
+}

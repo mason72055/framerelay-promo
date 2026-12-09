@@ -1,0 +1,173 @@
+{
+ "name": "sc-14-mind-map",
+ "style": "showcase",
+ "file": "videos/showcase/sc-14-mind-map.mp4",
+ "seconds": 19.3,
+ "caption": "One 15-minute lecture, one moment worth posting, turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Richard M. Gray, Ph.D., CC BY. framerelay.app",
+ "yt_title": "One long lecture into a ready-to-post clip #shorts",
+ "captions_text": "If you want to get more out of your college experience than just grades, then this could be a very valuable technique. Well, how do you mind map?",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 210.2,
+   "label": "Study tip",
+   "hook": "Get more out of college than just grades"
+  }
+ ],
+ "source": {
+  "spec": "ia:RichardM.Gray_Ph.D.HowtoMindMap/VTS_01_1.ogv",
+  "page": "https://archive.org/details/RichardM.Gray_Ph.D.HowtoMindMap",
+  "media": "https://archive.org/download/RichardM.Gray_Ph.D.HowtoMindMap/VTS_01_1.ogv",
+  "title": "How to Mind Map",
+  "creator": "Richard M. Gray, Ph.D.",
+  "license": "CC BY 2.5",
+  "license_url": "http://creativecommons.org/licenses/by/2.5/",
+  "credited_as": "Richard M. Gray, Ph.D.",
+  "license_checked_utc": "2026-12-09T18:05:49Z",
+  "featured_clip_start": 210.17,
+  "featured_clip_end": 221.45,
+  "crop_x": 0.51
+ },
+ "words": [
+  {
+   "w": "If",
+   "s": 0.1499999999999999,
+   "e": 0.3299999999999996
+  },
+  {
+   "w": "you",
+   "s": 0.3299999999999996,
+   "e": 0.46999999999999975
+  },
+  {
+   "w": "want",
+   "s": 0.46999999999999975,
+   "e": 0.6699999999999999
+  },
+  {
+   "w": "to",
+   "s": 0.6699999999999999,
+   "e": 0.8499999999999996
+  },
+  {
+   "w": "get",
+   "s": 0.8499999999999996,
+   "e": 1.0299999999999998
+  },
+  {
+   "w": "more",
+   "s": 1.0299999999999998,
+   "e": 1.5299999999999994
+  },
+  {
+   "w": "out",
+   "s": 1.5299999999999994,
+   "e": 1.8899999999999997
+  },
+  {
+   "w": "of",
+   "s": 1.8899999999999997,
+   "e": 2.1899999999999995
+  },
+  {
+   "w": "your",
+   "s": 2.1899999999999995,
+   "e": 2.8099999999999996
+  },
+  {
+   "w": "college",
+   "s": 2.8099999999999996,
+   "e": 3.37
+  },
+  {
+   "w": "experience",
+   "s": 3.37,
+   "e": 4.029999999999999
+  },
+  {
+   "w": "than",
+   "s": 4.029999999999999,
+   "e": 4.37
+  },
+  {
+   "w": "just",
+   "s": 4.37,
+   "e": 4.63
+  },
+  {
+   "w": "grades,",
+   "s": 4.63,
+   "e": 5.069999999999999
+  },
+  {
+   "w": "then",
+   "s": 5.629999999999999,
+   "e": 6.27
+  },
+  {
+   "w": "this",
+   "s": 6.27,
+   "e": 6.529999999999999
+  },
+  {
+   "w": "could",
+   "s": 6.529999999999999,
+   "e": 6.709999999999999
+  },
+  {
+   "w": "be",
+   "s": 6.709999999999999,
+   "e": 6.869999999999999
+  },
+  {
+   "w": "a",
+   "s": 6.869999999999999,
+   "e": 6.99
+  },
+  {
+   "w": "very",
+   "s": 6.99,
+   "e": 7.35
+  },
+  {
+   "w": "valuable",
+   "s": 7.35,
+   "e": 8.049999999999999
+  },
+  {
+   "w": "technique.",
+   "s": 8.049999999999999,
+   "e": 8.629999999999999
+  },
+  {
+   "w": "Well,",
+   "s": 9.61,
+   "e": 9.93
+  },
+  {
+   "w": "how",
+   "s": 10.03,
+   "e": 10.27
+  },
+  {
+   "w": "do",
+   "s": 10.27,
+   "e": 10.39
+  },
+  {
+   "w": "you",
+   "s": 10.39,
+   "e": 10.53
+  },
+  {
+   "w": "mind",
+   "s": 10.53,
+   "e": 10.69
+  },
+  {
+   "w": "map?",
+   "s": 10.69,
+   "e": 10.93
+  }
+ ]
+}

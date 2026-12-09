@@ -1,0 +1,298 @@
+{
+ "name": "sc-11-barns",
+ "style": "showcase",
+ "file": "videos/showcase/sc-11-barns.mp4",
+ "seconds": 26.7,
+ "caption": "One 60-minute talk, one moment worth posting, turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Richard Erwin & Patti Mikkelsen, CC0. framerelay.app",
+ "yt_title": "One long talk into a ready-to-post clip #shorts",
+ "captions_text": "people will hear it for the first time, they'll think barn's a big deal. It's just an animal. There's the cows. Yay. But really, they have quite a story. And for us here in New England, that story begins in jolly old England. So tonight, I'm going to talk a lot about England.",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 354.4,
+   "label": "Great opener",
+   "hook": "Barns? Big deal? They have quite a story"
+  }
+ ],
+ "source": {
+  "spec": "ia:OurBarnsAHistoryOfTheBarnsOfMaine_471/HistoryOfBarnsPd.mp4",
+  "page": "https://archive.org/details/OurBarnsAHistoryOfTheBarnsOfMaine_471",
+  "media": "https://archive.org/download/OurBarnsAHistoryOfTheBarnsOfMaine_471/HistoryOfBarnsPd.mp4",
+  "title": "Our Barns: A History of the Barns of Maine",
+  "creator": "Richard Erwin,Patti Mikkelsen",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "credited_as": "Richard Erwin & Patti Mikkelsen",
+  "license_checked_utc": "2026-12-09T17:57:03Z",
+  "featured_clip_start": 354.44,
+  "featured_clip_end": 373.09,
+  "crop_x": 0.56
+ },
+ "words": [
+  {
+   "w": "people",
+   "s": 0.0,
+   "e": 0.42000000000000004
+  },
+  {
+   "w": "will",
+   "s": 0.42000000000000004,
+   "e": 0.62
+  },
+  {
+   "w": "hear",
+   "s": 0.62,
+   "e": 0.76
+  },
+  {
+   "w": "it",
+   "s": 0.76,
+   "e": 0.8600000000000001
+  },
+  {
+   "w": "for",
+   "s": 0.8600000000000001,
+   "e": 0.96
+  },
+  {
+   "w": "the",
+   "s": 0.96,
+   "e": 1.06
+  },
+  {
+   "w": "first",
+   "s": 1.06,
+   "e": 1.22
+  },
+  {
+   "w": "time,",
+   "s": 1.22,
+   "e": 1.46
+  },
+  {
+   "w": "they'll",
+   "s": 1.48,
+   "e": 1.56
+  },
+  {
+   "w": "think",
+   "s": 1.56,
+   "e": 1.74
+  },
+  {
+   "w": "barn's",
+   "s": 1.74,
+   "e": 2.3200000000000003
+  },
+  {
+   "w": "a",
+   "s": 2.3200000000000003,
+   "e": 2.54
+  },
+  {
+   "w": "big",
+   "s": 2.54,
+   "e": 2.62
+  },
+  {
+   "w": "deal.",
+   "s": 2.62,
+   "e": 2.9400000000000004
+  },
+  {
+   "w": "It's",
+   "s": 3.16,
+   "e": 3.3200000000000003
+  },
+  {
+   "w": "just",
+   "s": 3.3200000000000003,
+   "e": 3.46
+  },
+  {
+   "w": "an",
+   "s": 3.46,
+   "e": 3.5999999999999996
+  },
+  {
+   "w": "animal.",
+   "s": 3.5999999999999996,
+   "e": 3.9399999999999995
+  },
+  {
+   "w": "There's",
+   "s": 4.319999999999999,
+   "e": 4.6
+  },
+  {
+   "w": "the",
+   "s": 4.6,
+   "e": 4.72
+  },
+  {
+   "w": "cows.",
+   "s": 4.72,
+   "e": 5.06
+  },
+  {
+   "w": "Yay.",
+   "s": 5.34,
+   "e": 5.54
+  },
+  {
+   "w": "But",
+   "s": 6.38,
+   "e": 6.5
+  },
+  {
+   "w": "really,",
+   "s": 6.5,
+   "e": 6.92
+  },
+  {
+   "w": "they",
+   "s": 7.16,
+   "e": 7.4799999999999995
+  },
+  {
+   "w": "have",
+   "s": 7.4799999999999995,
+   "e": 8.66
+  },
+  {
+   "w": "quite",
+   "s": 8.66,
+   "e": 8.84
+  },
+  {
+   "w": "a",
+   "s": 8.84,
+   "e": 8.98
+  },
+  {
+   "w": "story.",
+   "s": 8.98,
+   "e": 9.32
+  },
+  {
+   "w": "And",
+   "s": 11.380000000000004,
+   "e": 11.800000000000002
+  },
+  {
+   "w": "for",
+   "s": 11.800000000000002,
+   "e": 12.22
+  },
+  {
+   "w": "us",
+   "s": 12.22,
+   "e": 12.379999999999999
+  },
+  {
+   "w": "here",
+   "s": 12.379999999999999,
+   "e": 12.56
+  },
+  {
+   "w": "in",
+   "s": 12.56,
+   "e": 12.66
+  },
+  {
+   "w": "New",
+   "s": 12.66,
+   "e": 12.799999999999999
+  },
+  {
+   "w": "England,",
+   "s": 12.799999999999999,
+   "e": 13.04
+  },
+  {
+   "w": "that",
+   "s": 13.08,
+   "e": 13.22
+  },
+  {
+   "w": "story",
+   "s": 13.22,
+   "e": 13.56
+  },
+  {
+   "w": "begins",
+   "s": 13.56,
+   "e": 14.06
+  },
+  {
+   "w": "in",
+   "s": 14.06,
+   "e": 14.379999999999999
+  },
+  {
+   "w": "jolly",
+   "s": 14.379999999999999,
+   "e": 14.66
+  },
+  {
+   "w": "old",
+   "s": 14.66,
+   "e": 14.879999999999999
+  },
+  {
+   "w": "England.",
+   "s": 14.879999999999999,
+   "e": 15.24
+  },
+  {
+   "w": "So",
+   "s": 15.9,
+   "e": 16.1
+  },
+  {
+   "w": "tonight,",
+   "s": 16.1,
+   "e": 16.42
+  },
+  {
+   "w": "I'm",
+   "s": 16.46,
+   "e": 16.64
+  },
+  {
+   "w": "going",
+   "s": 16.64,
+   "e": 16.720000000000002
+  },
+  {
+   "w": "to",
+   "s": 16.720000000000002,
+   "e": 16.8
+  },
+  {
+   "w": "talk",
+   "s": 16.8,
+   "e": 17.12
+  },
+  {
+   "w": "a",
+   "s": 17.12,
+   "e": 17.32
+  },
+  {
+   "w": "lot",
+   "s": 17.32,
+   "e": 17.560000000000002
+  },
+  {
+   "w": "about",
+   "s": 17.560000000000002,
+   "e": 17.82
+  },
+  {
+   "w": "England.",
+   "s": 17.82,
+   "e": 18.3
+  }
+ ]
+}
