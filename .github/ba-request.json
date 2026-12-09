@@ -2,15 +2,17 @@
  "mode": "scout",
  "min_minutes": 10,
  "max": 40,
- "rows": 15,
+ "rows": 12,
  "inspect": 10,
  "transcribe_from_minute": 2,
  "transcribe_minutes": 25,
  "max_quotes": 30,
  "skip": [
+  "ia:20240229-r-7",
   "ia:ACloserLookAtMalagaIsland",
   "ia:BenzionMiller13june2012YiddishBookCenter",
   "ia:Episode12-TheDSLRWorkshop",
+  "ia:LuckyPeachTVVideoArchive",
   "ia:MaineInTheWarOf1812",
   "ia:MosesGreenleafMainesFirstMapmaker_109",
   "ia:NathanielHawthorneAmongTheShakers",
@@ -21,6 +23,7 @@
   "ia:ai-tools-not-gods-book-talk",
   "ia:artist-conversation-khalilah-sabree-and-imam-khalil-abdullah",
   "ia:athena-unbound",
+  "ia:frugal-gourmet",
   "ia:in-through-the-side-door",
   "ia:preserving-government-information-book-talk",
   "ia:the-public-domain",
@@ -54,12 +57,20 @@
   "ia:zo_192_Artist_and_Curator_Conversation__Ren__e_Cox_and_Klaudia_Ofwona_Draber",
   "ia:zo_198_sarah_lee_elson_class_of_1984_international_artist-in-residence_talk__liu_xiaodong"
  ],
+ "terms": [
+  "NASA scientist interview",
+  "USGS scientist interview",
+  "NOAA scientist",
+  "woodworking demonstration",
+  "cooking demonstration",
+  "gardening lecture"
+ ],
  "ia_queries": [
-  "subject:(cooking OR baking OR recipe OR \"cooking demonstration\")",
-  "subject:(woodworking OR carpentry OR woodturning OR \"furniture making\")",
-  "subject:(gardening OR horticulture OR \"master gardener\" OR composting)",
-  "subject:(entrepreneurship OR \"small business\" OR entrepreneur)",
-  "subject:(\"how to\" OR diy OR craft OR knitting OR quilting) AND subject:(demonstration OR tutorial OR workshop)",
-  "subject:(science OR astronomy OR geology) AND subject:(lecture OR talk OR interview OR explainer)"
+  "subject:(\"author talk\" OR \"book talk\") AND subject:(library) AND -licenseurl:*nc* AND -licenseurl:*nd* AND -licenseurl:*sa*",
+  "subject:(\"oral history\") AND subject:(work OR career OR farming OR hobby OR craft) AND -licenseurl:*nc* AND -licenseurl:*nd* AND -licenseurl:*sa*",
+  "subject:(\"study skills\" OR career OR \"career advice\" OR \"job search\") AND -licenseurl:*nc* AND -licenseurl:*nd* AND -licenseurl:*sa*",
+  "subject:(travel OR travelogue) AND subject:(talk OR lecture OR presentation) AND -licenseurl:*nc* AND -licenseurl:*nd* AND -licenseurl:*sa*",
+  "subject:(fitness OR exercise OR coaching OR yoga) AND subject:(tips OR instruction OR class) AND -licenseurl:*nc* AND -licenseurl:*nd* AND -licenseurl:*sa*",
+  "subject:(cooking OR baking OR woodworking OR gardening OR beekeeping OR quilting) AND -licenseurl:*nc* AND -licenseurl:*nd* AND -licenseurl:*sa*"
  ]
 }

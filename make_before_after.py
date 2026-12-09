@@ -67,7 +67,7 @@ def length_words(seconds, kind):
 
 
 def plain(s):
-    s = " ".join(s) if isinstance(s, list) else (s or "")
+    s = " ".join(map(str, s)) if isinstance(s, list) else ("" if s is None else str(s))   # Commons metadata can be numbers
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
 
