@@ -219,6 +219,97 @@
     "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
     "license_checked_utc": "2026-12-02T03:06:02Z"
    }
+  },
+  {
+   "id": "sc-09-nova",
+   "type": "showcase",
+   "file": "videos/showcase/sc-09-nova.mp4",
+   "caption": "One 10-minute interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: NASA's Scientific Visualization Studio, Public Domain. framerelay.app",
+   "yt_title": "One long interview, 3 ready-to-post clips #shorts",
+   "source": {
+    "page": "https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Star_light,_star_bright,_check_out_the_evening_sky_on_your_Halloween_walk_tonight_(SVS14704_-_RebekahCannedInterview).webm",
+    "title": "NASA Interview Opportunity- Star light, star bright, check out the evening sky on your Halloween walk tonight (SVS14704 - RebekahCannedInterview).webm",
+    "credited_as": "NASA's Scientific Visualization Studio",
+    "license": "Public Domain",
+    "license_url": "",
+    "license_checked_utc": "2026-12-09T17:53:57Z"
+   },
+   "promo": "holiday50"
+  },
+  {
+   "id": "sc-10-red-moon",
+   "type": "showcase",
+   "file": "videos/showcase/sc-10-red-moon.mp4",
+   "caption": "One 10-minute interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: NASA's Scientific Visualization Studio, Public Domain. framerelay.app",
+   "yt_title": "One long interview, 3 ready-to-post clips #shorts",
+   "source": {
+    "page": "https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Skywatchers%E2%80%99_Delight!_Chat_with_NASA_About_How_YOU_Can_See_Next_Weekend%E2%80%99s_Total_Lunar_Eclipse_(SVS14151_-_NoahPetro_1).webm",
+    "title": "NASA Interview Opportunity- Skywatchers’ Delight! Chat with NASA About How YOU Can See Next Weekend’s Total Lunar Eclipse (SVS14151 - NoahPetro 1).webm",
+    "credited_as": "NASA's Scientific Visualization Studio",
+    "license": "Public Domain",
+    "license_url": "",
+    "license_checked_utc": "2026-12-09T17:55:13Z"
+   }
+  },
+  {
+   "id": "sc-11-barns",
+   "type": "showcase",
+   "file": "videos/showcase/sc-11-barns.mp4",
+   "caption": "One 60-minute talk, one moment worth posting, turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Richard Erwin & Patti Mikkelsen, CC0. framerelay.app",
+   "yt_title": "One long talk into a ready-to-post clip #shorts",
+   "source": {
+    "page": "https://archive.org/details/OurBarnsAHistoryOfTheBarnsOfMaine_471",
+    "title": "Our Barns: A History of the Barns of Maine",
+    "credited_as": "Richard Erwin & Patti Mikkelsen",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "license_checked_utc": "2026-12-09T17:57:03Z"
+   }
+  },
+  {
+   "id": "sc-12-lighthouse",
+   "type": "showcase",
+   "file": "videos/showcase/sc-12-lighthouse.mp4",
+   "caption": "One 55-minute documentary, one moment worth posting, turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Patti Mikkelsen, Public Domain. framerelay.app",
+   "yt_title": "One long documentary into a ready-to-post clip #shorts",
+   "source": {
+    "page": "https://archive.org/details/SeguinIslandALoftyGemNearGeorgetownMaine",
+    "title": "Seguin Island: A Lofty Gem Near Georgetown, Maine",
+    "credited_as": "Patti Mikkelsen",
+    "license": "Public Domain",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "license_checked_utc": "2026-12-09T18:10:17Z"
+   }
+  },
+  {
+   "id": "sc-13-victorian-letters",
+   "type": "showcase",
+   "file": "videos/showcase/sc-13-victorian-letters.mp4",
+   "caption": "One 46-minute talk, one moment worth posting, turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Richard Erwin, Patti Mikkelsen & Brian Soucy, CC0. framerelay.app",
+   "yt_title": "One long talk into a ready-to-post clip #shorts",
+   "source": {
+    "page": "https://archive.org/details/LettersOfANewGloucesterVictorianTeenager",
+    "title": "Letters of a New Gloucester Victorian Teenager",
+    "credited_as": "Richard Erwin, Patti Mikkelsen & Brian Soucy",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "license_checked_utc": "2026-12-09T18:00:21Z"
+   }
+  },
+  {
+   "id": "sc-14-mind-map",
+   "type": "showcase",
+   "file": "videos/showcase/sc-14-mind-map.mp4",
+   "caption": "One 15-minute lecture, one moment worth posting, turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Richard M. Gray, Ph.D., CC BY. framerelay.app",
+   "yt_title": "One long lecture into a ready-to-post clip #shorts",
+   "source": {
+    "page": "https://archive.org/details/RichardM.Gray_Ph.D.HowtoMindMap",
+    "title": "How to Mind Map",
+    "credited_as": "Richard M. Gray, Ph.D.",
+    "license": "CC BY 2.5",
+    "license_url": "http://creativecommons.org/licenses/by/2.5/",
+    "license_checked_utc": "2026-12-09T18:17:18Z"
+   }
   }
  ],
  "hashtags": "#podcasting #youtubeshorts #contentcreator #repurposing"
