@@ -1,0 +1,110 @@
+[    9.7] 2023 was the year of finding out, right?
+[   14.5] We have been juicing the climate with our fossil fuel emissions for centuries now,
+[   22.5] and we have seen this rise of temperature over two degrees Fahrenheit since the 19th century,
+[   29.5] which is a really big deal when you compare it to other temperature changes that the planet has seen.
+[   35.9] The last ice ages were only about 10 degrees Fahrenheit colder,
+[   40.1] and so we've already warmed two degrees Fahrenheit, a fifth of an ice age, but in the other direction.
+[   46.5] And so these are really large changes for the planet, and we are seeing the impacts of those.
+[   54.7] We're seeing those impacts in heat waves, in intense rainfall, in sea level rise,
+[   61.1] and those are having clear effects, and people are being impacted very directly by these changes
+[   68.9] that are tied to this large-scale climate change.
+[   72.5] So why was 2023 special?
+[   76.7] It was just the year when all of those things kind of all came together, right?
+[   83.1] The natural variability, perhaps the volcanoes, perhaps the changes in aerosols,
+[   88.9] but most of all the changes in greenhouse gases that are pushing us into a world
+[   95.5] that we have not experienced before.
+[  103.1] So El Nino, La Nino are our natural ocean atmosphere phenomena,
+[  110.5] and we know that they have an impact on the global mean temperatures
+[  115.7] with the El Nino's causing it to be slightly warmer, La Nino's slightly cooler,
+[  120.5] and that sits on top of the long-term trends.
+[  129.2] So the way that we keep track of what's going on is we use temperature anomalies,
+[  135.4] and it turns out that if you have a weather station that's, say, here in New York City,
+[  143.8] and you compare it to a weather station in Washington, DC, or Montreal,
+[  149.2] they tell very different stories about the absolute temperature, right?
+[  152.8] So Montreal is colder, Washington, DC is often warmer,
+[  157.0] but when they move up and down, when there's a month that is warmer or colder,
+[  161.6] it's basically the same in all three locations.
+[  165.2] And so by looking at the anomalies, how much warmer it is than normal for that particular point,
+[  172.8] and then you look at those anomalies at all those different points,
+[  175.8] and you can average those, it turns out that you can fill out the gaps much more effectively.
+[  186.9] The key thing to take away from all of this is that the long-term trends are pretty much relentlessly up.
+[  197.9] We are very interested in the weather of any particular year,
+[  202.9] the extremes of any particular year, because those are the things that impact us.
+[  207.9] But the key difference between, say, this decade and the decade before
+[  212.9] and the decade before that is that the temperatures have been rising because of our activities,
+[  219.9] because of principally the burning of fossil fuel.
+[  222.9] And we're going to continue to have records be broken,
+[  229.9] because that baseline is moving all the time.
+[  232.9] And then the weather is sitting on top of that,
+[  235.9] and so when the weather is warmer than normal, then we're going to get these records.
+[  239.9] But even when it's cooler than normal, we don't go back to what it was.
+[  243.9] We're still on that higher baseline.
+[  247.9] So we have lots of ways to assess how warm the planet is.
+[  258.2] In recent decades we have satellites, we have lots of weather monitoring,
+[  264.2] we have the boys in the ocean, we're actually pretty well instrumented right now.
+[  270.2] As you go back further in time, we have the weather stations,
+[  274.2] the history of those that goes back effectively to the mid-19th century.
+[  282.2] Before that we have a few weather stations, the early adopters, for instance,
+[  288.2] in New York and London and Paris.
+[  291.2] But we have to rely on more indirect measures.
+[  294.2] So we keep track of historical movements in mountain glaciers.
+[  300.2] We can measure things like tree rings that give us a sense of how warm, cold,
+[  307.2] dry the climate was when those trees grew.
+[  311.2] We can look at ice cores in Greenland, in the Alps, in Antarctica,
+[  317.2] that tells us something about how the climate was then.
+[  321.2] And there are other proxies, there are corals, have rings just like trees,
+[  327.2] and there are cave records that have very high resolution records as well.
+[  334.2] We have pollen records that tell us what kinds of plants lived where,
+[  338.2] and that's a reflection of the climate changes as well.
+[  342.2] And with all of that we can piece together records of climate
+[  347.2] that go beyond the instrumental record, that go through the last 2000 years,
+[  354.2] through the Holocene back into the ice ages, 20,000 years ago, 100,000 years ago.
+[  361.2] And we can build a picture of the changes in climate and why they changed,
+[  366.2] that stretches back many, many hundreds of thousands to millions of years.
+[  372.2] And so when we say that what's happening now is special,
+[  377.2] we're not just saying that because it's happening to us,
+[  382.2] we can say it with that full context of all the other things that we've seen happen in the past.
+[  393.8] So the work that we do here at GIS involves observations,
+[  398.8] and keeping track of all of those things, it involves explaining what the observations are coming from.
+[  405.8] How do we know why things change?
+[  408.8] And that involves modeling, so we do a lot of climate simulation here.
+[  413.8] And then we have other sources of information that we can rely on to evaluate those models,
+[  425.2] to evaluate those conclusions from remote sensing,
+[  429.2] from the air's product or the changes in sea ice that we get from microwaves,
+[  437.2] or the changes in the ice sheets that we get from grace and the other instruments like ISAT.
+[  446.2] All of those things give us a picture of what's happening,
+[  451.2] that we have to evaluate and we have to explain why that's happening.
+[  454.2] We do that with models.
+[  456.2] And once we have models that we have demonstrated as skillful,
+[  460.2] telling us why things are happening, why things are changing now,
+[  464.2] we can then use those for projections and we can help then people work out
+[  469.2] how things are going to change in the future, depending on what we do,
+[  473.2] but how things might change in the future, what we might expect,
+[  477.2] what we might need to be planning for, and how we can make better decisions
+[  482.2] about energy, about climate, and about our place in that climate.
+[  488.2] The Ghana Institute for Space Studies here in New York was set up in the early 1960s
+[  500.5] to provide a connection between NASA and the academic community.
+[  505.5] And so it was very much an ideas shop.
+[  508.5] And so we spent a lot of time with new postdocs and workshops
+[  513.5] on topics associated with the formation of galaxies and black holes
+[  519.5] and the planetary program and Voyager.
+[  523.5] And we were involved very early on in some of the missions to Venus and Jupiter.
+[  530.5] And then as a lot of the planetary work kind of wound down
+[  536.5] and NASA pivoted towards its mission to planet Earth,
+[  541.5] we used our expertise in understanding literally the clouds of Venus
+[  547.5] and the clouds and dynamics of Jupiter.
+[  551.5] And then we took that and we started to think about how you would do the same thing for the Earth.
+[  556.5] And that was the birth of guests as a climate modeling institution.
+[  564.5] And then we started doing that in the late 70s.
+[  570.5] And then it was important to say, well, what are we going to compare these models to?
+[  577.5] Where are the datasets that we need to validate these models?
+[  581.5] And at the time, there wasn't a global mean temperature record that existed.
+[  588.5] There were weather stations, there were efforts that people had made to put together
+[  592.5] European or maybe Northern Hemisphere records.
+[  596.5] But there wasn't a global record.
+[  598.5] And so we were the first people to put that together in the late 1970s,
+[  605.5] in 1981 I think was the first time we published that.
+[  609.5] And we've been keeping track of what's been happening to temperature since the early 1980s.
+[  616.5] And so that's now over 40 years that we have been keeping track of that.
+[  621.5] And the estimates have got better. We have more data now, a lot more data has been digitized.
+[  626.5] We have longer time series. And we have a better understanding of how to...

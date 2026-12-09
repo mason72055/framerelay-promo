@@ -1,0 +1,154 @@
+[
+ {
+  "start": 31.7,
+  "end": 58.3,
+  "text": "And it's my great pleasure tonight to welcome you to our special lecture. Our guest speaker is the distinguished Hughes Rogers Professor of Music at Princeton University, Kofi Agawu. Professor Agawu has taught major institutions around the world from the University of Ghana, Hong Kong University, King's College London, and Yale University, to pick just one each from four continents, among others.",
+  "crop_x": 0.48,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 58.3,
+  "end": 77.2,
+  "text": "Professor Agawu is the author of five books and lectures on topics, ranging from music analysis of numerous music to tonality as a colonizing force, excuse me, in African music. His books demonstrate a phenomenal breadth of scholarly inquiry.",
+  "crop_x": 0.45,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 84.7,
+  "end": 110.3,
+  "text": "The Expressive, and Structural Aspects of Classical Music by composers like Haydn, Mozart, and Beethoven in a discussion of possible semiotic meanings. Excuse me. His second book, African Rhythm, a Northern A-way perspective, takes a more holistic approach to the study of rhythm, grounded in language and broader cultural contributions to rhythmic expression.",
+  "crop_x": 0.45,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 110.3,
+  "end": 138.0,
+  "text": "Professor Agawu's third book was the first that I encountered, representing African music, post-colonial notes, queries, positions. Here he shifts the focus from subject to scholar and confronts the study and critique of African music, raising important questions about the way in which we think and talk about music. His next book continues the work he began in Playing with Science, music as discourse, semiotic adventures, and romantic music.",
+  "crop_x": 0.45,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 138.0,
+  "end": 152.2,
+  "text": "It shows Dr. Agawu's unique approach to dealing with questions of musical meaning and romantic music. Professor Agawu's latest book, from which the topic of this evening's lecture is drawn, is the African Imagination in Music.",
+  "crop_x": 0.44,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 187.1,
+  "end": 210.9,
+  "text": "I'd like to thank David Plilar for this kind invitation and for arranging things so expertly. The book I've been asked to talk about the African Imagination in Music is an introduction to black African music published last year by Oxford University Press. Here's what I say on the opening page of the introduction quote.",
+  "crop_x": 0.43,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 214.0,
+  "end": 241.5,
+  "text": "African music remains one of the most vital repositories performed today. Its history reaches back into ancient times. Its continued cultivation on the continent is as alive and human-centered as it ever was. And its worldwide influence is deep, subtle, and profound. This book is designed to support exploration of some of the core features of African music.",
+  "crop_x": 0.47,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 269.0,
+  "end": 295.4,
+  "text": "I'm not seeking to do Africa from scratch complete with maps and photos, nor do I wish to peddle Africa to its historical oppressors. I aim rather to reach readers who like to listen to African music and for whom a modest elaboration of its core features might deepen appreciation. What do I mean by African music?",
+  "crop_x": 0.47,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 493.6,
+  "end": 520.7,
+  "text": "So it specifies, I don't know, some of you will know it, I specify things like aerophones, which are wind instruments, cordophones, string instruments, ideophones, self-sounding instruments, and membraneophones, drums. I reject this classification system, and suggest instead that we pay attention to indigenous ideas about musical instruments, including their names, a number of which are onomatopoeic.",
+  "crop_x": 0.45,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 520.7,
+  "end": 541.4,
+  "text": "It's better to say dung dung than to say talking drum. The chapter ends with commentary on individual instruments like voice, hand clap, drum, and so on, and on ensembles, especially those that cultivate heterogeneous sound ideal.",
+  "crop_x": 0.46,
+  "hook_top": 892,
+  "face_frames": 2
+ },
+ {
+  "start": 552.0,
+  "end": 567.3,
+  "text": "I suggest that you will get a lot more out of listening to African music if you know African languages, or at least alert to the imprint of language as both sound and sense on music.",
+  "crop_x": 0.48,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 582.2,
+  "end": 608.5,
+  "text": "Second, talking drums, that is rendering speech on drums, or mimicking the rendition of speech on drums, is the second level, pretend talking drumming, if you like. Third, song, which is an amalgam of word and tone, and those of you who think I'm old fashioned, I will find a discussion here of a hip-life song by Omar Hennipuzu, a Ghanaian rapper.",
+  "crop_x": 0.46,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 614.4,
+  "end": 639.7,
+  "text": "The fifth is ideophones, or picture words, a German's called it, loud builder. These are marked words that vividly depict sensory perception. And it's a linguistic phenomenon that has a musical dimension. And finally, a certain linguistic residue in performance sensibility.",
+  "crop_x": 0.49,
+  "hook_top": 895,
+  "face_frames": 2
+ },
+ {
+  "start": 639.7,
+  "end": 668.7,
+  "text": "This is one of those things where I think there's something there, but I can't really nail it down. And so I put it there as a suggestion. Chapter four is about rhythm, which I will return to. Chapter five makes a case for melody because African music, surprisingly, is not normally credited with great melodic imagination. One scholar says that, quote, melody is not one of the essential features of African traditional music.",
+  "crop_x": 0.45,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 719.7,
+  "end": 745.7,
+  "text": "Chapter six discusses form. Another of those domains with elaboration by African musicians has not garnered much praise. But all you have to do is pay close attention to the ingenuity with which performers deploy techniques like call and response, variation form, and even moment form to see how nuanced this aspect of African music can be.",
+  "crop_x": 0.48,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 745.7,
+  "end": 774.7,
+  "text": "I end the chapter with a suggestion that many African forms are strategically partial. That is to say, they incorporate Holes, H-O-L-E-S, not phantom Holes, W-H-O-L-E-S. You see, if you have a music that is implicated in society, its traces will always require completion outside the narrow confines of the music itself.",
+  "crop_x": 0.47,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 774.7,
+  "end": 800.7,
+  "text": "Chapter seven deals with harmony, forms of simultaneous doing, singing together, playing together. And I explore varieties of parallelism, like singing in parallel thirds or parallel fourths in different performing practices. I also touch on modality and inevitably on the influence of European functional harmony, mostly as Handel and Mendelssohn.",
+  "crop_x": 0.5,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 857.6,
+  "end": 881.8,
+  "text": "So let me turn now to my main task this evening, which is to talk about rhythm. I'm going to read you parts of chapter four, play you a number of recorded examples, and then we can have a discussion afterwards. So the rhythmic imagination in African music. By common consent, rhythm is the distinctive element in African music.",
+  "crop_x": 0.47,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 882.7,
+  "end": 910.0,
+  "text": "If European music is specially marked by the rich variety of its forms and the splendor of its harmonies, African music is similarly marked by the fascination of its rhythms. Africans have not merely cultivated their sense of rhythm far beyond ours, but must have started with a superior sense of rhythm. This has to be a British writer, right, from the S.W.E.F. ward. End of quote.",
+  "crop_x": 0.46,
+  "hook_top": 900,
+  "face_frames": 3
+ }
+]

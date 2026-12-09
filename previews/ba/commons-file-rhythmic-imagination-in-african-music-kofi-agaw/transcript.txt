@@ -1,0 +1,408 @@
+[    0.4] From the Library of Congress in Washington DC.
+[   23.2] Good evening, everybody.
+[   24.9] My name is David Plyler, and I'm a music specialist in the concert office
+[   28.8] of the Music Division at Library of Congress.
+[   31.7] And it's my great pleasure tonight to welcome you
+[   34.0] to our special lecture.
+[   35.7] Our guest speaker is the distinguished Hughes Rogers Professor
+[   39.0] of Music at Princeton University, Kofi Agawu.
+[   43.0] Professor Agawu has taught major institutions around the world
+[   46.7] from the University of Ghana, Hong Kong University,
+[   49.8] King's College London, and Yale University,
+[   52.9] to pick just one each from four continents, among others.
+[   58.3] Professor Agawu is the author of five books and lectures on topics,
+[   63.2] ranging from music analysis of numerous music
+[   66.6] to tonality as a colonizing force, excuse me, in African music.
+[   72.8] His books demonstrate a phenomenal breadth
+[   75.0] of scholarly inquiry.
+[   77.2] In his first book, Playing with Signs,
+[   79.8] A Semiotic Interpretation of Classical Music, Dr. Agawu Explorers,
+[   84.7] The Expressive, and Structural Aspects of Classical Music
+[   88.6] by composers like Haydn, Mozart, and Beethoven
+[   92.0] in a discussion of possible semiotic meanings.
+[   95.2] Excuse me.
+[   98.6] His second book, African Rhythm, a Northern A-way perspective,
+[  102.2] takes a more holistic approach to the study of rhythm,
+[  105.1] grounded in language and broader cultural contributions
+[  107.9] to rhythmic expression.
+[  110.3] Professor Agawu's third book was the first that I encountered,
+[  113.4] representing African music, post-colonial notes,
+[  116.7] queries, positions.
+[  118.6] Here he shifts the focus from subject to scholar
+[  121.8] and confronts the study and critique of African music,
+[  124.8] raising important questions about the way in which we think
+[  127.8] and talk about music.
+[  130.1] His next book continues the work he began in Playing with Science,
+[  134.2] music as discourse, semiotic adventures, and romantic music.
+[  138.0] It shows Dr. Agawu's unique approach to dealing
+[  140.6] with questions of musical meaning and romantic music.
+[  144.8] Professor Agawu's latest book, from which the topic
+[  147.0] of this evening's lecture is drawn,
+[  149.4] is the African Imagination in Music.
+[  152.2] Please join me in welcoming Kofi Agawu.
+[  169.0] We're just getting set up here, so it'll be on ours.
+[  181.6] Okay, so it's an honor to have been invited to speak here
+[  185.0] at the Library of Congress this evening.
+[  187.1] I'd like to thank David Plilar for this kind invitation
+[  191.1] and for arranging things so expertly.
+[  194.5] The book I've been asked to talk
+[  196.5] about the African Imagination in Music is an introduction
+[  200.9] to black African music published last year
+[  203.3] by Oxford University Press.
+[  205.4] Here's what I say on the opening page of the introduction quote.
+[  210.9] In its richness and diversity,
+[  214.0] African music remains one
+[  215.6] of the most vital repositories performed today.
+[  218.5] Its history reaches back into ancient times.
+[  222.3] Its continued cultivation on the continent is as alive
+[  226.5] and human-centered as it ever was.
+[  229.8] And its worldwide influence is deep, subtle, and profound.
+[  235.1] This book is designed to support exploration
+[  238.8] of some of the core features of African music.
+[  241.5] For the most part, emphasis is placed on the music itself
+[  245.6] rather than on external factors.
+[  248.9] End of that quote.
+[  250.5] And if you sense anything polemical at all
+[  252.6] about that introduction, your sense in something that is real.
+[  256.5] So my approach is not to sell you facts or alternative facts
+[  260.8] about African music, but to find creative ways
+[  265.3] of supporting your own exploration of it.
+[  269.0] I'm not seeking to do Africa from scratch complete
+[  273.1] with maps and photos, nor do I wish to peddle Africa
+[  277.4] to its historical oppressors.
+[  280.3] I aim rather to reach readers who like to listen
+[  284.1] to African music and for whom a modest elaboration
+[  287.7] of its core features might deepen appreciation.
+[  293.1] What do I mean by African music?
+[  295.4] African music is music conceived, created,
+[  298.1] and performed at least in the first instance
+[  300.6] by African peoples.
+[  302.8] It includes vast repertories of pre-colonial origins.
+[  307.2] We call that traditional music.
+[  309.4] Others of more recent vintage associated
+[  311.9] with the popular sphere, we call that popular music.
+[  314.9] And still others produced in a mold of art composed music.
+[  319.3] We call that art music.
+[  321.3] My book focuses on traditional music,
+[  323.7] but includes examples of popular and art music.
+[  328.6] So let me just start off by playing you an example
+[  331.1] of the kind of traditional music that I write about.
+[  334.4] This is a southern evidence called abacha.
+[  358.3] This is going to be a very long evening if you're just going
+[  391.1] to sit and not move in any way to this music.
+[  395.4] It's impossible to just sit and listen quietly.
+[  399.7] Okay, so my book has eight chapters, and I just want
+[  402.8] to start by saying a few words about each of them
+[  405.4] so that you get a sense of the project as a whole.
+[  409.2] After that, I'll focus on the fourth chapter,
+[  411.5] which deals with rhythm.
+[  413.8] So chapter one, music and in society explores the uncommonly
+[  420.2] close connection between music and society,
+[  423.5] reminding us that music is a part of society,
+[  427.3] not apart from it.
+[  431.1] I identify three important locations for music making
+[  434.8] as work, ritual and entertainment.
+[  438.0] I discuss the role of music in the life cycle
+[  440.7] with particular reference to death, and I end the chapter
+[  443.9] with reflections on the nature of the relationship
+[  446.1] between musical structure and social structure,
+[  449.3] and in particular the role of circles
+[  452.3] in various conceptualizations of music's social attachments.
+[  458.2] Chapter two on musical instruments acknowledges the incredible
+[  462.8] number of sound producing objects found
+[  465.9] on the African continent.
+[  467.7] There's been a great deal of research on musical instruments,
+[  470.4] and since part of my aim in the book is to introduce some
+[  474.2] of the scholarship as well, I cite a handful of writings
+[  478.2] by 18th and 19th century explorers.
+[  482.1] Now there's a famous classification system devised
+[  485.7] by two Germans on the eve of the first war horn bustle and zacks,
+[  490.2] which is a main state of scholarship on African music.
+[  493.6] So it specifies, I don't know, some of you will know it,
+[  496.7] I specify things like aerophones, which are wind instruments,
+[  499.8] cordophones, string instruments,
+[  502.0] ideophones, self-sounding instruments,
+[  504.0] and membraneophones, drums.
+[  506.7] I reject this classification system,
+[  509.4] and suggest instead that we pay attention
+[  511.9] to indigenous ideas about musical instruments,
+[  515.9] including their names, a number of which are onomatopoeic.
+[  520.7] It's better to say dung dung than to say talking drum.
+[  525.8] The chapter ends with commentary on individual instruments
+[  529.4] like voice, hand clap, drum, and so on, and on ensembles,
+[  535.0] especially those that cultivate heterogeneous sound ideal.
+[  541.4] Chapter three, which is my personal favorite,
+[  544.4] explores what I believe is a deep and profound relationship
+[  549.0] between language and music.
+[  552.0] I suggest that you will get a lot more out of listening
+[  555.6] to African music if you know African languages,
+[  559.4] or at least alert to the imprint of language
+[  563.6] as both sound and sense on music.
+[  567.3] The topic is huge, so I focus on just six subtopics,
+[  571.4] first, the relationship between speech tones and melody,
+[  576.7] and this because, as you know, many indigenous African languages
+[  580.4] are tone languages.
+[  582.2] Second, talking drums, that is rendering speech on drums,
+[  586.8] or mimicking the rendition of speech on drums,
+[  590.4] is the second level, pretend talking drumming, if you like.
+[  594.4] Third, song, which is an amalgam of word and tone,
+[  598.7] and those of you who think I'm old fashioned,
+[  600.8] I will find a discussion here of a hip-life song
+[  603.4] by Omar Hennipuzu, a Ghanaian rapper.
+[  608.5] Then the fourth thing is meta-language, which is language,
+[  612.2] about language.
+[  614.4] The fifth is ideophones, or picture words,
+[  618.8] a German's called it, loud builder.
+[  621.4] These are marked words that vividly depict sensory perception.
+[  629.0] And it's a linguistic phenomenon that has a musical dimension.
+[  633.4] And finally, a certain linguistic residue
+[  638.1] in performance sensibility.
+[  639.7] This is one of those things where I think there's something there,
+[  643.2] but I can't really nail it down.
+[  645.2] And so I put it there as a suggestion.
+[  647.5] Chapter four is about rhythm, which I will return to.
+[  650.8] Chapter five makes a case for melody
+[  653.8] because African music, surprisingly,
+[  657.1] is not normally credited with great melodic imagination.
+[  661.8] One scholar says that, quote, melody
+[  664.0] is not one of the essential features
+[  666.8] of African traditional music.
+[  668.7] And of quote, while another, a very distinguished one,
+[  672.4] writes that quote, rhythmic interests often compensate
+[  676.4] for the absence of melody or the lack of melodic sophistication.
+[  681.8] And of quote, this is actually a textbook,
+[  684.7] but I will not mention the author's name.
+[  687.7] These claims ought to be interrogated and not accepted
+[  691.4] on face value.
+[  692.4] So by way of a counter assertion, I analyze a few songs,
+[  697.7] an acha, entertainment song, a lullaby of them,
+[  701.1] kundo, an apafu lament, a song by fella, and an avid dirge,
+[  706.1] to show that if you approach melody as meaningful utterance,
+[  710.8] then the idea that there are any deficits
+[  713.7] in African melodic imagination becomes frankly unintelligible.
+[  719.7] Chapter six discusses form.
+[  722.6] Another of those domains with elaboration
+[  724.8] by African musicians has not garnered much praise.
+[  728.1] But all you have to do is pay close attention
+[  731.3] to the ingenuity with which performers deploy techniques
+[  735.3] like call and response, variation form, and even moment form
+[  741.1] to see how nuanced this aspect of African music can be.
+[  745.7] I end the chapter with a suggestion
+[  748.0] that many African forms are strategically partial.
+[  751.8] That is to say, they incorporate Holes, H-O-L-E-S,
+[  756.7] not phantom Holes, W-H-O-L-E-S.
+[  761.2] You see, if you have a music that is implicated in society,
+[  765.0] its traces will always require completion
+[  768.4] outside the narrow confines of the music itself.
+[  774.7] Chapter seven deals with harmony, forms of simultaneous doing,
+[  778.9] singing together, playing together.
+[  781.0] And I explore varieties of parallelism,
+[  784.0] like singing in parallel thirds or parallel fourths
+[  788.7] in different performing practices.
+[  791.2] I also touch on modality and inevitably
+[  794.3] on the influence of European functional harmony,
+[  798.2] mostly as Handel and Mendelssohn.
+[  800.7] The book ends with a chapter on appropriation.
+[  806.8] We all know that African music has gone global,
+[  809.8] that it is regularly appropriated by musicians
+[  813.4] around the world, musicians in the popular music business,
+[  816.7] as well as composers of art music like Steve Reich,
+[  820.0] Ligatti, what are the ethics and aesthetics
+[  824.4] of such acts of appropriation?
+[  827.6] I suggest the terms in which such questions might be answered,
+[  831.8] and I conclude by acknowledging the work
+[  834.2] of Africa's own art music composers.
+[  837.6] In this case, two Nigerian composers, Joshua Uzwegwe,
+[  841.5] and Fred Ho.
+[  843.7] So these are some of the topics covered
+[  846.1] in the African imagination.
+[  848.3] In music, for a mere $27.95, you can explore them further
+[  854.8] if you are so inclined.
+[  857.6] So let me turn now to my main task this evening,
+[  860.1] which is to talk about rhythm.
+[  862.6] I'm going to read you parts of chapter four,
+[  865.2] play you a number of recorded examples,
+[  868.3] and then we can have a discussion afterwards.
+[  872.7] So the rhythmic imagination in African music.
+[  876.8] By common consent, rhythm is the distinctive element
+[  880.6] in African music.
+[  882.7] If European music is specially marked
+[  886.2] by the rich variety of its forms and the splendor of its harmonies,
+[  890.3] African music is similarly marked by the fascination of its rhythms.
+[  894.6] Africans have not merely cultivated their sense of rhythm far beyond ours,
+[  899.8] but must have started with a superior sense of rhythm.
+[  903.9] This has to be a British writer, right, from the S.W.E.F. ward.
+[  908.6] End of quote.
+[  910.0] Here's one from Guntha Shula, who is well-known
+[  913.1] as a conductor, scholar of jazz, composer, and so on, quote.
+[  917.5] In respect to rhythm, African music is unquestionably
+[  922.1] the world's most complex music, end of quote.
+[  926.6] And finally, here's a colorful one from a book review.
+[  930.8] The book is A.M. Jones's magnum opus.
+[  933.7] It's a book called Studies in African Music.
+[  936.1] It's from 1959, it's not a book by now.
+[  938.6] The review is by a chap who was actually
+[  941.7] a missionary to Nigeria in the 1950s and 60s, quote.
+[  947.4] Jones's book introduces us into a strange and chanted world
+[  952.6] of pure sound made up almost entirely of complex patterns
+[  957.2] of drum and gong tops.
+[  960.0] To call these complex is an understatement.
+[  963.2] The very thought of them makes one dizzy.
+[  966.2] Imagine two drummers playing together in cross rhythm,
+[  969.3] three against two.
+[  971.0] Now stagger them so that they're out of phase.
+[  973.6] Now add two other drummers, and a singer,
+[  976.4] and clap accompaniment all rhythmically at cross purposes
+[  980.5] and out of phase with one another.
+[  984.0] And I was actually tempted to play you that Abwaja example,
+[  987.9] but that's the kind of thing that he was thinking about.
+[  991.3] So now the reviewers do all invocation
+[  993.9] of the mystical and the technical,
+[  997.1] the mystical being a strange and chanted world of pure sound,
+[ 1001.2] and the technical being three against two cross rhythm.
+[ 1005.7] This dual invocation, I would say, book ends the thematic content
+[ 1011.2] of the larger discourse on African rhythm,
+[ 1014.7] and there are many stages in between.
+[ 1018.1] If you want more of these quotations,
+[ 1020.4] the kind of entertaining, you can look them up
+[ 1023.0] in my earlier book, the one called Representing African Music,
+[ 1026.3] which David mentioned.
+[ 1029.4] Now despite such widespread affirmation,
+[ 1033.1] rhythm remains a contested topic in African musical research.
+[ 1038.2] Why? Well, for one thing scholars bring a variety
+[ 1042.3] of disciplinary backgrounds,
+[ 1044.1] so psychology, aesthetics, religion, phenomenology,
+[ 1047.2] mathematics, music theory,
+[ 1049.2] mythology, ethnomusicology, and so on.
+[ 1052.2] While this could, in principle, be enriching,
+[ 1056.0] it has also spawned a proliferation of terminology
+[ 1059.3] that does not always promote good understanding.
+[ 1062.2] We encounter terms like metrical inversion,
+[ 1065.4] cometric accents, as opposed to contra-metric accents,
+[ 1069.7] polymeter, multi-meter, African for for simultaneous
+[ 1074.3] multi-dimensionality, and so I like that one,
+[ 1076.9] because there are so many syllables here.
+[ 1079.7] There is an unproductive excess here, I think.
+[ 1084.1] Second, scholars disagree about the nature
+[ 1087.6] of the actual organizing principles
+[ 1089.4] and how best to represent them.
+[ 1091.4] Is there a pulse?
+[ 1092.6] Are there beats?
+[ 1093.5] And if so, are they equidistently placed?
+[ 1096.5] And can they be grouped into meters like 4, 4, and 12,
+[ 1099.9] it?
+[ 1100.5] Is there one?
+[ 1102.1] What is an accent?
+[ 1103.5] What about the so-called master drama?
+[ 1105.2] How does he come up with his patterns?
+[ 1107.8] And these are not rhetorical questions, by the way.
+[ 1110.2] They can be and have been unset.
+[ 1113.0] The real issue is why they keep coming up.
+[ 1117.5] Third, to make matters worse, there's
+[ 1119.7] not even a word in many indigenous African languages
+[ 1123.7] for rhythm.
+[ 1125.0] You could not go to a Lu or a Yoruba or an Ibi drama and see.
+[ 1131.0] I'd like to discuss the subject of rhythm with you, mate.
+[ 1136.4] Fourth, understanding rhythm seems
+[ 1139.3] to me to demand a performative stance,
+[ 1142.9] not normally required of analysts, of pitch, or timbre,
+[ 1147.2] or texture.
+[ 1148.5] Rhythm, after all, is movement.
+[ 1150.3] It embraces the general time aspect of music.
+[ 1153.9] It is felt, it is sensed, it is heard.
+[ 1156.7] So without the mediation of performance,
+[ 1159.0] I think the gap between the phenomenon
+[ 1161.0] and its representation grows.
+[ 1164.3] And fifth, and finally, Africa is huge.
+[ 1168.6] Over a billion people, as you know,
+[ 1170.4] 2,000-plus languages, 3,000 ethnic groups, 54 countries,
+[ 1174.3] and so on.
+[ 1175.5] While some have suggested that Western Central Africa
+[ 1179.2] are the elaborate rhythm areas as distinct
+[ 1182.5] from East and South Africa, which are the elaborate polyphony
+[ 1186.4] areas, that generalization is already problematic.
+[ 1190.2] Indeed, it seems unlikely that there
+[ 1192.9] exists a single rhythmic practice,
+[ 1196.0] given the extraordinary variety of expressive modes,
+[ 1199.9] some of which have resulted from sedimentations of style
+[ 1204.0] through trade and migration, and from influences
+[ 1207.6] both across Africa and between it and other regions
+[ 1211.7] of the world.
+[ 1214.0] So these amounts to big challenges for anyone
+[ 1216.5] attempting to characterize the scope of the rhythmic
+[ 1218.8] imagination in a short lecture.
+[ 1221.2] So let me set idealism aside.
+[ 1224.2] I always find it convenient to do that.
+[ 1227.3] And do what to do in the 30 minutes or so that I have left.
+[ 1231.2] And I'm just going to identify four principles or concepts
+[ 1234.8] that I consider fundamental to African rhythmic expression.
+[ 1238.6] First is the distinction between rhythms of speech
+[ 1241.4] and rhythms of the body.
+[ 1243.2] Second is polyrhythm.
+[ 1245.4] Third is the so-called timeline pattern.
+[ 1249.0] And fourth are the master dramas rhythmic narratives.
+[ 1253.6] So my interest here is in the foundations,
+[ 1256.7] rather than their decorative exterior, the base,
+[ 1259.7] if you like, rather than the superstructure.
+[ 1262.6] I suggest that the complexity of African rhythm,
+[ 1266.1] the so-called complexity, is an orderly and rational
+[ 1270.0] complexity, not the outcome of happenstance
+[ 1274.1] or a vaguely defined improvisatory process.
+[ 1277.8] By attending to its structural aspects through analysis,
+[ 1281.8] we can appreciate better the real intellectual achievement
+[ 1286.0] of African musicians.
+[ 1289.2] So first, rhythms of speech and rhythms of the body.
+[ 1293.2] So the world of rhythm is made up of two kinds,
+[ 1296.2] rhythms of speech, rhythms of the body.
+[ 1298.6] Rhythms of speech are the durational,
+[ 1302.0] essential and periodic patterns that
+[ 1304.3] result from speech acts.
+[ 1306.6] In everyday verbal communication,
+[ 1308.7] syllabic durations alternate between long and short,
+[ 1313.0] essential patterns emerge either from phenomenal stress
+[ 1316.5] associated with timbre or from tonal change.
+[ 1320.5] While periodicity is sensed in the asymmetrical succession
+[ 1324.0] of segment of performed speech, be it
+[ 1326.9] a greeting, a swearing of an oath, a town cryer's announcement,
+[ 1331.5] the pouring of libation, a minister's sermon,
+[ 1334.4] a radio analysis interview, the chief's linguist admonition,
+[ 1338.5] or a traditional healers incantations.
+[ 1341.9] The rhythms of spoken language may be reproduced directly
+[ 1345.4] in a speech mode of instrumental performance
+[ 1348.1] or incorporated into song.
+[ 1351.4] Rhythms of the body are showcased in the scores of dances
+[ 1356.8] performed daily across the continent,
+[ 1358.7] back in Simba in Uganda, Banogo, in Ghana, Uganda, in Zambia,
+[ 1363.8] Bikutsi, in Cameroon, in Dimba, in Tanzania,
+[ 1366.8] Atilogu, Nigeria, and so on.
+[ 1370.0] These repetitive rhythms enable, motivate, or accompany movement.
+[ 1376.4] Whereas rhythms of the body are modes of communal expression,
+[ 1380.7] rhythms of speech are modes of individual expression.
+[ 1384.5] Whenever speech takes on a mode of communality,
+[ 1387.9] it submits to regulation and is molded into poetry or song.
+[ 1394.0] The rhythms of the body then are closer to music
+[ 1397.3] than to speech because their purpose
+[ 1399.1] is to carve time in response to movement.
+[ 1402.8] While rhythms of the body have the capacity
+[ 1405.2] to communicate verbal messages, their primary purpose
+[ 1408.8] is to make play possible.
+[ 1413.7] Now, distinguishing the rhythms of speech from those,
+[ 1416.4] the body allows us to present their conjunction
+[ 1419.9] as a basic syntactical unit in African performance.
+[ 1425.5] A favorite organizational device is the succession speech mode
+[ 1430.5] followed by song mode, where song may include dance,
+[ 1434.1] which serves as the external form for many genres.
+[ 1437.9] Here's an example from the Evie Dege Repertory.
+[ 1441.2] And I should just say, by the way,
+[ 1442.8] I don't intend anything funny by singing for you tonight.
+[ 1446.7] So, a fakoui, a tasi fakoui, so a fakoui is a pretend sympathizer,
+[ 1456.2] somebody who is pretending to be sympathizing with you.
+[ 1459.3] It's actually laughing at you behind your back.
+[ 1463.2] transama.
+[ 1473.5] That makes me pay attention.
+[ 1478.3] I think the word transama.
+[ 1479.8] So, to give me o Pollo Ab lo, Hayó yó yó yó.
+[ 1487.3] It's three rhythm, if you like, speech rhythm,
+[ 1490.7] the cleme.
+[ 1491.5] it's on its way to some. Now this slower material may be played on a drum or a
+[ 1498.6] xylophone or flute or some other instrument and is often valued for its

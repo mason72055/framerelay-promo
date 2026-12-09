@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "start": 35.9,
+  "end": 54.7,
+  "text": "The last ice ages were only about 10 degrees Fahrenheit colder, and so we've already warmed two degrees Fahrenheit, a fifth of an ice age, but in the other direction. And so these are really large changes for the planet, and we are seeing the impacts of those.",
+  "crop_x": 0.61,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 103.1,
+  "end": 129.2,
+  "text": "So El Nino, La Nino are our natural ocean atmosphere phenomena, and we know that they have an impact on the global mean temperatures with the El Nino's causing it to be slightly warmer, La Nino's slightly cooler, and that sits on top of the long-term trends.",
+  "crop_x": 0.63,
+  "hook_top": 689,
+  "face_frames": 2
+ },
+ {
+  "start": 129.2,
+  "end": 152.8,
+  "text": "So the way that we keep track of what's going on is we use temperature anomalies, and it turns out that if you have a weather station that's, say, here in New York City, and you compare it to a weather station in Washington, DC, or Montreal, they tell very different stories about the absolute temperature, right?",
+  "crop_x": 0.63,
+  "hook_top": 696,
+  "face_frames": 2
+ },
+ {
+  "start": 165.2,
+  "end": 186.9,
+  "text": "And so by looking at the anomalies, how much warmer it is than normal for that particular point, and then you look at those anomalies at all those different points, and you can average those, it turns out that you can fill out the gaps much more effectively.",
+  "crop_x": 1.0,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 197.9,
+  "end": 222.9,
+  "text": "We are very interested in the weather of any particular year, the extremes of any particular year, because those are the things that impact us. But the key difference between, say, this decade and the decade before and the decade before that is that the temperatures have been rising because of our activities, because of principally the burning of fossil fuel.",
+  "crop_x": 0.58,
+  "hook_top": 717,
+  "face_frames": 2
+ },
+ {
+  "start": 446.2,
+  "end": 456.2,
+  "text": "All of those things give us a picture of what's happening, that we have to evaluate and we have to explain why that's happening. We do that with models.",
+  "crop_x": 0.55,
+  "hook_top": 742,
+  "face_frames": 3
+ },
+ {
+  "start": 488.2,
+  "end": 508.5,
+  "text": "The Ghana Institute for Space Studies here in New York was set up in the early 1960s to provide a connection between NASA and the academic community. And so it was very much an ideas shop.",
+  "crop_x": 0.2,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 523.5,
+  "end": 551.5,
+  "text": "And we were involved very early on in some of the missions to Venus and Jupiter. And then as a lot of the planetary work kind of wound down and NASA pivoted towards its mission to planet Earth, we used our expertise in understanding literally the clouds of Venus and the clouds and dynamics of Jupiter.",
+  "crop_x": 0.5,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 564.5,
+  "end": 588.5,
+  "text": "And then we started doing that in the late 70s. And then it was important to say, well, what are we going to compare these models to? Where are the datasets that we need to validate these models? And at the time, there wasn't a global mean temperature record that existed.",
+  "crop_x": 0.15,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 592.5,
+  "end": 621.5,
+  "text": "European or maybe Northern Hemisphere records. But there wasn't a global record. And so we were the first people to put that together in the late 1970s, in 1981 I think was the first time we published that. And we've been keeping track of what's been happening to temperature since the early 1980s. And so that's now over 40 years that we have been keeping track of that.",
+  "crop_x": 0.14,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 621.5,
+  "end": 631.5,
+  "text": "And the estimates have got better. We have more data now, a lot more data has been digitized. We have longer time series. And we have a better understanding of how to...",
+  "crop_x": 0.15,
+  "hook_top": 900,
+  "face_frames": 3
+ }
+]

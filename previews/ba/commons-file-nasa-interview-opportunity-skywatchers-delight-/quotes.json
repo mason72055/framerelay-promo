@@ -1,0 +1,82 @@
+[
+ {
+  "start": 98.1,
+  "end": 121.0,
+  "text": "So you know, find your ideal location, whether it's in your backyard or on the top of your building or in some location where you have a beautiful unobstructed view of the sky. You want to be clear of bright lights or tall buildings around you if you can and just relax and enjoy the show.",
+  "crop_x": 0.42,
+  "hook_top": 856,
+  "face_frames": 2
+ },
+ {
+  "start": 128.6,
+  "end": 154.7,
+  "text": "Just the same reason why when you go out at sunset or sunrise, the horizon turns that beautiful red orange color. Well, now imagine all of the sunrises and sunsets from the Earth get projected onto the surface of the moon when it passes in to the shadow of the Earth. And so during the peak of the eclipse, which is just a ride around midnight, Sunday night, east coast time, the moon will turn this beautiful, coppery, brown color.",
+  "crop_x": 0.4,
+  "hook_top": 895,
+  "face_frames": 3
+ },
+ {
+  "start": 193.8,
+  "end": 215.1,
+  "text": "And so on one hand, we're studying that data to find those ideal locations to send crew. We're also preparing those astronauts. The Artemis astronauts have been selected to begin their education on geology, on planetary science so that when they're on the surface of the moon, they can make the decisions of which samples to collect and what to do while they're exploring the moon.",
+  "crop_x": 0.41,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 258.0,
+  "end": 283.9,
+  "text": "And indeed, when we study any other object in the solar system, whether it's Mercury, whether it's Mars, whether it's Pluto, our understanding of the processes, the changes that have occurred on those planets are in large part due to the understanding we have of the moon. We look at the moon, we understand the fundamentals of how planets work and then apply those rules to other objects in the solar system. So the moon is really this incredible Rosetta Stone for understanding how planets work.",
+  "crop_x": 0.41,
+  "hook_top": 849,
+  "face_frames": 3
+ },
+ {
+  "start": 283.9,
+  "end": 313.7,
+  "text": "And so when we look at other objects around other stars, our understanding of what we think is happening there in large part is informed in our understanding of how the moon formed and evolved over 4.5 billion years. To be the most surprising thing that we've learned from the LRO spacecraft in its 13 year mission to the moon is that we are able to see the moon change underneath our feet.",
+  "crop_x": 0.42,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 344.3,
+  "end": 363.5,
+  "text": "And so we've taken the moon from being this ancient object and really showing how compelling and how dynamic it is. And again, all with the lens of how do we prepare to send future explorers, both crew and robotic explorers to the surface of the moon to take the lessons that we've learned from orbit and apply them to the surface.",
+  "crop_x": 0.43,
+  "hook_top": 899,
+  "face_frames": 3
+ },
+ {
+  "start": 379.8,
+  "end": 409.3,
+  "text": "We have a number of important science questions of things that we want to learn about the moon. We're still arguing amongst ourselves the scientific community about how the moon formed, how old the moon is. We think we have a good understanding of that in large part because of the samples that were brought back by Apollo. But what Artemis will do in exploring the south pole of the moon, a completely new frontier of the lunar surface, is inform those models, those hypotheses that we have, and ultimately potentially challenge those hypotheses. We may find out the moon is older than we think it is.",
+  "crop_x": 0.42,
+  "hook_top": 831,
+  "face_frames": 2
+ },
+ {
+  "start": 406.6,
+  "end": 432.9,
+  "text": "We may find out the moon is older than we think it is. The places that we want to go at the south pole are going to be some of the oldest surfaces that we've ever explored on any planetary body, whether it's with humans or with robots. And so those first explorers will be peering back in time to the very earliest history of the moon. We'd also like to know what the volatiles that we've mapped from orbit, the water that we see from orbit, what is it like, how much is there.",
+  "crop_x": 0.42,
+  "hook_top": 863,
+  "face_frames": 2
+ },
+ {
+  "start": 519.6,
+  "end": 545.6,
+  "text": "We recently learned that we've been given a three-year extension to our mission which will take our operations out until 2025 at least. And so what we've done is take this one to two-year mission and turn it into now a decade plus long mission. This June will be celebrating 13 years of orbiting the moon and in that time we've discovered new impact craters, we've found that the moon is changing in ways that we had never expected before.",
+  "crop_x": 0.39,
+  "hook_top": 813,
+  "face_frames": 3
+ },
+ {
+  "start": 545.6,
+  "end": 570.7,
+  "text": "We're actually able to see the surface change very slowly underneath our feet. We're able to measure the presence of water on the surface of the moon and so over the next several years we're going to be looking at the presence abundance of water in places near the south pole of the moon, places that we hope to explore with future human and robotic explorers. We're also looking at the volcanic and impact history of the moon, the fundamental geologic evolution of the object over billions of years.",
+  "crop_x": 0.47,
+  "hook_top": 838,
+  "face_frames": 2
+ }
+]
