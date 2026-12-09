@@ -1,0 +1,116 @@
+[   60.0] hottest months, hottest days. These are driven by increases in greenhouse gases
+[   64.3] and they're impacting in these changes in temperature. These extreme heat events
+[   68.5] are impacting people and ecosystems all around the world. We're seeing changes
+[   73.2] in impacts like more extreme events. We're seeing declines in Arctic sea ice,
+[   77.8] increases in sea level, changes in the water cycle, and these types of impacts
+[   82.9] are happening in different parts of the world and they're impacting people where
+[   87.6] they live. So with these increases in temperature and with climate change, we're
+[   94.2] seeing impacts all around the world and those impacts include things like declines
+[   98.9] in Arctic sea ice, increases in sea level. We're seeing changes in extreme events
+[  104.1] like heat waves and wildfires. We also see changes in the water cycle that can lead
+[  108.7] to more heavy precipitation events and in some regions more droughts. One thing
+[  117.2] that's important to keep in mind, we often talk about global average temperature but
+[  120.9] the temperatures you experience are different where you live and what we see
+[  124.6] are more temperature rise over land than over ocean, more at higher
+[  128.6] latitudes than lower latitudes, and each of these even small changes can impact
+[  133.3] other parts of our Earth system and ecosystem like changes in in water cycle
+[  138.5] or extreme events. One of NASA's most important missions is our home planet. So
+[  147.4] we have been studying the Earth for decades helping to understand how it's
+[  151.5] changed, what it looks like today, and provide that information to people. And one
+[  156.2] of the ways that we study the planet is through our Earth-observing satellites.
+[  159.8] So we have more than two dozen satellites in instruments in orbit that are
+[  163.3] continuously monitoring our planet and they can show us things like vegetation,
+[  167.7] sea level rise, carbon dioxide, changes in the mass of ice sheets, and much more. In
+[  176.9] addition to our satellites, we also use surface and airborne observations to
+[  181.5] complement those satellite records. And one of the things we do is we take the
+[  185.1] surface measurements of temperature and construct a global temperature record,
+[  189.3] and that's how we understand whether a month is the hottest month on record or a
+[  193.5] year is the hottest year on record, is by using that surface data and constructing
+[  198.2] this global temperature record. More than 70% of the Earth's surface is ocean and
+[  205.2] we're also seeing record warming over oceans. The oceans play a really important
+[  210.1] role in our Earth system, so they absorb heat and carbon dioxide. And some of that
+[  215.1] heat, you know, by absorbing it in the ocean, it's not in the atmosphere. So heat
+[  224.1] comes in from the Sun. Some of that heat is reflected back into space. How much is
+[  229.9] reflected depends on the color of the Earth's surface. It depends on the aerosols in
+[  234.9] the atmosphere. It depends on clouds. Some of that heat though is absorbed by
+[  239.5] the oceans. So the surface of the oceans absorb heat and then they mix, taking the
+[  244.5] heat down into the depths of the ocean, and then the surface can absorb more. But
+[  248.4] some of that heat remains in the atmosphere. And that's what we're
+[  251.5] experiencing as increases in temperature, is this heat that's remaining and it's
+[  255.8] affecting people and ecosystems and causing impacts all around the world. El Nino is
+[  267.9] a natural cycle that affects temperatures and weather around the
+[  272.1] world. El Nino years tend to be warmer on average than others. La Nino years tend
+[  278.6] to be cooler on average. But with climate change, what we're seeing is an
+[  282.9] overall trend in warming. So our La Nina years are also getting warmer as well as
+[  288.4] our El Nino years. And so we see an overall trend in warming, but we're still
+[  292.6] seeing individual years that are warmer or cooler than the previous year because
+[  297.0] of El Nino and La Nina. So 2022 was a La Nina year. On average, La Nina years are
+[  304.9] cooler than other years. But 2022 was the hottest La Nina year on record. 2023 was an
+[  311.7] El Nino year. We moved into El Nino. And as a result, 2023, the combination of
+[  316.9] climate change, El Nino and other factors mean that 2023 was the hottest year on
+[  322.0] record. So scientists have been studying our planet for more than a century. And
+[  333.6] we have different ways of looking at Earth and measuring it and understanding
+[  336.9] what's happening. So we have observations and so we can look at temperature
+[  340.5] records dating back to the late 1800s and see that temperatures are rising. We
+[  345.7] have observations of carbon dioxide, a greenhouse gas that's driving that warming
+[  350.1] and we can look at how carbon dioxide has risen. We have laboratory experiments
+[  355.1] dating back to the 1850s that tell us that carbon dioxide traps heat and warms
+[  360.1] temperatures. We have models. These are computer programs that capture our
+[  364.9] understanding of physics and how the earth works. And from those models, we can
+[  369.1] see that the only way to replicate recent warming is to include carbon
+[  373.3] dioxide and greenhouse gases. And last, we can look at what we what scientists
+[  377.9] call fingerprints. So these are how exactly climate change is affecting or
+[  383.3] how temperatures are changing and that gives us information about the drivers.
+[  387.1] So we can look at temperature in different parts of the atmosphere. And what you
+[  391.5] see is that the upper atmosphere is cooling and the lower atmosphere is
+[  395.7] warming. And that's consistent with with greenhouse gas effect where heat is being
+[  400.1] trapped. If we had more incoming sunlight, you would expect all of the
+[  403.9] atmosphere to warm. With greenhouse gases, you don't have that you have trapped
+[  408.5] the heat at the lower part of the atmosphere. So less is reflected back
+[  411.9] into space. And that's what we're seeing. So we can combine all of these
+[  415.6] different types of information, observations, laboratory experiments,
+[  419.9] models, and together that tells us both what is happening and also why. So what
+[  432.6] we do at NASA is we're actually measuring individual temperatures all
+[  436.2] around the world. And we have different ways of doing this. One, we use the
+[  439.5] surface temperature record. That's the one we often talk about when we're
+[  443.4] talking about hottest year or hottest month. And what that surface temperature
+[  447.6] record, it's a bunch of stations all around the world that are measuring
+[  450.8] temperature at the surface of the Earth. So you might have one, you could have a
+[  454.9] temperature in your backyard or at an airport or in other parts of the world.
+[  460.0] And we measure that at the surface. And then we can calculate the global
+[  463.8] average temperature from that. We at NASA also measure temperature from space.
+[  468.6] So we have satellites that can measure temperature. And what we see from those
+[  473.0] is we actually see the same trends that we see with the surface temperature
+[  476.6] records. We can confirm those surface temperature measurements by looking at
+[  480.2] satellite measurements of temperature. But what we're measuring is local
+[  483.6] temperature and then calculating an average. Human activities in principle
+[  494.7] through the release of greenhouse gases are warming our planet. So we can look
+[  499.1] at changes over time. And we can see an increase in greenhouse gas emissions
+[  503.9] that are trapping heat in the atmosphere and warming our planet.
+[  515.5] Well, we know what's driving the warming on our planet. We know it's driven by
+[  518.9] increases in greenhouse gases. We also know how to limit warming. So we know
+[  523.8] that by reducing greenhouse gases and reaching, we can reduce the rate of
+[  528.6] warming. And there are options available today that can help us reduce greenhouse
+[  533.0] gases. There's also people all around the world that are working to better
+[  537.2] understand our planet and to develop technologies and understanding that can
+[  541.1] help us address the changes that are happening where I live. And there's people
+[  544.5] like you that are learning about this now and can help us in the future. Not
+[  555.4] necessarily. So we're seeing an overall trend in warming. But we might still see
+[  559.4] individual years that are hotter or cooler than the previous. And individual
+[  563.6] months that are hotter or cooler than the previous month. So we are
+[  567.1] seeing an overall trend in warming. But that doesn't necessarily mean every
+[  570.9] single month will be the hottest. The sun is the source of heat for our planet
+[  582.3] and other planets. And so we have incoming sunlight. Some of that is reflected
+[  586.8] back into space. Some of it is trapped as heat and increase in greenhouse gases
+[  592.1] in our atmosphere mean we're trapping more heat on Earth and it's warming the
+[  595.8] surface of our planet. These are things we can measure. So we can look over time
+[  599.8] and see the change in the incoming sunlight. We can see the change in the
+[  603.5] amount of heat going back into space and understand what's happening and what's
+[  608.0] driving it. And so on Earth what we've seen is this increase in greenhouse
+[  611.6] gases is trapping more heat and warming our planet. We can also look at other
+[  617.3] planets and see what's happening there. So Venus is slightly closer to the sun than
+[  621.3] Earth. So it's getting more sunlight coming in. But it also has a much much
+[  625.2] higher concentration of carbon dioxide in its atmosphere. So it's trapping a lot
+[  629.8] more heat and it's hundreds of degrees warmer than Earth at the surface because
+[  634.9] of both the closer to the sunlight. But most importantly because it has a higher
+[  638.6] concentration of greenhouse gases that are trapping heat.
