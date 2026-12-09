@@ -5,116 +5,16 @@
    "style": "showcase",
    "out": "videos/showcase",
    "strict": false,
-   "name": "sc-09-nova",
-   "source": "commons:File:NASA Interview Opportunity- Star light, star bright, check out the evening sky on your Halloween walk tonight (SVS14704 - RebekahCannedInterview).webm",
-   "credit": "NASA's Scientific Visualization Studio",
-   "kind": "interview",
-   "crop_x": 0.5,
-   "hook_top": 900,
-   "moments": [
-    {
-     "label": "Big question",
-     "hook": "Why astronomers are watching a star 3,000 light-years away",
-     "feature": true,
-     "clip_start": 75.4,
-     "clip_end": 90.4,
-     "start_text": "So why are we",
-     "end_after": "second magnitude",
-     "min_s": 6,
-     "max_s": 30
-    },
-    {
-     "label": "Rare event",
-     "hook": "It only happens about every 80 years",
-     "clip_start": 234.0,
-     "clip_end": 260.0,
-     "lead": 2.0
-    },
-    {
-     "label": "Big idea",
-     "hook": "Novas make lithium for our galaxy",
-     "clip_start": 532.9,
-     "clip_end": 557.0,
-     "lead": 2.0
-    }
-   ]
-  },
-  {
-   "style": "showcase",
-   "out": "videos/showcase",
-   "strict": false,
-   "name": "sc-10-red-moon",
-   "source": "commons:File:NASA Interview Opportunity- Skywatchers’ Delight! Chat with NASA About How YOU Can See Next Weekend’s Total Lunar Eclipse (SVS14151 - NoahPetro 1).webm",
-   "credit": "NASA's Scientific Visualization Studio",
-   "kind": "interview",
-   "crop_x": 0.42,
-   "hook_top": 880,
-   "moments": [
-    {
-     "label": "Viewing tip",
-     "hook": "Find a spot with a clear view of the sky",
-     "clip_start": 98.1,
-     "clip_end": 112.3,
-     "lead": 2.0
-    },
-    {
-     "label": "Great explainer",
-     "hook": "Why the Moon turns red during a lunar eclipse",
-     "feature": true,
-     "clip_start": 120.4,
-     "clip_end": 144.3,
-     "start_text": "The moon turns this",
-     "end_after": "shadow of the Earth",
-     "min_s": 6,
-     "max_s": 30
-    },
-    {
-     "label": "Science",
-     "hook": "Measuring water on the Moon",
-     "clip_start": 545.6,
-     "clip_end": 562.7,
-     "lead": 3.0
-    }
-   ]
-  },
-  {
-   "style": "showcase",
-   "out": "videos/showcase",
-   "strict": false,
-   "name": "sc-11-barns",
-   "source": "ia:OurBarnsAHistoryOfTheBarnsOfMaine_471",
-   "credit": "Richard Erwin & Patti Mikkelsen",
-   "kind": "talk",
-   "crop_x": 0.56,
-   "hook_top": 774,
-   "moments": [
-    {
-     "label": "Great opener",
-     "hook": "Barns? Big deal? They have quite a story",
-     "feature": true,
-     "clip_start": 354.2,
-     "clip_end": 375.0,
-     "start_text": "People will hear it",
-     "end_after": "a lot about England",
-     "min_s": 6,
-     "max_s": 30
-    }
-   ]
-  },
-  {
-   "style": "showcase",
-   "out": "videos/showcase",
-   "strict": false,
    "name": "sc-12-lighthouse",
    "source": "ia:SeguinIslandALoftyGemNearGeorgetownMaine",
    "credit": "Patti Mikkelsen",
    "kind": "documentary",
    "crop_x": 0.58,
-   "hook_top": 900,
+   "hook_top": 230,
    "moments": [
     {
      "label": "Island life",
-     "hook": "What it's like to be a lighthouse keeper on an island",
+     "hook": "Island lighthouse life",
      "feature": true,
      "clip_start": 714.6,
      "clip_end": 733.6,
@@ -129,36 +29,12 @@
    "style": "showcase",
    "out": "videos/showcase",
    "strict": false,
-   "name": "sc-13-victorian-letters",
-   "source": "ia:LettersOfANewGloucesterVictorianTeenager",
-   "credit": "Richard Erwin, Patti Mikkelsen & Brian Soucy",
-   "kind": "talk",
-   "crop_x": 0.93,
-   "hook_top": 230,
-   "moments": [
-    {
-     "label": "Funny moment",
-     "hook": "An 1890s teen's letter: three pieces of pie and four pieces of cake",
-     "feature": true,
-     "clip_start": 1009.6,
-     "clip_end": 1030.0,
-     "start_text": "We ate lots more",
-     "end_after": "appetite I have",
-     "min_s": 6,
-     "max_s": 30
-    }
-   ]
-  },
-  {
-   "style": "showcase",
-   "out": "videos/showcase",
-   "strict": false,
    "name": "sc-14-mind-map",
    "source": "ia:RichardM.Gray_Ph.D.HowtoMindMap",
    "credit": "Richard M. Gray, Ph.D.",
    "kind": "lecture",
    "crop_x": 0.51,
-   "hook_top": 900,
+   "hook_top": 230,
    "moments": [
     {
      "label": "Study tip",
