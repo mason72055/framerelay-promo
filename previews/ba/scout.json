@@ -1,116 +1,111 @@
 [
  {
-  "spec": "commons:File:NASA Earth Science Subject Matter Experts Interviews (SVS14553 - KC Interview Evergreen SVS).webm",
-  "title": "NASA Earth Science Subject Matter Experts Interviews (SVS14553 - KC Interview Evergreen SVS).webm",
-  "creator": "NASA's Scientific Visualization Studio - NASA HQ/Katherine Calvin, NASA/GSFC/Les",
+  "spec": "ia:2020-enumclaw-high-school-graduation-virtual-ceremony/2020 Enumclaw High School Graduation Virtual Ceremony.mp4",
+  "title": "2020 Enumclaw High School Graduation - June 15, 2020",
+  "creator": "Enumclaw City Television",
   "license": "Public Domain",
-  "minutes": 11,
-  "dir": "commons-file-nasa-earth-science-subject-matter-experts-inter",
+  "minutes": 72,
+  "dir": "ia-2020-enumclaw-high-school-graduation-virtual-ceremony-202",
   "quotes": []
  },
  {
-  "spec": "commons:File:NASA Interview Opportunity- Star light, star bright, check out the evening sky on your Halloween walk tonight (SVS14704 - RebekahCannedInterview).webm",
-  "title": "NASA Interview Opportunity- Star light, star bright, check out the evening sky on your Halloween walk tonight (SVS14704 - RebekahCannedInterview).webm",
-  "creator": "NASA's Scientific Visualization Studio - eMITS/Michelle Handleman, NASA/GSFC/Lau",
+  "spec": "ia:schematapresentation/Schemata Presentation.mp4",
+  "title": "Schemata Presentation",
+  "creator": "Enumclaw City Television",
   "license": "Public Domain",
-  "minutes": 10,
-  "dir": "commons-file-nasa-interview-opportunity-star-light-star-brig",
+  "minutes": 38,
+  "dir": "ia-schematapresentation-schemata-presentation-mp4",
   "quotes": []
  },
  {
-  "spec": "commons:File:NASA Earth Science Subject Matter Experts Interviews (SVS14553 - Dr Lesley Ott Interview FINAL).webm",
-  "title": "NASA Earth Science Subject Matter Experts Interviews (SVS14553 - Dr Lesley Ott Interview FINAL).webm",
-  "creator": "NASA's Scientific Visualization Studio - NASA HQ/Katherine Calvin, NASA/GSFC/Les",
+  "spec": "ia:positiveexperienceworkshop_201907/PositiveExperienceWorkshop.mp4",
+  "title": "Positive Experience Workshop",
+  "creator": "Enumclaw City Television",
   "license": "Public Domain",
-  "minutes": 21,
-  "dir": "commons-file-nasa-earth-science-subject-matter-experts-inter",
+  "minutes": 54,
+  "dir": "ia-positiveexperienceworkshop-201907-positiveexperienceworks",
   "quotes": []
  },
  {
-  "spec": "commons:File:Demonstration- Wok with Chef Martin Yan - Lunar New Year.webm",
-  "title": "Demonstration- Wok with Chef Martin Yan - Lunar New Year.webm",
-  "creator": "San Francisco Public Library",
-  "license": "CC BY 3.0",
-  "minutes": 67,
-  "dir": "commons-file-demonstration-wok-with-chef-martin-yan-lunar-ne",
+  "spec": "ia:stateofeducation20191/State of Education 2019_1.mp4",
+  "title": "Enumclaw School District - State Of Education 2019",
+  "creator": "Enumclaw City Television",
+  "license": "Public Domain",
+  "minutes": 65,
+  "dir": "ia-stateofeducation20191-state-of-education-2019-1-mp4",
   "quotes": []
  },
  {
-  "spec": "ia:the-listener-s-salon-unpacking-desire-evolution-and-cosmic-t-1/The_Listener_s_Salon__Unpacking_Desire,_Evolution,_and_Cosmic_T (1).mp4",
-  "title": "The Listener's Salon: A Curated Audiobook Society Blueprint",
-  "creator": "Jeffrey A Brick",
+  "spec": "ia:171016ESD/171016-ESD.mp4",
+  "title": "Enumclaw School District - Regular Meeting (October 16, 2017)",
+  "creator": "Enumclaw City Television",
   "license": "Public Domain",
-  "minutes": 40,
-  "dir": "ia-the-listener-s-salon-unpacking-desire-evolution-and-cosmi",
-  "quotes": []
- },
- {
-  "spec": "ia:BAPSCPU/BAPSCPU.mp4",
-  "title": "Building a Public Safety Career Pipeline",
-  "creator": "California POST",
-  "license": "Public Domain",
-  "minutes": 81,
-  "dir": "ia-bapscpu-bapscpu-mp4",
+  "minutes": 98,
+  "dir": "ia-171016esd-171016-esd-mp4",
   "quotes": [
    {
-    "start": 981.6,
-    "end": 999.8,
-    "text": "So those children become better citizens in their neighborhoods. We've found that these programs reduce crime directly. We have a cadet program where they actually cadets actually get paid. So what we do is when they get out of the high school system, our department has said, hey, we have positions in records.",
-    "crop_x": 0.69,
+    "start": 999.5,
+    "end": 1015.5,
+    "text": "It's just using that existing database, which is really based on the best information we have from our King County, cities of Black Diamond and Union Club, what we see of actual growth coming through. And those we use those same growth projection formulas that we talked about in July to really help us estimate that.",
+    "crop_x": 0.03,
+    "hook_top": 825
+   }
+  ]
+ },
+ {
+  "spec": "ia:2019-time-capsule/2019TimeCapsule.mp4",
+  "title": "Enumclaw Time Capsule Dedication - January 27, 2019",
+  "creator": "Enumclaw City Television",
+  "license": "Public Domain",
+  "minutes": 13,
+  "dir": "ia-2019-time-capsule-2019timecapsule-mp4",
+  "quotes": []
+ },
+ {
+  "spec": "ia:a-conversation-with-amanda-carpenter/A Conversation with Amanda Carpenter 01-19-2024.ia.mp4",
+  "title": "Conversation with Amanda Carpenter",
+  "creator": "The Bulwark",
+  "license": "Public Domain",
+  "minutes": 57,
+  "dir": "ia-a-conversation-with-amanda-carpenter-a-conversation-with-",
+  "quotes": [
+   {
+    "start": 523.4,
+    "end": 533.0,
+    "text": "That's when he's on script. That's not him riffing. And so that tells me, okay, they are very serious about this because not only is someone put those words in his mouth, he's into it.",
+    "crop_x": 0.56,
+    "hook_top": 900
+   },
+   {
+    "start": 896.7,
+    "end": 914.6,
+    "text": "I think is, it doesn't get remarked upon as much as it should. The people at the top of his list are people who worked for him. The people who betrayed him, they didn't betray him. They happened to, I don't know, uphold their constitutional obligations and speak out against him.",
+    "crop_x": 0.54,
+    "hook_top": 900
+   },
+   {
+    "start": 936.1,
+    "end": 951.6,
+    "text": "It's not just against a Bill Bar personally. That is a dismantling of what the Department of Justice was designed to do. Great. And so that is, you know, he talks about all the time, and it's just one of those things. It's like, oh yeah, he's just saying that again.",
+    "crop_x": 0.53,
+    "hook_top": 900
+   },
+   {
+    "start": 1078.1,
+    "end": 1097.6,
+    "text": "Even if you're 100% right, even if you have every constitutional legal argument on your side in the world, the fact that you even have to contemplate going through the emotional to spread emotional abuse, having to consult lawyers, talking to your family, upping personal security.",
+    "crop_x": 0.53,
     "hook_top": 900
    }
   ]
  },
  {
-  "spec": "ia:RichardM.Gray_Ph.D.HowtoMindMap/VTS_01_1.ogv",
-  "title": "How to Mind Map",
-  "creator": "Richard M. Gray, Ph.D.",
-  "license": "CC BY 2.5",
-  "minutes": 15,
-  "dir": "ia-richardm-gray-ph-d-howtomindmap-vts-01-1-ogv",
-  "quotes": [
-   {
-    "start": 208.1,
-    "end": 222.0,
-    "text": "That's an important consideration. If you want to get more out of your college experience than just grades, then this could be a very valuable technique. Well, how do you mind map?",
-    "crop_x": 0.51,
-    "hook_top": 900
-   }
-  ]
- },
- {
-  "spec": "ia:the-leo-frank-case-the-lynching-of-a-guilty-man-part-28_202212/SnapSave.io-The Leo Frank Case_ The Lynching of a Guilty Man Part 28.mp4",
-  "title": "The Leo Frank Case The Lynching Of A Guilty Man Part 28",
-  "creator": "Philip Saint Raymond",
+  "spec": "ia:01-khersons-watermelons-07-31-2026/(01) Kherson's Watermelons 07-31-2026.mp4",
+  "title": "Kherson's Watermelons",
+  "creator": "Dominic Culverwell",
   "license": "Public Domain",
-  "minutes": 46,
-  "dir": "ia-the-leo-frank-case-the-lynching-of-a-guilty-man-part-28-2",
+  "minutes": 16,
+  "dir": "ia-01-khersons-watermelons-07-31-2026-01-kherson-s-watermelo",
   "quotes": []
- },
- {
-  "spec": "ia:the-leo-frank-case-the-lynching-of-a-guilty-man-part-26_202212/SnapSave.io-The Leo Frank Case_ The Lynching of a Guilty Man Part 26.mp4",
-  "title": "The Leo Frank Case The Lynching Of A Guilty Man Part 26",
-  "creator": "Philip Saint Raymond",
-  "license": "Public Domain",
-  "minutes": 26,
-  "dir": "ia-the-leo-frank-case-the-lynching-of-a-guilty-man-part-26-2",
-  "quotes": []
- },
- {
-  "spec": "ia:MaineMadeAutomobiles/MaineMadeAutoPd.mp4",
-  "title": "Maine Made Automobiles",
-  "creator": "Richard Erwin",
-  "license": "CC0",
-  "minutes": 59,
-  "dir": "ia-mainemadeautomobiles-mainemadeautopd-mp4",
-  "quotes": [
-   {
-    "start": 282.4,
-    "end": 302.0,
-    "text": "I don't think the steering will hold up too much if you hit it very hard, but it's in a nice glass case up there. Everybody knows what a patent model is, probably. If you're going to patent something, you have to send a model of it to the patent office so they can examine it, and this is what this is.",
-    "crop_x": 0.0,
-    "hook_top": 900
-   }
-  ]
  }
 ]
