@@ -159,13 +159,49 @@ def source(spec):
     raise Refused("source must start with ia: or commons:")
 
 
+def ua(src):
+    """-user_agent only for web addresses (ffmpeg refuses it for a local file)."""
+    return ["-user_agent", UA] if str(src).startswith("http") else []
+
+
+def local_media(s, tmp):
+    """Wikimedia answers 429 when ffmpeg opens the file over and over; download it once (a smaller transcode if there is
+    one, with backoff) and work from the local copy. Internet Archive URLs are used as they are."""
+    if s.get("kind") != "commons":
+        return s["media"]
+    import time
+    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons/)(\w/\w\w/)([^/?]+)", s["media"])
+    urls = [f"{m.group(1)}transcoded/{m.group(2)}{m.group(3)}/{m.group(3)}.{v}" for v in ("720p.vp9.webm", "720p.webm", "480p.vp9.webm")] if m else []
+    urls.append(s["media"].split("?")[0])
+    out = pathlib.Path(tmp) / ("src" + os.path.splitext(urls[-1])[1])
+    for u in urls:
+        for wait in (0, 20, 60, 120):
+            time.sleep(wait)
+            try:
+                with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=600) as r, open(out, "wb") as f:
+                    while True:
+                        b = r.read(1 << 20)
+                        if not b:
+                            break
+                        f.write(b)
+                print("downloaded", u.rsplit("/", 1)[-1], round(out.stat().st_size / 1e6), "MB")
+                return str(out)
+            except urllib.error.HTTPError as e:
+                if e.code == 404:
+                    break
+                print("download retry", e.code, u.rsplit("/", 1)[-1])
+            except Exception as e:
+                print("download retry", e)
+    raise RuntimeError("could not download " + s["media"])
+
+
 def probe_duration(url):
-    out = run(["ffprobe", "-v", "error", "-user_agent", UA, "-show_entries", "format=duration", "-of", "csv=p=0", url])
+    out = run(["ffprobe", "-v", "error", *ua(url), "-show_entries", "format=duration", "-of", "csv=p=0", url])
     return float(out.strip() or 0)
 
 
 def cut(url, start, length, out, height=1080):
-    run(["ffmpeg", "-y", "-user_agent", UA, "-ss", f"{start:.2f}", "-i", url, "-t", f"{length:.2f}",
+    run(["ffmpeg", "-y", *ua(url), "-ss", f"{start:.2f}", "-i", url, "-t", f"{length:.2f}",
          "-vf", f"scale=-2:'min({height},ih)'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
          "-c:a", "aac", "-ar", "44100", "-ac", "2", str(out)])
 
@@ -314,8 +350,9 @@ def inspect_one(spec, req):
     upto = min(total - start, 60 * req.get("transcribe_minutes", 20))
     with tempfile.TemporaryDirectory() as tmp:
         tmp = pathlib.Path(tmp)
+        media = local_media(s, tmp)
         wav = tmp / "a.wav"
-        run(["ffmpeg", "-y", "-user_agent", UA, "-ss", f"{start:.0f}", "-i", s["media"], "-t", f"{upto:.0f}", "-vn", "-ac", "1", "-ar", "16000", str(wav)])
+        run(["ffmpeg", "-y", *ua(media), "-ss", f"{start:.0f}", "-i", media, "-t", f"{upto:.0f}", "-vn", "-ac", "1", "-ar", "16000", str(wav)])
         from faster_whisper import WhisperModel
         model = WhisperModel("base.en", device="cpu", compute_type="int8")
         segs = list(model.transcribe(str(wav), language="en", vad_filter=True)[0])
@@ -327,7 +364,7 @@ def inspect_one(spec, req):
             fr = []
             for k, t in enumerate((q["start"] + 1.5, (q["start"] + q["end"]) / 2, q["end"] - 1.5)):
                 try:
-                    fr.append(grab(s["media"], t, tmp / f"q{k}.png"))
+                    fr.append(grab(media, t, tmp / f"q{k}.png"))
                 except Exception:
                     fr = []; break
             fx = [framing(im, loose) for im in fr]
@@ -345,12 +382,12 @@ def inspect_one(spec, req):
                 fr[1].resize((320, 180)).save(d / f"q_{int(q['start']):05d}.jpg")
         (d / "quotes.json").write_text(json.dumps(good, indent=1, ensure_ascii=False))
         print(f"{len(good)} usable quotes (one face, allowed topic) in {s['spec']}")
-    for t in req.get("frames_at") or [total * f for f in (0.05, 0.25, 0.5, 0.75)]:
-        try:
-            run(["ffmpeg", "-y", "-user_agent", UA, "-ss", f"{t:.1f}", "-i", s["media"], "-frames:v", "1", "-vf", "scale=640:-2",
-                 str(d / f"frame_{int(t):05d}.jpg")])
-        except Exception as e:
-            print("frame failed", t, e)
+        for t in req.get("frames_at") or [total * f for f in (0.05, 0.25, 0.5, 0.75)]:
+            try:
+                run(["ffmpeg", "-y", *ua(media), "-ss", f"{t:.1f}", "-i", media, "-frames:v", "1", "-vf", "scale=640:-2",
+                     str(d / f"frame_{int(t):05d}.jpg")])
+            except Exception as e:
+                print("frame failed", t, e)
     s["duration"] = total
     (d / "info.json").write_text(json.dumps(s, indent=1, ensure_ascii=False))
     print("inspected", s["spec"], s["license"], hms(total))
@@ -581,7 +618,7 @@ def cutaways(clip):
 def prepare_clip(s, c0, c1, req, tmp, tag="clip"):
     """Cut a window, transcribe it, trim it to start_text..end_after. Returns (clip, words, t0, t1)."""
     win = tmp / f"{tag}_window.mp4"
-    cut(s["media"], c0, c1 - c0, win)
+    cut(s.get("media_local") or s["media"], c0, c1 - c0, win)
     words = transcribe(win, req.get("fix"))
     t0, t1 = 0.0, c1 - c0
     if req.get("start_text"):
@@ -658,7 +695,7 @@ CARD_W, CARD_H, CARD_Y = 300, 534, 600
 
 
 def grab(url, t, out):
-    run(["ffmpeg", "-y", "-user_agent", UA, "-ss", f"{t:.2f}", "-i", url, "-frames:v", "1", "-vf", "scale=1280:-2", str(out)])
+    run(["ffmpeg", "-y", *ua(url), "-ss", f"{t:.2f}", "-i", url, "-frames:v", "1", "-vf", "scale=1280:-2", str(out)])
     return Image.open(out).convert("RGB")
 
 
@@ -823,6 +860,8 @@ def build_showcase(req):
     length = length_words(total, kind)
     with tempfile.TemporaryDirectory() as tmp:
         tmp = pathlib.Path(tmp)
+        s = {**s, "media_local": local_media(s, tmp)}
+        src = s["media_local"]
         fm = ms[feat]
         clip, words, t0, t1 = prepare_clip(s, fm["clip_start"], fm["clip_end"], fm, tmp, "feature")
         fm["at"] = fm["clip_start"] + t0
@@ -830,9 +869,9 @@ def build_showcase(req):
         moments = []
         for k, m in enumerate(ms):
             at = m.get("at", m["clip_start"] + float(m.get("lead", 1.0)))
-            wide = grab(s["media"], at + (0 if k == feat else 1.5), tmp / f"m{k}.png") if k != feat else Image.open(tmp / "f0.png").convert("RGB")
+            wide = grab(src, at + (0 if k == feat else 1.5), tmp / f"m{k}.png") if k != feat else Image.open(tmp / "f0.png").convert("RGB")
             moments.append({"at": at, "label": m["label"], "hook": m["hook"], "wide": wide, "vert": vcrop(wide, cx)})
-        scrub = [grab(s["media"], total * (0.01 + 0.98 * i / 31), tmp / f"s{i}.png") for i in range(32)]
+        scrub = [grab(src, total * (0.01 + 0.98 * i / 31), tmp / f"s{i}.png") for i in range(32)]
         bg = gradient(); brand(ImageDraw.Draw(bg))
         before_text = req.get("before_text") or f"From a {length}..."
         intro_s = SCRUB_S + MARK_S + FAN_S
