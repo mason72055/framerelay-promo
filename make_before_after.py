@@ -67,7 +67,7 @@ def length_words(seconds, kind):
 
 
 def plain(s):
-    s = " ".join(s) if isinstance(s, list) else (s or "")
+    s = " ".join(map(str, s)) if isinstance(s, list) else ("" if s is None else str(s))   # Commons metadata can be numbers
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
 
@@ -267,9 +267,13 @@ def faces(img):
     return [(float(x) / g.shape[1], float(y) / g.shape[0], float(w) / g.shape[1], float(h) / g.shape[0]) for (x, y, w, h) in big]
 
 
-def framing(img):
-    """crop_x and hook_top that keep a single face in the vertical frame and the hook title off it; None if not 1 face."""
+def framing(img, loose=False):
+    """crop_x and hook_top that keep a single face in the vertical frame and the hook title off it; None if not 1 face.
+    loose: several faces are OK; frame the biggest one (the speaker), as long as it is clearly the biggest."""
     f = faces(img)
+    if loose and len(f) > 1:
+        f = sorted(f, key=lambda b: b[2], reverse=True)
+        f = f[:1] if f[0][2] >= 1.3 * f[1][2] else f
     if len(f) != 1:
         return None
     x, y, w, h = f[0]
@@ -280,15 +284,15 @@ def framing(img):
     return {"crop_x": crop_x, "hook_top": hook_top}
 
 
-def quotes(segs, start_off):
-    """Self-contained 9-20 s stretches of speech that end a sentence and avoid the forbidden topics."""
+def quotes(segs, start_off, min_s=9, max_s=20):
+    """Self-contained 9-20 s (default) stretches of speech that end a sentence and avoid the forbidden topics."""
     segs = [(sg.start + start_off, sg.end + start_off, sg.text.strip()) for sg in segs]
     out = []
     for i in range(len(segs)):
         text, j, best = "", i, None
-        while j < len(segs) and segs[j][1] - segs[i][0] <= 20:
+        while j < len(segs) and segs[j][1] - segs[i][0] <= max_s:
             text = (text + " " + segs[j][2]).strip()
-            if segs[j][1] - segs[i][0] >= 9 and re.search(r"[.?!]$", text) and len(text.split()) >= 18 \
+            if segs[j][1] - segs[i][0] >= min_s and re.search(r"[.?!]$", text) and len(text.split()) >= (18 if min_s >= 9 else 12) \
                     and segs[i][2][:1].isupper():
                 best = {"start": round(segs[i][0], 1), "end": round(segs[j][1], 1), "text": text}   # longest wins
             j += 1
@@ -318,21 +322,25 @@ def inspect_one(spec, req):
         name = "transcript.txt" if not start else f"transcript_from_{int(start)}.txt"
         (d / name).write_text("\n".join(f"[{sg.start + start:7.1f}] {sg.text.strip()}" for sg in segs))
         good = []
-        for q in quotes(segs, start)[: req.get("max_quotes", 40)]:   # keep only quotes with exactly one face on screen
+        loose = bool(req.get("loose"))   # owner-approved looser rules: cutaways / extra people OK if the speaker leads
+        for q in quotes(segs, start, req.get("quote_min_s", 9), req.get("quote_max_s", 20))[: req.get("max_quotes", 40)]:   # keep only quotes with exactly one face on screen
             fr = []
             for k, t in enumerate((q["start"] + 1.5, (q["start"] + q["end"]) / 2, q["end"] - 1.5)):
                 try:
                     fr.append(grab(s["media"], t, tmp / f"q{k}.png"))
                 except Exception:
                     fr = []; break
-            fx = [framing(im) for im in fr]
+            fx = [framing(im, loose) for im in fr]
             moving = False
             if len(fr) == 3:                                     # a talking head moves; a slide with a photo does not
                 import numpy as np
                 a, b = (np.asarray(im.convert("L").resize((160, 90)), dtype=float) for im in (fr[0], fr[2]))
                 moving = float(np.abs(a - b).mean()) > 1.5
-            if fr and all(fx) and moving:
-                q.update(crop_x=round(sorted(f["crop_x"] for f in fx)[1], 2), hook_top=max(f["hook_top"] for f in fx))
+            ok = fr and (sum(1 for f in fx if f) >= 2 if loose else all(fx)) and moving
+            if ok:
+                fx = [f for f in fx if f]
+                q.update(crop_x=round(sorted(f["crop_x"] for f in fx)[len(fx) // 2], 2), hook_top=max(f["hook_top"] for f in fx),
+                         face_frames=len(fx))
                 good.append(q)
                 fr[1].resize((320, 180)).save(d / f"q_{int(q['start']):05d}.jpg")
         (d / "quotes.json").write_text(json.dumps(good, indent=1, ensure_ascii=False))
@@ -582,8 +590,9 @@ def prepare_clip(s, c0, c1, req, tmp, tag="clip"):
     if req.get("end_after"):
         _, j = find_phrase(words, req["end_after"], last=True)
         t1 = min(words[j]["e"] + 0.35, words[j + 1]["s"] - 0.02) if j + 1 < len(words) else words[j]["e"] + 0.35
-    if not (8 <= t1 - t0 <= 23.5):
-        raise SystemExit(f"clip is {t1 - t0:.1f} s; it must be 8-23.5 s so the video stays about 15-30 s")
+    lo, hi = float(req.get("min_s", 8)), float(req.get("max_s", 23.5))
+    if not (lo <= t1 - t0 <= hi):
+        raise SystemExit(f"clip is {t1 - t0:.1f} s; it must be {lo:g}-{hi:g} s")
     clip = tmp / f"{tag}.mp4"
     run(["ffmpeg", "-y", "-ss", f"{t0:.3f}", "-i", str(win), "-t", f"{t1 - t0:.3f}",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", str(clip)])
@@ -730,14 +739,14 @@ def intro_frame(t, bg, scrub, moments, feat, total, before_text, label=""):
         shown = sum(1 for k in range(n) if tt >= 0.15 + k * 0.45)
         frame = moments[shown - 1]["wide"] if shown else scrub[-1]
         im.paste(rounded(fit(frame, w, h), 24), (x, y), rounded(fit(frame, w, h), 24))
-        title(d, f"...{n} moments worth posting")
+        title(d, f"...{n} moments worth posting" if n > 1 else "...the moment worth posting")
     else:                                              # 3) the clips
         tt = t - SCRUB_S - MARK_S; pos = total; shown = n
         a = 1 - ease(tt / 0.3)
         if a > 0:
             fr = rounded(fit(moments[-1]["wide"], w, h), 24); fr.putalpha(fr.getchannel("A").point(lambda v: int(v * a)))
             im.paste(fr, (x, y), fr)
-        title(d, "...each one ready to post")
+        title(d, "...each one ready to post" if n > 1 else "...ready to post")
     # timeline
     d.rounded_rectangle([LX0, LINE_Y, LX1, LINE_Y + 16], 8, fill=(80, 86, 104))
     d.rounded_rectangle([LX0, LINE_Y, mx(pos, total), LINE_Y + 16], 8, fill=(230, 60, 60))
@@ -786,7 +795,7 @@ def clip_layers(tmp, hook, n, of, label, badge, top=230):
     f = font(70); lines = wrap(hook, f, W - 200)[:3]; lh = 84
     bottom = top + 90 + lh * len(lines)
     d.rounded_rectangle([60, top - 40, W - 60, bottom], 36, fill=(8, 12, 22, 165))
-    pill(d, W // 2, top + 6, f"CLIP {n} OF {of}", (255, 214, 63, 240), (30, 20, 40), 34)
+    pill(d, W // 2, top + 6, f"CLIP {n} OF {of}" if of > 1 else "THE CLIP", (255, 214, 63, 240), (30, 20, 40), 34)
     for i, ln in enumerate(lines):
         shadow_text(d, (W // 2, top + 90 + lh * i), ln, f, TEXT, off=3)
     d.rectangle([0, 1745, W, 1868], fill=(8, 12, 22, 200))     # keeps the disclaimer readable over any picture
@@ -856,10 +865,11 @@ def build_showcase(req):
         (out_dir / f"{name}.mp4").unlink(missing_ok=True)
         raise SystemExit(f"{name}: featured clip switches to another shot at {cuts}; dropped")
     secs = intro_s + clip_len + END_SECONDS
-    caption = (f"One {length}, {len(ms)} moments worth posting, each turned into a vertical clip with captions.\n"
+    caption = ((f"One {length}, {len(ms)} moments worth posting, each turned into a vertical clip with captions.\n" if len(ms) > 1 else
+                f"One {length}, one moment worth posting, turned into a vertical clip with captions.\n") +
                f"{DISCLAIMER}\nSource: {who}, {caption_license(s['license'])}. {SITE}")
     rec = {"name": name, "style": "showcase", "file": str((out_dir / f"{name}.mp4").relative_to(ROOT)), "seconds": round(secs, 1), "caption": caption,
-           "yt_title": f"One long {kind}, {len(ms)} ready-to-post clips #shorts",
+           "yt_title": f"One long {kind}, {len(ms)} ready-to-post clips #shorts" if len(ms) > 1 else f"One long {kind} into a ready-to-post clip #shorts",
            "captions_text": " ".join(w["w"] for w in words), "cutaways_in_clip": cuts,
            "moments": [{"at": round(m["at"], 1), "label": m["label"], "hook": m["hook"]} for m in moments],
            "source": {**{k: s.get(k) for k in ("spec", "page", "media", "title", "creator", "license", "license_url")},
