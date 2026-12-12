@@ -126,5 +126,13 @@
    "tiktok: scheduled 2026-12-12T00:37:00.000Z",
    "instagram: scheduled 2026-12-12T00:37:00.000Z"
   ]
+ },
+ "sc-11-barns": {
+  "date": "2026-12-12",
+  "results": [
+   "youtube: scheduled 2026-12-13T00:37:00.000Z",
+   "tiktok: scheduled 2026-12-13T00:37:00.000Z",
+   "instagram: scheduled 2026-12-13T00:37:00.000Z"
+  ]
  }
 }
