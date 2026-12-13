@@ -1,0 +1,418 @@
+{
+ "name": "sc-15-shuttle-tour",
+ "style": "showcase",
+ "file": "videos/showcase/sc-15-shuttle-tour.mp4",
+ "seconds": 29.3,
+ "caption": "One 20-minute tour, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: NASA Kennedy Space Center, Public Domain. framerelay.app",
+ "yt_title": "One long tour, 3 ready-to-post clips #shorts",
+ "captions_text": "and here's why I hope to convince you that I am a rocket scientist. What hypergolic means is these chemicals hate each other. When they touch, they explode. So all we have to do is open two simple valves that allow the monomethyl hydrazine and the nitrogen tetroxide to flow into the combustion chamber, and boom, I have rocket propulsion. A very, very simple system, but the downside of it is it's very, very toxic.",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 370.3,
+   "label": "Shuttle tour",
+   "hook": "The \"business end\" of the space shuttle"
+  },
+  {
+   "at": 424.3,
+   "label": "Rocket science",
+   "hook": "Two chemicals, one valve, instant thrust"
+  },
+  {
+   "at": 763.8,
+   "label": "Launch pad",
+   "hook": "Why the crawler lifts one end by six feet"
+  }
+ ],
+ "source": {
+  "spec": "commons:File:KSC-05-S-00040 (ksc 020405 alligators).webm",
+  "page": "https://commons.wikimedia.org/wiki/File:KSC-05-S-00040_(ksc_020405_alligators).webm",
+  "media": "https://upload.wikimedia.org/wikipedia/commons/a/ad/KSC-05-S-00040_%28ksc_020405_alligators%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "title": "KSC-05-S-00040 (ksc 020405 alligators).webm",
+  "creator": "NASA Kennedy Space Center",
+  "license": "Public Domain",
+  "license_url": "",
+  "credited_as": "NASA Kennedy Space Center",
+  "license_checked_utc": "2026-12-13T19:11:58Z",
+  "featured_clip_start": 424.3,
+  "featured_clip_end": 445.59,
+  "crop_x": 0.6
+ },
+ "words": [
+  {
+   "w": "and",
+   "s": 0.0,
+   "e": 0.72
+  },
+  {
+   "w": "here's",
+   "s": 0.72,
+   "e": 0.94
+  },
+  {
+   "w": "why",
+   "s": 0.94,
+   "e": 1.06
+  },
+  {
+   "w": "I",
+   "s": 1.06,
+   "e": 1.1
+  },
+  {
+   "w": "hope",
+   "s": 1.1,
+   "e": 1.2
+  },
+  {
+   "w": "to",
+   "s": 1.2,
+   "e": 1.3
+  },
+  {
+   "w": "convince",
+   "s": 1.3,
+   "e": 1.52
+  },
+  {
+   "w": "you",
+   "s": 1.52,
+   "e": 1.7
+  },
+  {
+   "w": "that",
+   "s": 1.7,
+   "e": 1.78
+  },
+  {
+   "w": "I",
+   "s": 1.78,
+   "e": 1.9
+  },
+  {
+   "w": "am",
+   "s": 1.9,
+   "e": 2.02
+  },
+  {
+   "w": "a",
+   "s": 2.02,
+   "e": 2.16
+  },
+  {
+   "w": "rocket",
+   "s": 2.16,
+   "e": 2.34
+  },
+  {
+   "w": "scientist.",
+   "s": 2.34,
+   "e": 2.82
+  },
+  {
+   "w": "What",
+   "s": 3.34,
+   "e": 3.4
+  },
+  {
+   "w": "hypergolic",
+   "s": 3.4,
+   "e": 3.88
+  },
+  {
+   "w": "means",
+   "s": 3.88,
+   "e": 4.18
+  },
+  {
+   "w": "is",
+   "s": 4.18,
+   "e": 4.56
+  },
+  {
+   "w": "these",
+   "s": 4.56,
+   "e": 4.98
+  },
+  {
+   "w": "chemicals",
+   "s": 4.98,
+   "e": 5.26
+  },
+  {
+   "w": "hate",
+   "s": 5.26,
+   "e": 5.56
+  },
+  {
+   "w": "each",
+   "s": 5.56,
+   "e": 5.76
+  },
+  {
+   "w": "other.",
+   "s": 5.76,
+   "e": 5.9
+  },
+  {
+   "w": "When",
+   "s": 6.0,
+   "e": 6.08
+  },
+  {
+   "w": "they",
+   "s": 6.08,
+   "e": 6.22
+  },
+  {
+   "w": "touch,",
+   "s": 6.22,
+   "e": 6.46
+  },
+  {
+   "w": "they",
+   "s": 6.68,
+   "e": 6.74
+  },
+  {
+   "w": "explode.",
+   "s": 6.74,
+   "e": 7.14
+  },
+  {
+   "w": "So",
+   "s": 7.8,
+   "e": 7.82
+  },
+  {
+   "w": "all",
+   "s": 7.82,
+   "e": 7.96
+  },
+  {
+   "w": "we",
+   "s": 7.96,
+   "e": 8.08
+  },
+  {
+   "w": "have",
+   "s": 8.08,
+   "e": 8.14
+  },
+  {
+   "w": "to",
+   "s": 8.14,
+   "e": 8.24
+  },
+  {
+   "w": "do",
+   "s": 8.24,
+   "e": 8.34
+  },
+  {
+   "w": "is",
+   "s": 8.34,
+   "e": 8.46
+  },
+  {
+   "w": "open",
+   "s": 8.46,
+   "e": 8.68
+  },
+  {
+   "w": "two",
+   "s": 8.68,
+   "e": 8.94
+  },
+  {
+   "w": "simple",
+   "s": 8.94,
+   "e": 9.26
+  },
+  {
+   "w": "valves",
+   "s": 9.26,
+   "e": 9.62
+  },
+  {
+   "w": "that",
+   "s": 9.62,
+   "e": 10.12
+  },
+  {
+   "w": "allow",
+   "s": 10.12,
+   "e": 10.38
+  },
+  {
+   "w": "the",
+   "s": 10.38,
+   "e": 10.54
+  },
+  {
+   "w": "monomethyl",
+   "s": 10.54,
+   "e": 11.0
+  },
+  {
+   "w": "hydrazine",
+   "s": 11.0,
+   "e": 11.48
+  },
+  {
+   "w": "and",
+   "s": 11.48,
+   "e": 11.6
+  },
+  {
+   "w": "the",
+   "s": 11.6,
+   "e": 11.7
+  },
+  {
+   "w": "nitrogen",
+   "s": 11.7,
+   "e": 12.0
+  },
+  {
+   "w": "tetroxide",
+   "s": 12.0,
+   "e": 12.76
+  },
+  {
+   "w": "to",
+   "s": 12.76,
+   "e": 12.9
+  },
+  {
+   "w": "flow",
+   "s": 12.9,
+   "e": 13.12
+  },
+  {
+   "w": "into",
+   "s": 13.12,
+   "e": 13.26
+  },
+  {
+   "w": "the",
+   "s": 13.26,
+   "e": 13.34
+  },
+  {
+   "w": "combustion",
+   "s": 13.34,
+   "e": 13.62
+  },
+  {
+   "w": "chamber,",
+   "s": 13.62,
+   "e": 13.98
+  },
+  {
+   "w": "and",
+   "s": 14.16,
+   "e": 14.16
+  },
+  {
+   "w": "boom,",
+   "s": 14.16,
+   "e": 14.68
+  },
+  {
+   "w": "I",
+   "s": 15.06,
+   "e": 15.16
+  },
+  {
+   "w": "have",
+   "s": 15.16,
+   "e": 15.32
+  },
+  {
+   "w": "rocket",
+   "s": 15.32,
+   "e": 15.92
+  },
+  {
+   "w": "propulsion.",
+   "s": 15.92,
+   "e": 16.34
+  },
+  {
+   "w": "A",
+   "s": 16.76,
+   "e": 16.9
+  },
+  {
+   "w": "very,",
+   "s": 16.9,
+   "e": 17.16
+  },
+  {
+   "w": "very",
+   "s": 17.16,
+   "e": 17.32
+  },
+  {
+   "w": "simple",
+   "s": 17.32,
+   "e": 17.64
+  },
+  {
+   "w": "system,",
+   "s": 17.64,
+   "e": 18.1
+  },
+  {
+   "w": "but",
+   "s": 18.44,
+   "e": 18.64
+  },
+  {
+   "w": "the",
+   "s": 18.64,
+   "e": 18.82
+  },
+  {
+   "w": "downside",
+   "s": 18.82,
+   "e": 19.2
+  },
+  {
+   "w": "of",
+   "s": 19.2,
+   "e": 19.58
+  },
+  {
+   "w": "it",
+   "s": 19.58,
+   "e": 19.68
+  },
+  {
+   "w": "is",
+   "s": 19.68,
+   "e": 19.88
+  },
+  {
+   "w": "it's",
+   "s": 19.88,
+   "e": 20.14
+  },
+  {
+   "w": "very,",
+   "s": 20.14,
+   "e": 20.4
+  },
+  {
+   "w": "very",
+   "s": 20.4,
+   "e": 20.66
+  },
+  {
+   "w": "toxic.",
+   "s": 20.66,
+   "e": 20.94
+  }
+ ]
+}
