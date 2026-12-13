@@ -1,0 +1,26 @@
+[
+ {
+  "start": 341.9,
+  "end": 368.9,
+  "text": "A river's water represents the accumulation of groundwater, surface flow, and stream flow. When you add a road to this picture, you risk interfering with the natural process. Roads can intercept and divert natural diffuse water flow, concentrating it randomly and prematurely. Here, the road has diverted water from its natural drainage path.",
+  "crop_x": 0.14,
+  "hook_top": 646,
+  "face_frames": 2
+ },
+ {
+  "start": 570.4,
+  "end": 590.4,
+  "text": "How can we have the roads we need and safeguard the environment? The answer can be found in the earlier question of where the water would go if the road didn't exist. Do everything you can to emulate the way nature moves water and you minimize disturbance to both the road and its natural surroundings.",
+  "crop_x": 0.4,
+  "hook_top": 782,
+  "face_frames": 2
+ },
+ {
+  "start": 686.9,
+  "end": 709.9,
+  "text": "What that does is it allows the velocity to drop enough that the fine sediment settles out before entering the stream channel. Settling ponds are another effective water control measure. They do just what their name implies, interrupting and slowing down the water flow so that sediment can settle out rather than continue its journey to other parts of the forest.",
+  "crop_x": 1.0,
+  "hook_top": 900,
+  "face_frames": 2
+ }
+]

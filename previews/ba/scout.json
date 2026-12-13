@@ -1,350 +1,382 @@
 [
  {
-  "spec": "commons:File:NASA Astronaut Discusses Life In Space With Fox News – December 15, 2025 (iss073m263361553).webm",
-  "title": "NASA Astronaut Discusses Life In Space With Fox News – December 15, 2025 (iss073m263361553).webm",
-  "creator": "NASA Johnson Space Center",
-  "license": "Public Domain",
-  "minutes": 17,
-  "dir": "commons-file-nasa-astronaut-discusses-life-in-space-with-fox",
-  "quotes": []
- },
- {
-  "spec": "commons:File:NASA Astronaut Discusses Life In Space With WTOP Radio – February 20, 2026 (iss074m260511417).webm",
-  "title": "NASA Astronaut Discusses Life In Space With WTOP Radio – February 20, 2026 (iss074m260511417).webm",
-  "creator": "NASA Johnson Space Center",
-  "license": "Public Domain",
-  "minutes": 21,
-  "dir": "commons-file-nasa-astronaut-discusses-life-in-space-with-wto",
+  "spec": "ia:PollinatorProtector-ZaagkiiWingsSeedsProjectNorthernMichiganTeensAndKBICTr260/PollinatorProtector-ZaagkiiWingsSeedsProjectNorthernMichiganTeensAndKBICTr260.ogv",
+  "title": "Zaagkii Wings & Seeds Project: Northern Michigan teens and KBIC tribal youth protecting pollinators",
+  "creator": "Greg Peterson",
+  "license": "CC BY 2.0",
+  "minutes": 11,
+  "dir": "ia-pollinatorprotector-zaagkiiwingsseedsprojectnorthernmichi",
   "quotes": [
    {
-    "start": 327.1,
-    "end": 353.1,
-    "text": "And so we get to participate in all sorts of different experiments. Let's adjust this last week. I was helping to do some work on experiment where we're looking at the physics of non-condensable fluids at different temperatures and helping to set up that experiment. And that's going to help inform us how we can store different fuels for future space travel.",
-    "crop_x": 0.62,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 379.1,
-    "end": 408.1,
-    "text": "So research where we're looking at things like how does microgravity affect the human body? Things like how do our bones get affected by weightlessness, which can help us understand back on Earth, not only help us understand future space travel, but help us understand things like aging on Earth and folks that have limited mobility, how their bones might get it get impacted. So those are just kind of a smattering of the things I've been working on science-wise in the past few weeks.",
-    "crop_x": 0.62,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 818.6,
-    "end": 845.6,
-    "text": "It's not the biggest space, but it's actually pretty spacious. There's seven of us up here right now. And the way that people describe it is it's, you know, maybe similar to the size of a five bedroom house. So, you know, it's like living with roommates, but I never, you know, I feel like I've got plenty of space. We have a relatively busy day. We're kind of working on various experiments, you know, seven thirty a.m. to seven thirty p.m.",
-    "crop_x": 0.53,
+    "start": 444.5,
+    "end": 474.0,
+    "text": "Well, we'd like to see the native plants re-established down there to keep the diversity going. These are plants that the wildlife is using for here and without them, they won't be losing the wildlife. Not only the plants will be affected but they'll be affected and will be affected too. The tribe has always taken a stance that they want to see the propagation of the native species. They want to protect the native species to keep this area the way it is now.",
+    "crop_x": 1.0,
     "hook_top": 900,
     "face_frames": 2
    }
   ]
  },
  {
-  "spec": "commons:File:NASA Astronaut Discusses Life in Space with Pennsylvania students – February 5, 2026 (iss074m260361718).webm",
-  "title": "NASA Astronaut Discusses Life in Space with Pennsylvania students – February 5, 2026 (iss074m260361718).webm",
-  "creator": "NASA Johnson Space Center",
-  "license": "Public Domain",
-  "minutes": 22,
-  "dir": "commons-file-nasa-astronaut-discusses-life-in-space-with-pen",
+  "spec": "ia:gov.usda.aphis.green.menace/gov.usda.aphis.green.menace.ogv",
+  "title": "Emerald Ash Borer: The Green Menace This collaborative video tells the story of the perils of the Emerald Ash Borer and its impact on Ash trees. This program was funded by the USDA Forest Service and the USDA Animal Plant Health Inspection Service (APHIS) and produced by Detroit Public Television.",
+  "creator": "U.S. Department of Agriculture",
+  "license": "CC0",
+  "minutes": 27,
+  "dir": "ia-gov-usda-aphis-green-menace-gov-usda-aphis-green-menace-o",
   "quotes": [
    {
-    "start": 147.9,
-    "end": 174.3,
-    "text": "We're giving students across the Lehigh Valley the opportunity to experience space travel and imagine their future among the stars. Hi, my name is Waajita. My question is who or what inspire you to be an astronaut and why do you choose this job?",
-    "crop_x": 0.5,
+    "start": 175.0,
+    "end": 200.9,
+    "text": "It comes from China and other parts of Asia. It is one of a growing number of exotic pests from other parts of the world attacking our ecosystem. Vic Mastro is an entomologist with the U.S. Department of Agriculture. Mastro believes invasive species may ultimately pose a bigger threat to us than global warming. It's potentially the largest issue that we're going to have to deal with in the next 50 or 100 years.",
+    "crop_x": 0.62,
     "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 282.8,
-    "end": 310.0,
-    "text": "In my particular job on the rocket where I launched, I was sitting in the right-hand seat and I was managing some of our life support equipment, some of our oxygen valves to make sure that those are working properly. So you're feeling the G forces and the excitement of the rocket launch, but you're also monitoring and making sure that everything is going properly. Hi, my name is Jeffrey. My question is, what are some experiments right now on the space station that could change life in the future for Earth?",
-    "crop_x": 0.61,
+    "start": 200.9,
+    "end": 226.9,
+    "text": "And you can make an argument about whether global change, global environmental change is going to be a greater issue. But I think for the U.S. it's a toss-up between that and invasive species. Between that and the impact of invasive species on our environment, on our natural systems, on our agricultural systems and on our cities and urban areas. No one knows exactly how the emerald ash borer got here or when.",
+    "crop_x": 0.42,
     "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 511.1,
-    "end": 519.5,
-    "text": "My name is Kaylee. My question is, how's your body adapt to microgravity over time and what happens when you return to earth's gravity?",
+    "start": 347.0,
+    "end": 371.2,
+    "text": "And you're talking about two to three million trees, according to what you told it. Well, the State Department of Agriculture has estimated 28 million ash trees within a six-county southeast Michigan region. The state says that there's about 700 million ash trees on a statewide basis. So if you do the math, we're probably figuring about two to three million ash trees potentially in Wayne County.",
+    "crop_x": 0.89,
+    "hook_top": 884,
+    "face_frames": 2
+   },
+   {
+    "start": 443.3,
+    "end": 465.1,
+    "text": "So this is still something that's fairly recent. In terms of how it's spreading, there's a couple of different things that play a part in there. The only way it spreads, we call it diffusion, but it's like ripples in a pond. You have a population here, they mate, they produce offspring, those offspring move out a little further and a little further, and it kind of radiates out.",
+    "crop_x": 0.25,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 478.9,
+    "end": 504.4,
+    "text": "And what that does is create little satellite populations, then each one of those satellites goes through its own process of building and diffusing, and pretty soon you have lots of ripples in the pond and they coalesce into something that's about 5,000 square miles now. My tree, what are you doing to my tree, what are you doing to my tree.",
+    "crop_x": 0.28,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 550.7,
+    "end": 573.0,
+    "text": "You're going to have nothing but sunshine. Yeah, too much sunshine. Too much. When I came to Detroit in 1948 we just had greenery everywhere, and then this Dutch M disease attacked our trees, and we lost most of all our trees, because I had three in front of my house and now I have zero.",
+    "crop_x": 0.31,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 849.4,
+    "end": 872.9,
+    "text": "Infested nursery tree stock is how the bug jumped from the Midwest to the borders of Virginia and Maryland. Nursery inspection is very important and that's a large part of what our program is about is keeping up with what's going on and why we have nursery inspectors because they're the ones who oftentimes catch these things. And the nursery men need to be more responsible about shipping things.",
+    "crop_x": 0.8,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 957.0,
+    "end": 985.0,
+    "text": "And what he does is he interrupts the flow of the fluids from the roots and the leaves so it can't the transpire and move materials up and down so it slowly kind of suffocates the trees. And he seemed to be able to fight a little bit in the beginning. They don't seem to really ravage a tree. But it seems like once they've been in a tree two or three years, they just take over. And a tree can eventually have thousands of ash bores.",
+    "crop_x": 0.24,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 985.0,
+    "end": 1010.8,
+    "text": "If you looked at this one here, which is a little further long, this tree probably did have thousands of bores in it. So there's lots of the telltale trails here. You've seen anything like this attack trees in Indiana before? No, this is one of the most devastating things I've ever seen. Nothing like this on any other tree. In addition to Ohio and Indiana, other Great Lakes states are nervously watching the March of the Emerald Ash Borer.",
+    "crop_x": 0.87,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 1162.9,
+    "end": 1191.6,
+    "text": "Some insecticides have an 80% effective, but if a thousand emerald ash borer's are attacking your tree, 80% effectiveness leaves 200 of them to multiply and resume the deadly assault. The ash is really a remarkable tree, it's a very resilient tree. If it's not injured too badly, it has the ability to put new wood out, it will callus over the old injury and you come back a few years later and if the tree hasn't been infested again, it's probably going to be doing fine.",
+    "crop_x": 0.29,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 1191.6,
+    "end": 1217.0,
+    "text": "Now there's some point where the tree is so badly injured that you can't inject material into the trunk or into the soil because it simply won't move up the trunk and get out into the canopy. We're still trying to figure out where that is, where's that cut off point. If you own an ash tree and you notice a lack of growth and vitality in the crown of the tree, there's a strong chance that tree has been attacked and is dying.",
+    "crop_x": 0.29,
+    "hook_top": 900,
+    "face_frames": 2
+   }
+  ]
+ },
+ {
+  "spec": "ia:gov.fhwa.ttp.vh-416a/gov.fhwa.ttp.vh-416a.ogv",
+  "title": "Forest Service Road Maintenance Series: Forest Roads and the Environment",
+  "creator": "USDA Forest Service",
+  "license": "CC0",
+  "minutes": 18,
+  "dir": "ia-gov-fhwa-ttp-vh-416a-gov-fhwa-ttp-vh-416a-ogv",
+  "quotes": [
+   {
+    "start": 341.9,
+    "end": 368.9,
+    "text": "A river's water represents the accumulation of groundwater, surface flow, and stream flow. When you add a road to this picture, you risk interfering with the natural process. Roads can intercept and divert natural diffuse water flow, concentrating it randomly and prematurely. Here, the road has diverted water from its natural drainage path.",
+    "crop_x": 0.14,
+    "hook_top": 646,
+    "face_frames": 2
+   },
+   {
+    "start": 570.4,
+    "end": 590.4,
+    "text": "How can we have the roads we need and safeguard the environment? The answer can be found in the earlier question of where the water would go if the road didn't exist. Do everything you can to emulate the way nature moves water and you minimize disturbance to both the road and its natural surroundings.",
+    "crop_x": 0.4,
+    "hook_top": 782,
+    "face_frames": 2
+   },
+   {
+    "start": 686.9,
+    "end": 709.9,
+    "text": "What that does is it allows the velocity to drop enough that the fine sediment settles out before entering the stream channel. Settling ponds are another effective water control measure. They do just what their name implies, interrupting and slowing down the water flow so that sediment can settle out rather than continue its journey to other parts of the forest.",
+    "crop_x": 1.0,
+    "hook_top": 900,
+    "face_frames": 2
+   }
+  ]
+ },
+ {
+  "spec": "ia:gov.house.hbs.hrs06RES1324_100615/hrs06RES1324_100615.mp4",
+  "title": "Ocean Science and Data Limits: Do NOAA and the Fish and Wildlife Service (FWS) Have the Resources?",
+  "creator": "Committee on Natural Resources",
+  "license": "CC0",
+  "minutes": 176,
+  "dir": "ia-gov-house-hbs-hrs06res1324-100615-hrs06res1324-100615-mp4",
+  "quotes": [
+   {
+    "start": 130.4,
+    "end": 160.2,
+    "text": "Sadly, there is so much that will not be managed because of the gaps and the limits in our understanding of the complex estuarine, coastal and marine environments in the Gulf. We have made such limited investments in coastal science programs and ocean observation systems that it has proven difficult to provide timely and accurate scientific information to target response activities and to assess damages to natural resources.",
+    "crop_x": 0.06,
+    "hook_top": 230,
+    "face_frames": 3
+   },
+   {
+    "start": 215.9,
+    "end": 224.2,
+    "text": "It has been 57 days since the Deepwater Horizon exploded and sank some 42 miles off the coast of Louisiana.",
+    "crop_x": 0.53,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 253.0,
+    "end": 282.2,
+    "text": "At previous hearings I have referred to the National Academy of Science report Oil in the Sea 3, this report was released in 2003 and had many recommendations of federal agencies regarding natural and man-made releases of oil and the research necessary to understand their effects. However, there are many recommendations in this report and other reports such as the 2004 Spill of National Significance report which have not been acted upon by these agencies.",
     "crop_x": 0.52,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 740.1,
-    "end": 763.3,
-    "text": "So it took me two days to find where I drifted off to, which was a lot of fun. My name is Maria. And my question is, do you play games in outer space? Hey, Mariam, that's a really great question. We do sometimes play games in outer space.",
-    "crop_x": 0.61,
-    "hook_top": 900,
-    "face_frames": 2
-   }
-  ]
- },
- {
-  "spec": "commons:File:NASA Astronaut Discusses Life In Space With KKTV-TV – July 8, 2025 (iss073m261891714).webm",
-  "title": "NASA Astronaut Discusses Life In Space With KKTV-TV – July 8, 2025 (iss073m261891714).webm",
-  "creator": "NASA Johnson Space Center",
-  "license": "Public Domain",
-  "minutes": 21,
-  "dir": "commons-file-nasa-astronaut-discusses-life-in-space-with-kkt",
-  "quotes": [
-   {
-    "start": 62.8,
-    "end": 76.4,
-    "text": "Houston station and I'm ready for the event KK TV. This is mission control Houston Please call station for a voice check station. This is Adam Atchison with KK TV. How do you hear me?",
-    "crop_x": 0.31,
+    "start": 282.4,
+    "end": 308.0,
+    "text": "Last week's subcommittee hearing concerns were raised about the use of dispersants. Well, there seems to be some understanding of the impact of dispersants used on the water surface but their concerns about the short and long-term impact of their use within the water column. We also do not have much information on how oil degrades in the ultra-deep and deep waters as well as in sensitive marine areas. Some of our witnesses today will discuss this and tell us where the science is limited.",
+    "crop_x": 0.48,
     "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 586.8,
-    "end": 616.2,
-    "text": "It's all one giant humanity and you know, we're We only see differences because we see terrain, you know, we see the mountains or the rivers or things like that And so there's a lot to be gained from looking at the earth and then we also look out at space as well, you know, we've got a lot of Equipment on the outside of the space station that looks out into the universe to try to learn more as well Well, you haven't just been on board the ISS. You've been outside it too We have video of you making your first spacewalk. Tell me about that experience. How was it?",
-    "crop_x": 0.14,
-    "hook_top": 230,
+    "start": 308.4,
+    "end": 325.3,
+    "text": "It's apparent that we do not have the knowledge necessary to address the spill this size. It's a disappointment that the Environmental Protection Agency which was invited and has issued permits allowing the use of sub-service dispersants apparently felt this hearing was not worth their time.",
+    "crop_x": 0.48,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 340.5,
+    "end": 356.2,
+    "text": "It would seem essential to have this information but a lot of federal efforts following the spill particularly the responses of NOAA and EPA have been to create baseline data from scratch rather than acting upon an existing set of knowledge and preparations.",
+    "crop_x": 0.54,
+    "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 1034.9,
-    "end": 1059.4,
-    "text": "You know, I described and I going out the door. That's just like a two ship of f-22s going into combat We went out the door and into an austere environment together and so I think that learning early on as a young adult how to Be operational and be a teammate was huge for me What's your message to others who might young people who might have aspirations like yours to get to space?",
-    "crop_x": 0.13,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 1089.9,
-    "end": 1118.2,
-    "text": "You know, some people you'll come across people who might laugh at your joke when you're an adult saying you want to be an astronaut but Just continue to work hard and you'll you'll run into the right people that will encourage you So take care of others work really hard. You can go anywhere you want That's excellent advice Hey, I heard something it was actually in an interview that we did with you last spring where you said you grew up watching kk tv Uh, do you remember some of your favorite stories?",
-    "crop_x": 0.13,
-    "hook_top": 230,
-    "face_frames": 2
-   }
-  ]
- },
- {
-  "spec": "commons:File:NASA Astronaut Discuss Life In Space With The Washington Post’s Global Summit Meeting Attendees (iss073m263241603).webm",
-  "title": "NASA Astronaut Discuss Life In Space With The Washington Post’s Global Summit Meeting Attendees (iss073m263241603).webm",
-  "creator": "NASA Johnson Space Center",
-  "license": "Public Domain",
-  "minutes": 21,
-  "dir": "commons-file-nasa-astronaut-discuss-life-in-space-with-the-w",
-  "quotes": []
- },
- {
-  "spec": "commons:File:NASA Astronaut Christopher Williams Discusses Life In Space With Columbia Space Initiative – January 23, 2026 (iss074m260231458).webm",
-  "title": "NASA Astronaut Christopher Williams Discusses Life In Space With Columbia Space Initiative – January 23, 2026 (iss074m260231458).webm",
-  "creator": "NASA Johnson Space Center",
-  "license": "Public Domain",
-  "minutes": 20,
-  "dir": "commons-file-nasa-astronaut-christopher-williams-discusses-l",
-  "quotes": []
- },
- {
-  "spec": "commons:File:NASA Astronaut Discusses Life In Space With Buffalo Bills Podcast – August 26, 2025 (iss073m262381320).webm",
-  "title": "NASA Astronaut Discusses Life In Space With Buffalo Bills Podcast – August 26, 2025 (iss073m262381320).webm",
-  "creator": "NASA Johnson Space Center",
-  "license": "Public Domain",
-  "minutes": 23,
-  "dir": "commons-file-nasa-astronaut-discusses-life-in-space-with-buf",
-  "quotes": [
-   {
-    "start": 430.6,
-    "end": 458.2,
-    "text": "We are over the in the Southern Ocean, kind of outside of Australia. And we're headed towards the West Coast. And by the time this interview concludes, we will actually be floating over over the West Coast, over North America, and probably into Europe. We go around that fast. So the world is not flat. Look at the flip. Look at the flip. He has got that master.",
-    "crop_x": 0.07,
-    "hook_top": 618,
-    "face_frames": 2
-   },
-   {
-    "start": 1191.7,
-    "end": 1219.9,
-    "text": "And then we then we have some new guys. And it's really neat because the Steelers and I'm sure the bills are the same way you try to put together a crew, a team like like we do here in space, right? We I'm I'm one of the experienced guys. I'm one of the old guys. And yet we have some new rookies on our on our mission here. And we're all working together for the same thing. And we're able to pass on knowledge. And the and the rookies bring this enthusiasm and and their own skills.",
-    "crop_x": 0.57,
-    "hook_top": 728,
-    "face_frames": 2
-   },
-   {
-    "start": 1325.7,
-    "end": 1339.3,
-    "text": "And and it's going to be a great season. Station. This is Houston, ACR that concludes the event. Thank you to all participants station. We're now resuming operational audio communications.",
+    "start": 409.9,
+    "end": 439.0,
+    "text": "And why haven't we tested, why haven't we not tested dispersant use in deep water. That information is available in sensitive coastal areas. Did the administration react quickly enough to protect these areas. Do we know how long these coastal wetlands will do we know how they'll respond and how long it will take them to recover. How can we be more innovative in our approach and dealing with disasters like this including reducing the federal red tape that seems to hamstring our efforts at creating new approaches.",
     "crop_x": 0.58,
     "hook_top": 900,
     "face_frames": 2
-   }
-  ]
- },
- {
-  "spec": "commons:File:NASA Astronaut Discusses Life In Space With KHQ-TV, Spokane’s Lowedown On Life Podcast – July 18, 2025 (jsc2025m000132).webm",
-  "title": "NASA Astronaut Discusses Life In Space With KHQ-TV, Spokane’s Lowedown On Life Podcast – July 18, 2025 (jsc2025m000132).webm",
-  "creator": "NASA Johnson Space Center",
-  "license": "Public Domain",
-  "minutes": 17,
-  "dir": "commons-file-nasa-astronaut-discusses-life-in-space-with-khq",
-  "quotes": []
- },
- {
-  "spec": "commons:File:KSC-05-S-00040 (ksc 020405 alligators).webm",
-  "title": "KSC-05-S-00040 (ksc 020405 alligators).webm",
-  "creator": "NASA Kennedy Space Center",
-  "license": "Public Domain",
-  "minutes": 20,
-  "dir": "commons-file-ksc-05-s-00040-ksc-020405-alligators-webm",
-  "quotes": [
-   {
-    "start": 60.0,
-    "end": 80.0,
-    "text": "We also have about 300 manatees, which accounts for about 30% of all the manatees in Florida, and somewhere between 4,000 and 6,000 gators live here on the Space Center, which sometimes creates a problem, but not too often. So what you see here is this very high-tech stuff going on in the middle of a National Wildlife Refuge, and we're very proud of that.",
-    "crop_x": 0.39,
-    "hook_top": 811,
-    "face_frames": 2
    },
    {
-    "start": 179.0,
-    "end": 209.0,
-    "text": "It amazes me to think that in just eight and a half minutes we take this whole space shuttle, which at launch weighs about four and a half million pounds, and we take that and in eight and a half minutes we go from zero to about 17,500 miles per hour and about 80 miles an altitude and about a thousand miles down range. Really an incredible ride if you're sitting on top of this rocket. Let me give you a quick tour around the outside of the orbiter. It takes a lot of time, a lot of people, and a lot of work to get an orbiter ready to go fly.",
-    "crop_x": 0.5,
-    "hook_top": 900,
-    "face_frames": 2
-   },
-   {
-    "start": 209.0,
-    "end": 235.0,
-    "text": "I'm located here in OPF Bay 1 right now underneath the orbiter Atlantis where they are preparing for the next flight. Now what you see above me are some of the 25,000 unique individual tile that we use on the orbiter to protect it from the heat of pre-entry. Now in some of the cooler areas, like along the top of the wings and the sides of the payload bay, we can use these cooler blankets that you see right here. But here on the bottom of the orbiter you see an awful lot of these big black tiles.",
-    "crop_x": 0.0,
+    "start": 600.1,
+    "end": 627.3,
+    "text": "And now Mr. Kennedy welcome back to our subcommittee and thank you for being here today. Please begin your testimony. Good morning. Thank you Chairman Burdio and members of the subcommittee for the opportunity to testify on the critical role of ocean observations and data in this time of crisis and areas for future emphasis. My name is David Kennedy Acting Assistant Administrator Ocean Service Coastal's Own Management for NOAA.",
+    "crop_x": 0.26,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 235.0,
-    "end": 251.0,
-    "text": "Whitney here is Dave Flowers who will tell us a little bit technically about that tile. Hey John. The black tiles on the orbiter are used to protect the orbiter from roughly 2,400 degrees Fahrenheit during the reentry phase.",
-    "crop_x": 0.53,
-    "hook_top": 900,
-    "face_frames": 2
-   },
-   {
-    "start": 273.0,
-    "end": 301.0,
-    "text": "Thanks Dave, appreciate it. As Dave alluded to here, during the reentry, these tile can take up to 2,400 degrees. But the skin of the orbiter is made of a very unexotic aluminum. It will begin to stretch in a needle at around 350 degrees. So what these black tile have to do is just space somewhere in the neighborhood of 1,700 to 2,000 degrees of heat in order to protect the aluminum structure of the orbiter during reentry. Now what we want to do is go upstairs and look at some more of the orbiter.",
-    "crop_x": 0.33,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 322.3,
-    "end": 345.3,
-    "text": "So after every mission everything is stripped out of the payload bay, then we put all new stuff into adapt to whatever the new payload is you're flying. Now what you see behind me, you have one payload bay door open and the other one closed, is a very unusual configuration. We're in the middle of doing some very intensive inspections on board this orbiter right now. Now downstairs we were talking about the black tile on how they can take 2,400 degrees.",
+    "start": 626.3,
+    "end": 656.2,
+    "text": "NOAA. I've been deeply involved in this spill in many before. But before I move on I want to discuss the NOAA's efforts I'd like first to express my condolences to the families of the 11 people who lost their lives in the explosion and sinking of the Deepwater Horizon platform. The entire agency is deeply concerned about the immediate and long-term environmental, economic and social impacts to the Gulf Coast and the nation as a whole from this spill.",
     "crop_x": 0.23,
-    "hook_top": 900,
+    "hook_top": 388,
     "face_frames": 2
    },
    {
-    "start": 353.3,
-    "end": 378.3,
-    "text": "So we need a special material here called reinforced carbon carbon or RCC. It's a great panel you see beside me. You see RCC located on the wings leading edge as well as the nose cap of the orbiter to protect it from the extreme heat of reentry. Now this is a really cool place to be because this is the business end of the orbiter. Only you really wouldn't want to be here on launch day because there's a lot of things going on. But this is the high energy end of the orbiter.",
-    "crop_x": 0.69,
-    "hook_top": 900,
+    "start": 656.2,
+    "end": 679.5,
+    "text": "NOAA is fully mobilized and working tirelessly to lessen impacts on the Gulf Coast and will continue to do so until the spill is controlled. Oil is cleaned up. Natural resource, injuries are assessed and restoration is complete. Today I'm going to focus on my comments on the importance of ocean observations in the Gulf of Mexico and future areas for enhancing the oil spill response.",
+    "crop_x": 0.23,
+    "hook_top": 425,
+    "face_frames": 3
+   },
+   {
+    "start": 693.6,
+    "end": 721.0,
+    "text": "If a spill does occur responders must be equipped with the appropriate tools and information and effective response based on solid science and smart decision making resources, environmental and socioeconomic impacts as well as clean up costs. I'm going to talk just briefly about surface observations and then I'll go to subsurface. One of NOAA's roles during the oil spill is to provide scientific information to the federal on-scene coordinator. One of the products NOAA provides are spill trajectories.",
+    "crop_x": 0.29,
+    "hook_top": 406,
     "face_frames": 2
    },
    {
-    "start": 406.3,
-    "end": 431.3,
-    "text": "Those generate somewhere in the neighborhood of 700 pounds of thrust and they get us pointing and steering ability when we're up in space. But there are also some smaller 25 pound thrusters called verniers that give us some very fine adjustment when we have to do some very small maneuvers up there. Now the chemicals that we use in the orbital maneuvering system and reaction control system are hypergolic. And here's why I hope to convince you that I am a rocket scientist. What hypergolic means is these chemicals hate each other. When they touch they explode.",
+    "start": 779.5,
+    "end": 799.6,
+    "text": "Observing System, Jekus and the Southeast Coastal Ocean Observing Regional Association, these regional associations are part of the U.S. Integrated Ocean Observing System or IUS, a federal, regional and private sector partnership working to enhance our ability to collect, deliver and use ocean information.",
     "crop_x": 0.51,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 431.3,
-    "end": 460.3,
-    "text": "So all we have to do is open two simple valves that allow the monomethyl hydrazine and the nitrogen tetroxide to flow into the combustion chamber. And boom, I have rocket propulsion. A very very simple system. But the downside of it is it's very very toxic. Whenever you see people working with these chemicals you'll see them essentially wearing a spacesuit because it is so dangerous. If they will get a good enough whiff of these chemicals they're going to the hospital because they could have done some very serious damage to their body. Now also located back here as I said are the main engines, the three of them.",
-    "crop_x": 0.6,
+    "start": 878.1,
+    "end": 899.4,
+    "text": "While ship surveys have been the conventional method for observing three-dimensional fields of temperature, salinity and other properties such as chlorophyll and nutrients, this method is slow and costly. A combination of profiling floats, moored buoys with profiling sensors and gliders have the capability to deliver the information of the temporal and spatial parameters needed.",
+    "crop_x": 0.25,
+    "hook_top": 374,
+    "face_frames": 2
+   },
+   {
+    "start": 947.9,
+    "end": 972.8,
+    "text": "Existing research has resulted in the advance of some response technologies. Before can be done, however, to strengthen our nation's response capability and continued development of tools and strategies can only increase the effectiveness of oil spills. In closing, I assure you that NOAA will not relent our efforts to protect the livelihoods of affected Gulf Coast residents and mitigate the environmental impacts of this spill. Thank you for allowing me the time. Thanks.",
+    "crop_x": 0.52,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 481.3,
-    "end": 511.3,
-    "text": "Now right behind me is the crew module of the orbiter. Specifically what you see behind me is window one. The commander would be sitting right behind that blacked out covered up window that you see right there. There are actually two decks inside the crew module area itself. There's the upper deck or the flight deck where the commander of the pilot and two mission specialists will sit. Down stairs to them well below me there would be three or four more astronauts when they fly up into orbit. But this is where you want to be folks if you're an astronaut sitting inside this.",
-    "crop_x": 0.63,
-    "hook_top": 850,
-    "face_frames": 2
-   },
-   {
-    "start": 727.5,
-    "end": 750.5,
-    "text": "Right now I'm located in the top of the firing room at the launch director's console. This is where the launch director sits on launch day. Now this room is usually full of people and very very busy on launch day. And this person right here is the one who's ultimately responsible for the safe launch of the space shuttle. But I got to tell you this is where you want to be because located right outside these windows is the best you on launch day.",
-    "crop_x": 0.67,
-    "hook_top": 900,
-    "face_frames": 2
-   },
-   {
-    "start": 761.8,
-    "end": 785.8,
-    "text": "What happens is when the whole shuttle vehicle arrives on the back of the mobile launch platform you see that incline behind. Well that's about a five percent grade so the back end of the crawler's got to jack up by as much as six feet in order to keep that whole stack level while getting up to the pad surface. What you see up there right now is a mobile launch platform after the crawler has left and that would have the space shuttle vehicle on top of it if we were about to go launch. Now you also see up there something called the rotating service structure.",
-    "crop_x": 0.41,
+    "start": 979.2,
+    "end": 1003.7,
+    "text": "Dr. McNutt, please proceed with your testimony. Good morning, Chairman, woman Baddio and members of the subcommittee. I'm Marcia McNutt, Director of the U.S. Geological Survey and Science Advisor to the Secretary of the Interior. Today, I'm joined by Jeff Underwood, who's sitting directly behind me, Acting Director of the U.S. Fish and Wildlife Survey.",
+    "crop_x": 0.54,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 824.8,
-    "end": 847.0,
-    "text": "And then we can open up the payload bay doors on the orbiter. The pigam will take the payload and insert it into the orbiter. We close all the payload bay doors, we bring the rotating service structure back and then we're ready to go fly. Tell you what, why don't we go up there and have a closer look at the pad. Welcome to the 195 foot level of pad A. Now I'm wearing a hard hat today because there's no shuttle vehicle out here at the launch pad.",
-    "crop_x": 0.33,
+    "start": 1013.3,
+    "end": 1041.9,
+    "text": "To those who are injured and to those whose way of life has been changed for years to come. As my life has also changed since this tragedy began to unfold. As I've been consumed 17 hours a day, seven days a week, and my work schedule focused on this tragedy. I want to thank you for the opportunity to discuss the importance of data and analysis about the complex estuary, coastal, and marine environments of the Gulf.",
+    "crop_x": 0.52,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 863.0,
-    "end": 891.4,
-    "text": "Also up here on the 195 foot level are the escape baskets. If during the final hours of the countdown there were an emergency and the crew were in the space shuttle, they would come running out of the crew module, come down this way and then jump in one of these seven slide wire baskets, hit a very simple mechanism which would release them and they would slide down the wires to a safe area down at the bottom of the hill. Finally about four hours prior to launch after we verified the whole vehicle is ready, someone gets to go wake up the astronauts in the crew quarters.",
-    "crop_x": 0.96,
+    "start": 1041.9,
+    "end": 1065.0,
+    "text": "Accurate scientific information is essential for effectively targeting response activities and for assessing damage to the natural resources in the aftermath of this oil spill. The greatest challenge in characterizing the fate and transport of contamination resulting from the flow of oil and gas from the Deepwater Horizon site lies in a combination of factors.",
+    "crop_x": 0.5,
     "hook_top": 900,
-    "face_frames": 2
+    "face_frames": 3
    },
    {
-    "start": 891.4,
-    "end": 916.4,
-    "text": "If they're even sleeping I don't know exactly what they'd be nervous about. But then they all get up, have their breakfast, get their final weather briefing and then they put on their orange pumpkin suits and hop in the astronaut van, do their famous walk out, wave to everybody and then they take that 20 minute ride out here to the launch pad. Once they arrive downstairs 255 feet below us then they hop out get in the elevator and take the ride up to the 195 foot level.",
-    "crop_x": 0.43,
+    "start": 1075.7,
+    "end": 1099.3,
+    "text": "The first step is to document the amount of oil and create an improved mass balance of the various natural and anthropogenic sinks in the deep sea and at the ocean surface as a function of time since the spill began. Next, we must understand the physical processes that control the movement of contaminants from the open ocean into the coastal zone.",
+    "crop_x": 0.51,
     "hook_top": 900,
     "face_frames": 3
    }
   ]
  },
  {
-  "spec": "commons:File:Torwali Oral History with Abul Mateen -1.webm",
-  "title": "Torwali Oral History with Abul Mateen -1.webm",
-  "creator": "Zubair Torwali",
-  "license": "CC BY 4.0",
-  "minutes": 24,
-  "dir": "commons-file-torwali-oral-history-with-abul-mateen-1-webm",
+  "spec": "ia:in-effigy-NPS-documentary/In Effigy - 03 - 11 - Center of Everything.mp4",
+  "title": "In Effigy (National Park Service Documentary)",
+  "creator": "National Park Service",
+  "license": "Public Domain",
+  "minutes": 21,
+  "dir": "ia-in-effigy-nps-documentary-in-effigy-03-11-center-of-every",
   "quotes": [
    {
-    "start": 120.0,
-    "end": 143.9,
-    "text": "I think he's an equalist in a piece of work. I think he's an equalist in a piece of work. I think he's a equalist. I think he's an equalist in a piece of work. How are you going to do it now?",
-    "crop_x": 0.91,
+    "start": 656.7,
+    "end": 667.5,
+    "text": "So Sharon Greener has had the opportunity to tell the world that she's a whistleblower but in no way at any time was she ever a whistleblower. She was a co-conspirator.",
+    "crop_x": 0.57,
+    "hook_top": 900,
+    "face_frames": 3
+   }
+  ]
+ },
+ {
+  "spec": "ia:WhereTheTradeWindsBlow/48.105WhereTradeWindsBlow-CccActivitiesInTheVirginIslands.mp4",
+  "title": "Where The Trade Winds Blow",
+  "creator": "Department of the Interior. Division of Motion Pictures",
+  "license": "Public Domain",
+  "minutes": 8,
+  "dir": "ia-wherethetradewindsblow-48-105wheretradewindsblow-cccactiv",
+  "quotes": []
+ },
+ {
+  "spec": "ia:nps-video-shen-virtual-ranger-program-bear-country/1b75104b-b0d8-413e-b6f6-beea48e76ea91080p.mp4",
+  "title": "Virtual Ranger Program: Bear Country (Shenandoah National Park, NPS video)",
+  "creator": "National Park Service",
+  "license": "Public Domain",
+  "minutes": 31,
+  "dir": "ia-nps-video-shen-virtual-ranger-program-bear-country-1b7510",
+  "quotes": []
+ },
+ {
+  "spec": "ia:nps-video-shen-what-are-black-bears-doing-in-the-fall/7b8fdcc2-e536-450b-85b0-b11ef4cb0d931080p.mp4",
+  "title": "What are black bears doing in the fall? (Shenandoah National Park, NPS video)",
+  "creator": "National Park Service",
+  "license": "Public Domain",
+  "minutes": 10,
+  "dir": "ia-nps-video-shen-what-are-black-bears-doing-in-the-fall-7b8",
+  "quotes": []
+ },
+ {
+  "spec": "commons:File:Jimmy Carter's Boyhood Farm National Park Service Farewell.webm",
+  "title": "Jimmy Carter's Boyhood Farm National Park Service Farewell.webm",
+  "creator": "Petty Officer 2nd Class Alfredo Marron",
+  "license": "Public Domain",
+  "minutes": 8,
+  "dir": "commons-file-jimmy-carter-s-boyhood-farm-national-park-servi",
+  "quotes": []
+ },
+ {
+  "spec": "commons:File:St. John Virgin Islands National Park.webm",
+  "title": "St. John Virgin Islands National Park.webm",
+  "creator": "PublicResourceOrg",
+  "license": "CC BY 3.0",
+  "minutes": 23,
+  "dir": "commons-file-st-john-virgin-islands-national-park-webm",
+  "quotes": [
+   {
+    "start": 432.4,
+    "end": 458.8,
+    "text": "With spare fishing prohibited throughout park waters and the fishing prohibited in all forms of trunk bay, snorkeling is at its best in the crystal-clay, warm seas surrounding the islands. This scrap then goes around your way next to the energy ring and the side of the vest. You see this little knob right here. Don't pull this little knob.",
+    "crop_x": 0.51,
     "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 245.2,
-    "end": 274.5,
-    "text": "Can you speak in a language or are you not doing this kind of thing? What is it that talks about this? It's like walking against the sea. The sea is here. When the sea is here, we should say no. What is the meaning of this kind of thing? If I can put something in your hand.",
-    "crop_x": 0.88,
-    "hook_top": 900,
-    "face_frames": 2
-   },
-   {
-    "start": 461.6,
-    "end": 479.6,
-    "text": "It's not going to happen that day, but it will be something that you will have to live with. Are you looking for more people to live without you? It's not going to happen that day.",
+    "start": 699.9,
+    "end": 722.4,
+    "text": "And because the raves have to be farther apart, the splitful weaving have to be taken. You have to indent in the bottom so that when you put it down, it will be able to sit. The hand really will glue together so that it becomes strong.",
     "crop_x": 1.0,
     "hook_top": 900,
     "face_frames": 2

@@ -1,0 +1,200 @@
+[  105.6] In this forest, you see the signs of an ecosystem imbalance.
+[  110.6] From the hardiness of the native plants and wildlife
+[  114.6] to the undisturbed soil and clear-running streams,
+[  126.5] there are roads here, too.
+[  128.5] They've also become an integral part of the forest.
+[  132.5] Their condition reflects not only the technical know-how
+[  136.5] of the people who build and maintain them,
+[  139.5] but also a keen awareness of the surrounding environment
+[  143.5] and a concern for the forest's future and our own.
+[  160.8] We're in the Coronado National Forest, east of Tucson, Arizona,
+[  164.8] on a road that runs from the turn-off back there
+[  167.8] to a little campground about a mile further down.
+[  171.8] In a way, this stretch of road is typical of the roads
+[  174.8] throughout our National Forest System.
+[  177.8] Not that this location is necessarily typical.
+[  181.8] We also have roads in national forests that are classified
+[  184.8] as rainforests, or even high desert.
+[  187.8] What's typical about this road is that it's unpaved,
+[  191.8] it serves multiple needs, and it interacts profoundly
+[  195.8] with its natural surroundings.
+[  203.6] Wear and tear from traffic and weather make it necessary
+[  206.6] to repair these roads and their drainage systems periodically.
+[  210.6] But advances in science and technology have dramatically
+[  213.6] improved our understanding of how to go about it,
+[  216.6] in ways that sustain both the road system
+[  219.6] and the surrounding environment.
+[  221.6] After all, national forests are among our most vital assets,
+[  225.6] and we need to preserve them for generations to come.
+[  229.6] Forest Service roads hold a unique place,
+[  253.9] both in our country's transportation system
+[  256.9] and in the natural environment.
+[  259.9] They provide ready access to nature for the traveling public
+[  263.9] and facilitate the management of natural resources.
+[  267.9] When any road falls into disrepair and remains untended,
+[  271.9] it can compromise the safety of drivers
+[  274.9] and the health of neighboring ecosystems.
+[  277.9] When that road runs through the complex environment of forests,
+[  281.9] environmental considerations become especially important.
+[  285.9] To understand how a road interacts with a forest,
+[  288.9] we first need to look at what happens
+[  291.9] between natural elements when there aren't any roads.
+[  295.9] It's an eons old story that begins with water and soil.
+[  300.9] Each forest has a number of watersheds that collect
+[  304.9] water from rain and melting ice in snow,
+[  307.9] or from rainfall alone.
+[  310.9] The water flows over and through the forest floor
+[  313.9] as surface flow and groundwater.
+[  316.9] At first, it moves slowly down slope,
+[  319.9] dispersing over a wide area.
+[  322.9] Forestful build-up or concentration won't normally occur
+[  327.9] until the water encounters and enters small streams.
+[  331.9] From smaller streams, it travels to larger ones,
+[  337.9] and finally into the watershed outlet, usually a river.
+[  341.9] A river's water represents the accumulation of groundwater,
+[  345.9] surface flow, and stream flow.
+[  348.9] When you add a road to this picture,
+[  351.9] you risk interfering with the natural process.
+[  354.9] Roads can intercept and divert natural diffuse water flow,
+[  359.9] concentrating it randomly and prematurely.
+[  363.9] Here, the road has diverted water from its natural drainage path.
+[  368.9] It no longer descends down slope in a normal dispersed pattern.
+[  373.9] Instead, it's become concentrated,
+[  376.9] and in extreme conditions may even become displaced,
+[  380.9] overloading one watershed or sub-watershed,
+[  385.9] while depleting another.
+[  396.8] Another possible consequence of a change in normal water flow patterns
+[  401.8] is for ditches and culverts to concentrate water runoff
+[  405.8] so that it flows down to small channels, streams,
+[  408.8] and rivers too quickly,
+[  410.8] overburdening them with a higher-than-normal water accumulation,
+[  415.8] taking place in a shorter-than-normal time period,
+[  418.8] increasing the effects of peak flow.
+[  421.8] Like wind, rain, and vehicle or equipment traffic,
+[  425.8] water concentration can begin the process of erosion,
+[  430.8] separating soil particles from the ground,
+[  433.8] and allowing them to be transported
+[  435.8] until they settle out in other parts of the forest,
+[  438.8] including lakes and streams.
+[  446.4] Once in the stream, the sediment changes the aquatic
+[  449.4] and adjacent riparian ecosystems.
+[  452.4] It covers up and fills in spawning beds,
+[  455.4] suffocating fish eggs, insect larvae, and other organisms.
+[  461.4] The soil also clouds the water,
+[  464.4] making it harder for the stream's inhabitants
+[  467.4] to locate their diminishing food supply.
+[  470.4] Those that do survive often suffer the abrasive effects
+[  475.4] of the soil particles on their sensitive gilt issues.
+[  479.4] Slowly but surely as the sediment settles out,
+[  485.2] the stream becomes shallower and warmer,
+[  488.2] further lowering survival rates of eggs and pry.
+[  494.4] The raising of a stream bed also causes the stream
+[  497.4] to become wider to accommodate the normal volume of water.
+[  501.4] This results in erosion of overhangs,
+[  504.4] the shady interlocking masses of vegetation,
+[  508.4] that normally provide a sanctuary for aquatic life
+[  512.4] to hide, rest, and feed.
+[  515.4] As usual in an ecosystem,
+[  518.4] local impacts don't remain local.
+[  521.4] As small creeks become sediment-laden and warm up,
+[  525.4] they in turn warm and otherwise alter larger ones downstream.
+[  530.4] Neighboring human communities aren't exempt either.
+[  534.9] Sediment increases the cost of purifying drinking water
+[  538.9] and fills in reservoirs and canals.
+[  542.9] It can even damage turbine generators in hydroelectric facilities.
+[  547.9] Some effects are harder to measure than others.
+[  552.4] How can you calculate the cost of losing a choice fishing hole?
+[  557.4] Or a favorite hiking trail or campsite?
+[  561.4] Of course, questions like that are impossible to answer,
+[  565.4] but there's a related question those of us who maintain forest roads ask every day.
+[  570.4] How can we have the roads we need and safeguard the environment?
+[  575.4] The answer can be found in the earlier question of where the water would go
+[  579.4] if the road didn't exist.
+[  581.4] Do everything you can to emulate the way nature moves water
+[  585.4] and you minimize disturbance to both the road and its natural surroundings.
+[  590.4] The key to putting that principle into practice is dispersing
+[  598.0] rather than concentrating road-diverted water flow.
+[  601.0] That means using the most effective measures available
+[  605.0] for controlling the volume and velocity of water.
+[  608.0] The first step is to make sure the traffic bearing portion of the road,
+[  613.0] also known as the travel way, has and maintains a properly defined shape.
+[  620.0] Water should move off that surface efficiently so that it doesn't degrade the road.
+[  626.0] Whenever possible, the water should be released into the forest
+[  631.9] in a well-dispersed pattern that doesn't disturb surrounding soil.
+[  636.9] In maintaining drainage structures like this lead-out ditch,
+[  640.9] it's important to imitate nature's way of protecting exposed areas.
+[  644.9] Vegetative materials like these reduce the speed
+[  648.9] and to a lesser degree the concentration of the water.
+[  652.9] So do ditch dams and other barriers.
+[  655.9] The flow can also be channeled into flat vegetated areas of forest floor,
+[  660.9] allowing the water to soak into the ground, leaving the sediment behind.
+[  666.9] One of our primary objectives when dealing with road drainage
+[  669.9] is to reduce or eliminate fine sediment from entering the stream channel.
+[  673.9] And a particularly effective way to do that is to provide a buffer strip
+[  677.9] between the road and the stream, and that buffer strip can consist of grass
+[  682.9] or something considerably more dense like brush.
+[  686.9] What that does is it allows the velocity to drop enough
+[  689.9] that the fine sediment settles out before entering the stream channel.
+[  694.9] Settling ponds are another effective water control measure.
+[  698.9] They do just what their name implies, interrupting and slowing down the water flow
+[  703.9] so that sediment can settle out rather than continue its journey to other parts of the forest.
+[  709.9] Of course, these man-made systems are only as good as their upkeep,
+[  714.9] but with regular care they function effectively as part of the forest defense
+[  720.9] against erosion and sedimentation caused by concentrated water flow.
+[  725.9] Of course, as we've seen, too little water is the other side of the problem.
+[  733.8] When a road diverts water from its normal flow path and unnaturally concentrates it,
+[  739.8] the flow may erode the ground so deep that it's below the natural water table.
+[  744.8] This causes the water level to drop, killing shallow rooted grasses and other vegetation.
+[  751.8] That can upset the natural balance between and within the forest's plant and animal species,
+[  757.8] ultimately leading to even more erosion and related changes to the forest.
+[  762.8] For example, if shallow rooted grasses and other ground cover plants die off,
+[  768.8] they're no longer able to help hold the soil together and to slow and disperse concentrated water.
+[  775.8] When rain does come, it falls on soil that's much more susceptible to erosion.
+[  780.8] Of course, no matter how skillfully you maintain the roads,
+[  784.8] it just isn't possible to stop all erosion, but it is possible to minimize or modify it,
+[  791.8] even in extreme conditions.
+[  793.8] Here in the Sonoran Desert of the Caronato National Forest in southern Arizona,
+[  799.8] there's less than 12 inches of rainfall a year.
+[  803.8] Conducting necessary repairs on these roadways can seriously reduce their surface
+[  809.8] cohesiveness, if done without proper moisture content.
+[  814.8] Left untreated, the soil could soon be carried away by the wind,
+[  819.8] and by whatever precipitation does occur.
+[  822.8] So in a place like this, during operations like blading, it's especially important
+[  828.8] to keep the proper moisture content in the road surface to allow proper shaping.
+[  834.8] This may mean mechanically spraying the road's surface with water,
+[  838.8] or scheduling road work soon after a rainfall.
+[  842.8] In any location, but especially a dry wind like this,
+[  847.8] compacting the road immediately following blading operations
+[  851.8] is essential to improving the soil's cohesiveness.
+[  855.8] In some situations, soil stabilizing additives may also be needed.
+[  861.8] Here, as in all forest service road maintenance,
+[  864.8] the new and improved rule of thumb is,
+[  866.8] disturb the soil only when absolutely necessary,
+[  870.8] and when it is necessary, use a light touch.
+[  874.8] Does this roadside ditch need clearing and reshaping?
+[  878.8] Only if it's sending water back onto the road
+[  881.8] or otherwise functioning improperly.
+[  884.8] Experience and research have taught us that cleaner and clearer
+[  888.8] isn't always better when it comes to protecting forest soil.
+[  893.8] In fact, these rocks and plants are helping to slow the flow of water
+[  898.8] through the ditch and hold the soil together.
+[  901.8] In light of modern maintenance policies and practices,
+[  905.8] the presence of a road in a forest doesn't have to signal the presence
+[  909.8] of excessive erosion and its consequences.
+[  912.8] From stream sedimentation to possible slope failure,
+[  916.8] peaceful coexistence between a road system and an ecosystem
+[  920.8] is nothing to take for granted.
+[  922.8] It demands a great deal of planning, care and skill,
+[  926.8] but it can be achieved.
+[  929.8] And the stakes couldn't be much higher.
+[  932.8] And surely the effort is worthwhile.
+[  935.8] National forest roads aren't just a means of accessing and managing resources,
+[  940.8] or getting from one place to another by way of the scenic route.
+[  945.8] Their condition directly impacts the health and longevity of a living treasure,
+[  950.8] whose importance we're just beginning to fully understand.
+[  955.8] Whether or not forests like this one continue to thrive and prosper
+[  959.8] depends largely on how we do our jobs for the men and women who work hands-on
+[  965.8] to maintain unpaved secondary roads.
+[  968.8] The task couldn't be more important or rewarding.
+[  972.8] To truly make a difference in the natural world
+[  975.8] by helping to preserve and sustain our national heritage for generations to come.
