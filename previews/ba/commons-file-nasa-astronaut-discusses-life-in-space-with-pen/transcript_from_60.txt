@@ -1,0 +1,157 @@
+[   61.4] Houston copies and glad to hear it station. This is Houston. Are you ready for the event?
+[   85.7] Hello, we are ready for the event. Houston ACR, this is Mission Control Houston. Please call station for a voice check
+[   96.0] Station, this is Houston ACR. How do you hear us? I hear you loud and clear. How me?
+[  105.4] I've got you loud and clear as well. Please stand by for opening remarks.
+[  112.0] Welcome to the DaVinci Science Center in Allentown, Pennsylvania. I am Lynne Erickson, Executive Director and CEO of the Science Center.
+[  120.3] Inspired by the genius of Leonardo DaVinci, our purpose is to spark curiosity, fuel discovery, and to open young minds to the wonders of the world around us,
+[  130.1] and to the limitless possibilities of space beyond. Today we are deeply honored to partner with NASA for this extraordinary opportunity
+[  139.1] to downlink from the International Space Station. We extend our heartfelt thanks to NASA and to the astronauts aboard the space station.
+[  147.9] We're giving students across the Lehigh Valley the opportunity to experience space travel and imagine their future among the stars.
+[  161.9] Hi, my name is Waajita. My question is who or what inspire you to be an astronaut and why do you choose this job?
+[  180.5] Hi, Waajita. I'm Chris. It's a really great question. You know, ever since I was a little kid, as as young as I can remember, I was always
+[  191.1] excited about the idea of being an astronaut. Something about the idea of exploring and figuring out new things
+[  198.3] really made it seem very exciting to me, and I always wanted to do that ever since I was little.
+[  204.8] So just the idea of exploration and the idea of learning more about our Earth, our universe, and where we fit into it was always exciting to me.
+[  216.7] And so I always wanted to be an astronaut, and that led me to become a scientist.
+[  222.0] Because scientists also explore and figure out new things about our universe.
+[  228.4] But then when the opportunity came to become an astronaut, I was really excited to be able to do it. Thank you.
+[  236.2] Hi, my name is King, and my question is when the rocket is about to blast off, what are you doing inside the spacecraft? Are you controlling it or are you just running along?
+[  252.1] Thanks for the question, King. So when you are in a rocket about to blast off, so I launched on a Soyuz rocket just a couple months ago,
+[  262.0] the rocket, most of the systems on the rocket work automatically. So it's sort of like an airplane on autopilot.
+[  269.1] But your job is to help monitor all of the systems to make sure that they're working properly and to take over or to or to step in if the rocket stops
+[  278.6] behaving exactly as it should be so you can fix things and correct it.
+[  282.8] In my particular job on the rocket where I launched, I was sitting in the right-hand seat and I was managing some of our life support equipment,
+[  290.4] some of our oxygen valves to make sure that those are working properly.
+[  293.6] So you're feeling the G forces and the excitement of the rocket launch, but you're also monitoring and making sure that everything is going properly.
+[  304.1] Hi, my name is Jeffrey. My question is, what are some experiments right now on the space station that could change life in the future for Earth?
+[  316.5] Thanks for the question, Jeffrey. So there's a whole bunch of experiments that are going on on the space station that are really,
+[  324.8] I think, could, you know, make a really big difference back on Earth. One of the, one example is that of one thing that really can only be done in microgravity
+[  334.9] or can be done very differently in microgravity is looking at things like the growth of crystals.
+[  339.9] Crystals can grow very differently in microgravity and that can help us with things like developing new ways to deliver drugs that might be more effective and might be able to help people on Earth.
+[  351.4] We also have a lot of experiments on the space station that are actually observing Earth and looking down and studying things like how the weather changes and how temperatures are evolving on the Earth.
+[  363.3] And so, you know, things like this are things that we're doing on the space station that directly affect our daily lives. Thank you.
+[  371.0] Hi, my name is Isaac and my question is, how much food do you have to bring to space?
+[  382.0] Hey, Isaac, that's a really great question and a really important question because we wouldn't be up here very long if we didn't have the right amount of food.
+[  389.9] We bring some food with us on our launch vehicles, but we also have cargo ships that come up and bring food to us.
+[  397.6] And so, you know, we're trying to look at, you know, we have all sorts of different types of foods up here.
+[  404.8] And it's actually really nice because we get some foods from our international partners as well as from NASA, so we get a lot of good variety as well.
+[  414.5] Hi, my name is Leilani and my question is, how do you eat in space?
+[  430.1] Thank you for the question. So, we have a couple different types of food in space and I got some examples right here.
+[  438.1] You know, our food either comes sort of ready to eat in packets, you know, sort of like
+[  443.9] like food that you might have when you're camping.
+[  445.9] We also have some food that comes in cans or some food like these scrambled eggs which come dehydrated that we add water to.
+[  453.5] And then the food just kind of floats just like with with no gravity and you can eat it with a
+[  460.6] with a spoon just like you would on earth except for the fact that you can turn your spoon upside down and you don't lose your food,
+[  465.5] which is kind of neat.
+[  466.7] Hi, my name is Ariana Jade. My question is, how do you do your everyday activities in space like washing your face?
+[  482.6] That's a great question, you know, because dealing with water is kind of tricky in space.
+[  488.2] Water, instead of sort of flowing, it actually kind of just makes balls kind of like this floating bubble of water in front of me.
+[  498.7] And when you're washing your face, you kind of have to just
+[  501.8] put that bubble of water on you and and move it all around. So your your baths are kind of like sponge baths.
+[  511.1] My name is Kaylee. My question is, how's your body adapt to microgravity over time and what happens when you return to earth's gravity?
+[  526.2] That's a great question, Kaylee. So when I flew up here, one of the one of the things that
+[  533.4] took me maybe about a week for my body to get used to was the fact that you're floating
+[  537.5] and there really isn't gravity to tell your brain what direction is up and what direction is down.
+[  542.1] So when you first get up to the space station, it's really confusing when, you know, you sort of turn your body sideways and you don't feel the force of gravity
+[  550.8] pulling down on you to tell you that, hey, you're now sideways.
+[  555.1] After about a month up here, I was so used to just being able to flip upside down or work sideways that it was just no problem.
+[  563.6] When you get back to earth, you also go through a little bit of what's called re-adaptation where you have to get used to gravity again.
+[  569.2] And what I've heard from from from folks that have done it recently is that it feels like everything is just super heavy because you're so used to things not weighing anything and your brain gets used to that.
+[  583.9] My name is Cece. My question is, how do you sleep on the space station without falling out of bed?
+[  597.4] That's a great question, Cece. And so the cool thing about being in space is that because there's no gravity, you can't fall.
+[  604.2] So the harder thing is not falling out of bed. The harder thing is, how do you stay in bed without floating away while you're asleep?
+[  610.7] And so we have really neat sleeping bags that keep us attached to the walls so that we don't float away while we're while we're asleep.
+[  624.0] My name is Lydia. My question is, how do you breathe without space helmets?
+[  635.4] That's a really important question, Lydia. So within the space station, the space station is actually sealed and is pressurized.
+[  646.3] And so there's actually oxygen and air inside the space station that's at a very similar to our atmosphere on earth.
+[  654.6] And so we can breathe inside the space station without space helmets on.
+[  659.7] However, sometimes we do have to go outside the space station to fix things or to do science experiments in what's called an extra-vehicular activity.
+[  667.6] And when we do that, we do have to wear spacesuits and space helmets to keep air in and to keep pressure on our bodies.
+[  676.7] My name is Sarah Safari. And my question is, what is the most surprising or unexpected thing while living in space?
+[  687.5] That's a great question, Sarah. There have been a couple things that have been sort of unexpected or surprising.
+[  702.1] Some of these I kind of knew a little bit about, but they were kind of surprising to experience it firsthand.
+[  707.0] And one of the biggest things I would say is, how difficult it is, how easy it is to lose things in space.
+[  712.5] You know, on earth, you're so used to putting things down on the ground and then they are on a table and then they stay there.
+[  719.6] But in space, everything floats. And I had it just the other day where I was having a drink bag full of tea and I put it down on the table
+[  728.3] and stuck it to some tape and turned my head away and turned back and it was gone and it had floated off.
+[  734.5] And things just kind of float along the air currents with the fans that circulate air in space station.
+[  740.1] So it took me two days to find where I drifted off to, which was a lot of fun.
+[  745.1] My name is Maria. And my question is, do you play games in outer space?
+[  758.9] Hey, Mariam, that's a really great question. We do sometimes play games in outer space.
+[  764.0] One of the fun things that we'll sometimes do with each other is because there's no gravity when you throw something,
+[  770.1] it goes in a straight line instead of falling like a ballwood on earth.
+[  774.9] And so sometimes we try to say, all right, I see the end of our module or our compartment.
+[  782.6] Can I jump and fly straight down the center without bumping into the walls?
+[  786.8] And we try to see who can fly the farthest, which is kind of fun.
+[  789.7] My name is Zach. My question is, how did the air pressure feel in space?
+[  803.6] Hi, Zach. So it's actually kind of nice. The air inside the space station
+[  809.0] actually feels really similar to the way it feels on the earth. The air pressure is about the same
+[  814.2] as what it is on a normal day on earth. And so we actually feel pretty comfortable up here.
+[  820.6] It feels a lot like being in a nice air conditioned building. The temperature is pretty normal,
+[  829.7] like a normal indoor temperature. And the air feels pretty much the same.
+[  833.3] When we do go outside the space station on spacewalks, in our spacesuits,
+[  837.1] the pressure is different. So it feels a little bit different then. But inside the space station,
+[  840.8] pretty normal. Hi, my name is Hadi. And my question is, how did astronauts grow taller in space?
+[  855.8] Thanks for the question, Hadi. So yeah, astronauts actually do grow a little bit taller in space.
+[  861.6] And I'm actually, I think about an inch or so taller than I was when I launched.
+[  867.1] And that's because without gravity, so normally when you're on earth and you're standing up,
+[  871.6] gravity is kind of squishing all of your spine a little bit. And that shrinks you a little bit in
+[  880.1] space because your spine's not getting squeezed by gravity. Everything kind of expands and stretches
+[  885.9] out a little bit. And so you grow a little bit taller, which is really interesting.
+[  889.1] Hi, my name is Nila. My question is, how does Earth look like from space?
+[  903.4] Thanks, Nila. So Earth looks incredibly beautiful from space. It was something I wasn't expecting.
+[  910.3] It was something I was really looking forward to. And I thought it would look beautiful,
+[  914.3] but I was still just overwhelmed by how beautiful it looks. You know, you see all of the blue
+[  921.6] and all of the green, we have these beautiful windows, this window called the cupola,
+[  925.1] where we can look down and look out to all sides. And you know, you can see the curvature of the
+[  930.8] Earth with your eyes and you can see continents and countries flying by beneath you. And it makes me
+[  936.6] really appreciate our planet and really appreciates our world. You can also see the atmosphere and how
+[  942.7] thin the atmosphere is, which is really, really surprising and striking that you can see.
+[  952.0] My question is, how far can spaceships go? That's a great question, Everly. So on the
+[  963.0] International Space Station, we are a little over 200 miles up in space. And that's called low Earth
+[  970.8] orbit. But really soon, a few of my friends are going to launch on a mission called Artemis 2,
+[  977.5] which is going to take them around the moon. And that's going to take them a quarter of a million
+[  982.2] miles away from Earth. So super far. So yeah, we're, but most of the time on the space station,
+[  989.2] we're about 200, 250 miles above the surface of the Earth. My name is Owen. And my question is,
+[ 1002.9] how do you not get hit by meteorites? Thanks for the question, Owen. And that's a really
+[ 1013.4] important question, because I would not want to get hit by a meteorite. So the nice thing,
+[ 1018.0] the fortunate thing is that there aren't too many big meteorites. They're really,
+[ 1022.2] really not a lot of them. However, there are a lot of really small meteorites. And on the outside
+[ 1028.7] of the space station, it's actually built so that when these tiny little meteorites hit the space
+[ 1033.8] station, they don't do all that much. They don't hurt it all that much. So you can see little
+[ 1038.9] dimples sometimes, though, on the outside of the space station, where it's been hit by
+[ 1043.2] these tiny little what we call micrometeorites. So we do sometimes get hit by those, but the
+[ 1048.0] space station is built to be okay if we, if that happens. Hi, my name is Cora. My question is,
+[ 1058.7] what's it like in space? That's a really great question, Cora. So space is, to me, it's a lot of
+[ 1068.9] fun. It feels really nice because you can kind of just float, which is pretty relaxing. But we're
+[ 1075.3] also doing a lot of really interesting and important work up here. We're doing a lot of science
+[ 1080.1] experiments to figure out things that you really can only do in space. And it's a lot of fun to be
+[ 1087.7] able to, to be a part of that. So I really, I really enjoy it up here.
+[ 1094.3] Hey, my name is Jabari. My question is, when you look out from the, from the space station,
+[ 1101.8] what can you see beside Earth? That's a great question, Jabari. So we can see a bunch of different
+[ 1111.8] things besides the Earth. The Earth is the biggest thing out of our window and, and one of the things
+[ 1116.5] we spend the most time looking at, but the stars from space station also look really beautiful.
+[ 1121.7] They look very similar to what you see from the ground, except it's like you're in a super dark
+[ 1127.0] place with no lights around, no city lights around. So you see so many stars and you see all of them.
+[ 1132.6] The other thing that you see sometimes that I think is really cool is what's called the aurora
+[ 1138.0] borealis or the northern lights. And this is when, when some radiation from the sun interacts with
+[ 1144.7] our Earth's atmosphere and it creates these shimmering ripples and waves on top of the atmosphere. And
+[ 1150.3] that's really beautiful to see as well. My name is Gerry L. And my question is,
+[ 1159.4] what is the hardest part of moving around your gravity? That's a really good question, Gerry L.
+[ 1168.5] So one of the things that took me the longest to get used to in zero gravity is that when you
+[ 1174.9] move around in zero gravity, you kind of jump from place to place and you just kind of float from
+[ 1180.4] one spot to the next. And normally on Earth, when you when you jump, you kind of just, you know,
+[ 1187.3] you jump pretty hard and then you land. But in space, the thing is you kind of jump and take
+[ 1192.0] off. But then when you get to where you're going, you're going with the same speed that you left
+[ 1196.5] and you really have to stop yourself. And so getting used to the fact that like you're,
+[ 1201.2] when you jump, you have to plan for how you stop yourself is kind of a kind of an interesting,
+[ 1206.2] an interesting thing. It's been a joy to hear our students' thoughtful questions answered from
+[ 1214.6] space. Every year, more than 150,000 young people participate in Da Vinci's programs.
+[ 1223.2] And it's moments like this that remind them and all of us that dreams can be as speak
+[ 1229.1] as the universe. And behalf of everyone here at the Da Vinci Science Center, thank you,
+[ 1235.1] NASA and the astronauts for sharing this amazing moment with us and for inspiring us all.
+[ 1249.0] Thank you so much. I really appreciated all of the questions from all students. It was a,
+[ 1254.0] these were great questions and I really enjoyed speaking with everyone.
+[ 1258.0] And I hope you had a great time visiting with me on the space station. I really appreciate it.
+[ 1263.2] Thank you. Station, this is Houston ACR. That concludes the event. Thank you.
+[ 1273.9] Thank you to all participants. Station, we are now resuming operational audio communications.

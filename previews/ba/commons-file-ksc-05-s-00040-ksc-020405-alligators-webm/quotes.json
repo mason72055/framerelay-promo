@@ -1,0 +1,122 @@
+[
+ {
+  "start": 60.0,
+  "end": 80.0,
+  "text": "We also have about 300 manatees, which accounts for about 30% of all the manatees in Florida, and somewhere between 4,000 and 6,000 gators live here on the Space Center, which sometimes creates a problem, but not too often. So what you see here is this very high-tech stuff going on in the middle of a National Wildlife Refuge, and we're very proud of that.",
+  "crop_x": 0.39,
+  "hook_top": 811,
+  "face_frames": 2
+ },
+ {
+  "start": 179.0,
+  "end": 209.0,
+  "text": "It amazes me to think that in just eight and a half minutes we take this whole space shuttle, which at launch weighs about four and a half million pounds, and we take that and in eight and a half minutes we go from zero to about 17,500 miles per hour and about 80 miles an altitude and about a thousand miles down range. Really an incredible ride if you're sitting on top of this rocket. Let me give you a quick tour around the outside of the orbiter. It takes a lot of time, a lot of people, and a lot of work to get an orbiter ready to go fly.",
+  "crop_x": 0.5,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 209.0,
+  "end": 235.0,
+  "text": "I'm located here in OPF Bay 1 right now underneath the orbiter Atlantis where they are preparing for the next flight. Now what you see above me are some of the 25,000 unique individual tile that we use on the orbiter to protect it from the heat of pre-entry. Now in some of the cooler areas, like along the top of the wings and the sides of the payload bay, we can use these cooler blankets that you see right here. But here on the bottom of the orbiter you see an awful lot of these big black tiles.",
+  "crop_x": 0.0,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 235.0,
+  "end": 251.0,
+  "text": "Whitney here is Dave Flowers who will tell us a little bit technically about that tile. Hey John. The black tiles on the orbiter are used to protect the orbiter from roughly 2,400 degrees Fahrenheit during the reentry phase.",
+  "crop_x": 0.53,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 273.0,
+  "end": 301.0,
+  "text": "Thanks Dave, appreciate it. As Dave alluded to here, during the reentry, these tile can take up to 2,400 degrees. But the skin of the orbiter is made of a very unexotic aluminum. It will begin to stretch in a needle at around 350 degrees. So what these black tile have to do is just space somewhere in the neighborhood of 1,700 to 2,000 degrees of heat in order to protect the aluminum structure of the orbiter during reentry. Now what we want to do is go upstairs and look at some more of the orbiter.",
+  "crop_x": 0.33,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 322.3,
+  "end": 345.3,
+  "text": "So after every mission everything is stripped out of the payload bay, then we put all new stuff into adapt to whatever the new payload is you're flying. Now what you see behind me, you have one payload bay door open and the other one closed, is a very unusual configuration. We're in the middle of doing some very intensive inspections on board this orbiter right now. Now downstairs we were talking about the black tile on how they can take 2,400 degrees.",
+  "crop_x": 0.23,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 353.3,
+  "end": 378.3,
+  "text": "So we need a special material here called reinforced carbon carbon or RCC. It's a great panel you see beside me. You see RCC located on the wings leading edge as well as the nose cap of the orbiter to protect it from the extreme heat of reentry. Now this is a really cool place to be because this is the business end of the orbiter. Only you really wouldn't want to be here on launch day because there's a lot of things going on. But this is the high energy end of the orbiter.",
+  "crop_x": 0.69,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 406.3,
+  "end": 431.3,
+  "text": "Those generate somewhere in the neighborhood of 700 pounds of thrust and they get us pointing and steering ability when we're up in space. But there are also some smaller 25 pound thrusters called verniers that give us some very fine adjustment when we have to do some very small maneuvers up there. Now the chemicals that we use in the orbital maneuvering system and reaction control system are hypergolic. And here's why I hope to convince you that I am a rocket scientist. What hypergolic means is these chemicals hate each other. When they touch they explode.",
+  "crop_x": 0.51,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 431.3,
+  "end": 460.3,
+  "text": "So all we have to do is open two simple valves that allow the monomethyl hydrazine and the nitrogen tetroxide to flow into the combustion chamber. And boom, I have rocket propulsion. A very very simple system. But the downside of it is it's very very toxic. Whenever you see people working with these chemicals you'll see them essentially wearing a spacesuit because it is so dangerous. If they will get a good enough whiff of these chemicals they're going to the hospital because they could have done some very serious damage to their body. Now also located back here as I said are the main engines, the three of them.",
+  "crop_x": 0.6,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 481.3,
+  "end": 511.3,
+  "text": "Now right behind me is the crew module of the orbiter. Specifically what you see behind me is window one. The commander would be sitting right behind that blacked out covered up window that you see right there. There are actually two decks inside the crew module area itself. There's the upper deck or the flight deck where the commander of the pilot and two mission specialists will sit. Down stairs to them well below me there would be three or four more astronauts when they fly up into orbit. But this is where you want to be folks if you're an astronaut sitting inside this.",
+  "crop_x": 0.63,
+  "hook_top": 850,
+  "face_frames": 2
+ },
+ {
+  "start": 727.5,
+  "end": 750.5,
+  "text": "Right now I'm located in the top of the firing room at the launch director's console. This is where the launch director sits on launch day. Now this room is usually full of people and very very busy on launch day. And this person right here is the one who's ultimately responsible for the safe launch of the space shuttle. But I got to tell you this is where you want to be because located right outside these windows is the best you on launch day.",
+  "crop_x": 0.67,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 761.8,
+  "end": 785.8,
+  "text": "What happens is when the whole shuttle vehicle arrives on the back of the mobile launch platform you see that incline behind. Well that's about a five percent grade so the back end of the crawler's got to jack up by as much as six feet in order to keep that whole stack level while getting up to the pad surface. What you see up there right now is a mobile launch platform after the crawler has left and that would have the space shuttle vehicle on top of it if we were about to go launch. Now you also see up there something called the rotating service structure.",
+  "crop_x": 0.41,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 824.8,
+  "end": 847.0,
+  "text": "And then we can open up the payload bay doors on the orbiter. The pigam will take the payload and insert it into the orbiter. We close all the payload bay doors, we bring the rotating service structure back and then we're ready to go fly. Tell you what, why don't we go up there and have a closer look at the pad. Welcome to the 195 foot level of pad A. Now I'm wearing a hard hat today because there's no shuttle vehicle out here at the launch pad.",
+  "crop_x": 0.33,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 863.0,
+  "end": 891.4,
+  "text": "Also up here on the 195 foot level are the escape baskets. If during the final hours of the countdown there were an emergency and the crew were in the space shuttle, they would come running out of the crew module, come down this way and then jump in one of these seven slide wire baskets, hit a very simple mechanism which would release them and they would slide down the wires to a safe area down at the bottom of the hill. Finally about four hours prior to launch after we verified the whole vehicle is ready, someone gets to go wake up the astronauts in the crew quarters.",
+  "crop_x": 0.96,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 891.4,
+  "end": 916.4,
+  "text": "If they're even sleeping I don't know exactly what they'd be nervous about. But then they all get up, have their breakfast, get their final weather briefing and then they put on their orange pumpkin suits and hop in the astronaut van, do their famous walk out, wave to everybody and then they take that 20 minute ride out here to the launch pad. Once they arrive downstairs 255 feet below us then they hop out get in the elevator and take the ride up to the 195 foot level.",
+  "crop_x": 0.43,
+  "hook_top": 900,
+  "face_frames": 3
+ }
+]

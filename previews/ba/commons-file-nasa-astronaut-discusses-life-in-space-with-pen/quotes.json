@@ -1,0 +1,34 @@
+[
+ {
+  "start": 147.9,
+  "end": 174.3,
+  "text": "We're giving students across the Lehigh Valley the opportunity to experience space travel and imagine their future among the stars. Hi, my name is Waajita. My question is who or what inspire you to be an astronaut and why do you choose this job?",
+  "crop_x": 0.5,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 282.8,
+  "end": 310.0,
+  "text": "In my particular job on the rocket where I launched, I was sitting in the right-hand seat and I was managing some of our life support equipment, some of our oxygen valves to make sure that those are working properly. So you're feeling the G forces and the excitement of the rocket launch, but you're also monitoring and making sure that everything is going properly. Hi, my name is Jeffrey. My question is, what are some experiments right now on the space station that could change life in the future for Earth?",
+  "crop_x": 0.61,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 511.1,
+  "end": 519.5,
+  "text": "My name is Kaylee. My question is, how's your body adapt to microgravity over time and what happens when you return to earth's gravity?",
+  "crop_x": 0.52,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 740.1,
+  "end": 763.3,
+  "text": "So it took me two days to find where I drifted off to, which was a lot of fun. My name is Maria. And my question is, do you play games in outer space? Hey, Mariam, that's a really great question. We do sometimes play games in outer space.",
+  "crop_x": 0.61,
+  "hook_top": 900,
+  "face_frames": 2
+ }
+]
