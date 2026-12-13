@@ -134,5 +134,13 @@
    "tiktok: scheduled 2026-12-13T00:37:00.000Z",
    "instagram: scheduled 2026-12-13T00:37:00.000Z"
   ]
+ },
+ "sc-12-lighthouse": {
+  "date": "2026-12-13",
+  "results": [
+   "youtube: scheduled 2026-12-14T00:37:00.000Z",
+   "tiktok: scheduled 2026-12-14T00:37:00.000Z",
+   "instagram: scheduled 2026-12-14T00:37:00.000Z"
+  ]
  }
 }
