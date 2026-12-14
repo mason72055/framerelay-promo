@@ -1,0 +1,333 @@
+{
+ "name": "sc-16-ash-borer",
+ "style": "showcase",
+ "file": "videos/showcase/sc-16-ash-borer.mp4",
+ "seconds": 26.4,
+ "caption": "One 27-minute documentary, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: U.S. Department of Agriculture, CC0. framerelay.app",
+ "yt_title": "One long documentary, 3 ready-to-post clips #shorts",
+ "captions_text": "In terms of how it's spreading, there's a couple of different things that play a part in there. One way it spreads, we call it diffusion, but it's like ripples in a pond. You have a population here, they produce offspring, those offspring move out a little further and a little further, and it kind of radiates out.",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 445.9,
+   "label": "How it spreads",
+   "hook": "A tree pest that spreads like ripples in a pond"
+  },
+  {
+   "at": 958.5,
+   "label": "Inside the tree",
+   "hook": "How the beetle cuts off a tree's water"
+  },
+  {
+   "at": 1175.5,
+   "label": "Good news",
+   "hook": "Ash trees can heal if caught early"
+  }
+ ],
+ "source": {
+  "spec": "ia:gov.usda.aphis.green.menace/gov.usda.aphis.green.menace.ogv",
+  "page": "https://archive.org/details/gov.usda.aphis.green.menace",
+  "media": "https://archive.org/download/gov.usda.aphis.green.menace/gov.usda.aphis.green.menace.ogv",
+  "title": "Emerald Ash Borer: The Green Menace This collaborative video tells the story of the perils of the Emerald Ash Borer and its impact on Ash trees. This program was funded by the USDA Forest Service and the USDA Animal Plant Health Inspection Service (APHIS) and produced by Detroit Public Television.",
+  "creator": "U.S. Department of Agriculture",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "credited_as": "U.S. Department of Agriculture",
+  "license_checked_utc": "2026-12-14T21:12:49Z",
+  "featured_clip_start": 445.93,
+  "featured_clip_end": 464.28,
+  "crop_x": 0.28
+ },
+ "words": [
+  {
+   "w": "In",
+   "s": 0.15000000000000036,
+   "e": 0.29000000000000004
+  },
+  {
+   "w": "terms",
+   "s": 0.29000000000000004,
+   "e": 0.5300000000000002
+  },
+  {
+   "w": "of",
+   "s": 0.5300000000000002,
+   "e": 0.7300000000000004
+  },
+  {
+   "w": "how",
+   "s": 0.7300000000000004,
+   "e": 0.8900000000000006
+  },
+  {
+   "w": "it's",
+   "s": 0.8900000000000006,
+   "e": 1.13
+  },
+  {
+   "w": "spreading,",
+   "s": 1.13,
+   "e": 1.4700000000000006
+  },
+  {
+   "w": "there's",
+   "s": 1.6100000000000003,
+   "e": 1.75
+  },
+  {
+   "w": "a",
+   "s": 1.75,
+   "e": 1.8500000000000005
+  },
+  {
+   "w": "couple",
+   "s": 1.8500000000000005,
+   "e": 2.0500000000000007
+  },
+  {
+   "w": "of",
+   "s": 2.0500000000000007,
+   "e": 2.21
+  },
+  {
+   "w": "different",
+   "s": 2.21,
+   "e": 2.4700000000000006
+  },
+  {
+   "w": "things",
+   "s": 2.4700000000000006,
+   "e": 2.7700000000000005
+  },
+  {
+   "w": "that",
+   "s": 2.7700000000000005,
+   "e": 3.09
+  },
+  {
+   "w": "play",
+   "s": 3.09,
+   "e": 3.45
+  },
+  {
+   "w": "a",
+   "s": 3.45,
+   "e": 3.5700000000000003
+  },
+  {
+   "w": "part",
+   "s": 3.5700000000000003,
+   "e": 3.8499999999999996
+  },
+  {
+   "w": "in",
+   "s": 3.8499999999999996,
+   "e": 4.030000000000001
+  },
+  {
+   "w": "there.",
+   "s": 4.030000000000001,
+   "e": 4.25
+  },
+  {
+   "w": "One",
+   "s": 4.85,
+   "e": 4.99
+  },
+  {
+   "w": "way",
+   "s": 4.99,
+   "e": 5.1899999999999995
+  },
+  {
+   "w": "it",
+   "s": 5.1899999999999995,
+   "e": 5.33
+  },
+  {
+   "w": "spreads,",
+   "s": 5.33,
+   "e": 5.6899999999999995
+  },
+  {
+   "w": "we",
+   "s": 6.09,
+   "e": 6.27
+  },
+  {
+   "w": "call",
+   "s": 6.27,
+   "e": 6.470000000000001
+  },
+  {
+   "w": "it",
+   "s": 6.470000000000001,
+   "e": 6.59
+  },
+  {
+   "w": "diffusion,",
+   "s": 6.59,
+   "e": 7.07
+  },
+  {
+   "w": "but",
+   "s": 7.370000000000001,
+   "e": 7.470000000000001
+  },
+  {
+   "w": "it's",
+   "s": 7.470000000000001,
+   "e": 7.65
+  },
+  {
+   "w": "like",
+   "s": 7.65,
+   "e": 7.790000000000001
+  },
+  {
+   "w": "ripples",
+   "s": 7.790000000000001,
+   "e": 8.13
+  },
+  {
+   "w": "in",
+   "s": 8.13,
+   "e": 8.33
+  },
+  {
+   "w": "a",
+   "s": 8.33,
+   "e": 8.450000000000001
+  },
+  {
+   "w": "pond.",
+   "s": 8.450000000000001,
+   "e": 8.83
+  },
+  {
+   "w": "You",
+   "s": 9.05,
+   "e": 9.13
+  },
+  {
+   "w": "have",
+   "s": 9.13,
+   "e": 9.23
+  },
+  {
+   "w": "a",
+   "s": 9.23,
+   "e": 9.35
+  },
+  {
+   "w": "population",
+   "s": 9.35,
+   "e": 9.83
+  },
+  {
+   "w": "here,",
+   "s": 9.83,
+   "e": 10.39
+  },
+  {
+   "w": "they",
+   "s": 10.83,
+   "e": 10.950000000000001
+  },
+  {
+   "w": "produce",
+   "s": 10.950000000000001,
+   "e": 11.71
+  },
+  {
+   "w": "offspring,",
+   "s": 11.71,
+   "e": 13.030000000000001
+  },
+  {
+   "w": "those",
+   "s": 13.170000000000002,
+   "e": 13.309999999999999
+  },
+  {
+   "w": "offspring",
+   "s": 13.309999999999999,
+   "e": 13.809999999999999
+  },
+  {
+   "w": "move",
+   "s": 13.809999999999999,
+   "e": 14.05
+  },
+  {
+   "w": "out",
+   "s": 14.05,
+   "e": 14.25
+  },
+  {
+   "w": "a",
+   "s": 14.25,
+   "e": 14.330000000000002
+  },
+  {
+   "w": "little",
+   "s": 14.330000000000002,
+   "e": 14.45
+  },
+  {
+   "w": "further",
+   "s": 14.45,
+   "e": 14.870000000000001
+  },
+  {
+   "w": "and",
+   "s": 14.870000000000001,
+   "e": 15.190000000000001
+  },
+  {
+   "w": "a",
+   "s": 15.190000000000001,
+   "e": 15.27
+  },
+  {
+   "w": "little",
+   "s": 15.27,
+   "e": 15.43
+  },
+  {
+   "w": "further,",
+   "s": 15.43,
+   "e": 15.870000000000001
+  },
+  {
+   "w": "and",
+   "s": 16.27,
+   "e": 16.61
+  },
+  {
+   "w": "it",
+   "s": 16.61,
+   "e": 16.93
+  },
+  {
+   "w": "kind",
+   "s": 16.93,
+   "e": 17.11
+  },
+  {
+   "w": "of",
+   "s": 17.11,
+   "e": 17.29
+  },
+  {
+   "w": "radiates",
+   "s": 17.29,
+   "e": 18.01
+  },
+  {
+   "w": "out.",
+   "s": 18.01,
+   "e": 18.35
+  }
+ ]
+}
