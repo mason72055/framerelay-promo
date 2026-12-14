@@ -15,11 +15,11 @@
     {
      "label": "How it spreads",
      "hook": "A tree pest that spreads like ripples in a pond",
-     "clip_start": 448.0,
-     "clip_end": 476.4,
+     "clip_start": 441.5,
+     "clip_end": 468.0,
      "feature": true,
-     "start_text": "way it spreads",
-     "end_after": "kind of radiates out",
+     "start_text": "In terms of",
+     "end_after": "radiates out",
      "min_s": 6,
      "max_s": 30
     },
