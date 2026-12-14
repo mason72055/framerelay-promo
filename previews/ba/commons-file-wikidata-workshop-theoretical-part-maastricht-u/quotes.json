@@ -1,0 +1,26 @@
+[
+ {
+  "start": 378.2,
+  "end": 405.2,
+  "text": "Well, if you talk with people about Wikidata, you get a wide variety of answers, but depending on their view on Wikidata and the level of experience with Wikidata, but I think the most basic thing you can explain about Wikidata is that it is a database containing structured descriptions of all sorts of things.",
+  "crop_x": 0.78,
+  "hook_top": 750,
+  "face_frames": 2
+ },
+ {
+  "start": 522.5,
+  "end": 552.5,
+  "text": "So Wikidata is both very broad, but it can also be very specific, currently it has nearly 900 descriptions of Van Gogh paintings. If you take all the things that Wikidata have geographical coordinates, like longitude and latitude, and you put them on a map, you get this map, which was last created a year ago.",
+  "crop_x": 1.0,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 1180.6,
+  "end": 1208.3,
+  "text": "APIs. So these are actually fully equivalent. If you, you can, everything you can do here, you can also do programming via the API. All right, so far for the first two items on the agenda of this theoretical part. What I would like to do next is to have a look at how things are actually described in Wikidata.",
+  "crop_x": 0.79,
+  "hook_top": 750,
+  "face_frames": 2
+ }
+]

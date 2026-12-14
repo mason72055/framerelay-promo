@@ -1,0 +1,154 @@
+[   60.0] only 28% of women, but if you're going to look into tech roles,
+[   66.0] there it's going to be under 20%,
+[   69.0] which is probably very obvious from this room here.
+[   73.0] If you look around.
+[   76.0] For me, my personal journey into IT industry was quite challenging.
+[   81.0] I remember in the university sometimes I was not taken seriously.
+[   86.0] Some professors even accused me of cheating,
+[   91.0] because for them maybe it was hard to believe that the girl can understand
+[   96.0] a difficult subject like computer networks.
+[   99.0] I remember my first job back in Ukraine was in a small IT company,
+[  104.0] and my boss only hired me because he was tired from other guys wearing all day.
+[  111.0] And he figured if he hires a girl, they would stop swearing.
+[  116.0] Well, they did for the first few months.
+[  120.0] When I came in Australia, I thought that maybe my journey is not an industry average.
+[  125.0] And maybe for women in Australia or New Zealand,
+[  129.0] it's much easier to build a career in IT.
+[  132.0] So about a year ago, I asked as many women as I could possibly find
+[  138.0] to share their stories with me, to write me about their struggles or successful stories.
+[  144.0] And the more stories started to come, the more upset I became,
+[  149.0] because almost every single story had something about harassment,
+[  155.0] underpayment, or ignorance.
+[  158.0] Though you might think that situation is improving
+[  162.0] and population of women in IT industry is growing in recent years.
+[  167.0] But I believe that we're still in dark ages.
+[  170.0] We are not talking about prosperity yet.
+[  173.0] We are talking about survival.
+[  176.0] Because IT industry today is full of threats.
+[  180.0] You can be overrun by zombie ops team, or drown in a fast stream of over times.
+[  185.0] I think that women needs to be warned and trained against common hazards
+[  190.0] in order to survive in this male-dominated environment.
+[  193.0] Desperate times call for desperate measures.
+[  196.0] That's why I created this manual.
+[  199.0] Let's start with job search.
+[  202.0] Don't give too much credence to job descriptions.
+[  207.0] Treat it as a wish list.
+[  210.0] If you recognize 20, 30% of those hieroglyphs,
+[  214.0] you're definitely qualified, and you need to apply.
+[  219.0] In your search endeavors, your number one enemy might be a recruiter.
+[  225.0] His natural habitat is a merciful between his mobile phone and LinkedIn.
+[  234.0] He has very nasty habits.
+[  236.0] He can tell you, oh, IT is a boys' club.
+[  239.0] You look too young or not senior enough.
+[  242.0] Don't listen to him.
+[  244.0] Apply anyway.
+[  246.0] Your second enemy might be yourself.
+[  249.0] If you think that you're not smart enough,
+[  252.0] and I think the street is not for you, well, I can't help you.
+[  258.6] You should look for the job with less requirements and lower bar,
+[  263.6] maybe President of United States.
+[  266.6] You know, any fool can get the job nowadays, like any.
+[  271.6] On your first day in office, your main task is study your battlefield terrain.
+[  279.3] So, create a detailed map of the office and premises.
+[  285.3] Memorize exit locations, plan new escape strategy, and find safety shelters.
+[  291.3] That's normally bathrooms.
+[  293.3] They can be great panic rooms as well.
+[  295.3] Blend into your team environment.
+[  299.7] Dress appropriately and wear glasses to look more authoritative.
+[  306.2] Welcome your teammates with sugary snacks in form of cake, cupcakes or donuts.
+[  312.2] Be organized and be efficient.
+[  315.2] Assemble your everyday emergency kit that should include items like spare clothes,
+[  321.2] headphone, loudspeaker, emergency food supply.
+[  325.2] It will be very handy during office hours and over times.
+[  329.2] So, keep it at your desk or in your locker.
+[  333.2] Safety in numbers.
+[  335.2] So, you need to build your trust network.
+[  339.2] Start with looking for other women in your company.
+[  344.2] Look at reception desk, maybe at finance department.
+[  348.2] If no women found, look for gay men.
+[  352.2] They can be found anywhere.
+[  355.2] If neither found, designers are your last hope.
+[  360.2] It can be hard to spot allies.
+[  366.1] So, look for people who are genuinely supportive of others.
+[  370.1] People who ask questions rather than telling.
+[  374.1] And people who notice discrimination and call it out.
+[  378.1] After finding potential candidates, recruit them.
+[  382.1] Invite them for lunch, for coffee, share with them your healthy snacks,
+[  387.1] and ask for informal mentorship.
+[  389.1] It's very important to have regular catch-ups.
+[  393.1] Moving on to meetings.
+[  395.1] Very dangerous environment.
+[  398.1] Potential hazards are ignorance, miscommunication,
+[  402.1] and undermining of your opinion.
+[  404.1] Remember your emergency kit?
+[  406.1] Use loud speaker if you want to be heard.
+[  410.1] Or ask an older man to repeat everything what you're saying
+[  415.1] if you want to contribute to discussion.
+[  417.1] Corporate parties and drinks.
+[  421.2] As always, be prepared.
+[  424.2] Find out about venue and activities beforehand
+[  427.2] and dress appropriately.
+[  429.2] Have a good meal before, unless you're big fan of beer and pizza.
+[  434.2] Plan your escape strategy.
+[  436.2] Have an uber app handy.
+[  438.2] Don't post anything on social media, especially pictures.
+[  444.2] Stay close to your trust network.
+[  446.2] Watch out for each other.
+[  448.2] Drink with the new limits.
+[  450.2] Whatever you do, do not dance.
+[  452.2] Never.
+[  455.7] If you feel like you want to gossip about your colleagues,
+[  458.7] it's time to call the cap.
+[  460.7] It's up for all of us to improve survival rates
+[  463.7] and make sure the population of women in IT grows steadily.
+[  467.7] That's all that I prepared for you for today.
+[  469.7] I'm very keen on your feedback.
+[  471.7] Please share it with me in any shape or form.
+[  474.7] Thank you very much for listening, my talk.
+[  477.7] We have time for a few questions,
+[  487.9] while the next two speakers sit up.
+[  490.9] Does anyone have any questions for our speaker?
+[  494.9] When recruiting, how can we encourage more females
+[  505.8] to apply for our job positions?
+[  508.8] First of all, start with the job description.
+[  511.8] If you say something like, I need a ninja,
+[  514.8] I need a super here to come and solve the problems.
+[  517.8] That's never going to work.
+[  519.8] Most of women that I noticed when they read the job description,
+[  523.8] if they think that they make 90% of those requirements,
+[  526.8] they might not apply for this job.
+[  528.8] Try to keep it to minimum.
+[  530.8] Put something like, you know, we're looking for people
+[  534.8] who have creative thinking.
+[  536.8] Or try not to put the specific technology that's not relevant.
+[  540.8] Unless, for example, if your whole company is Ruby
+[  543.8] and you need a Ruby developer, just put there Ruby.
+[  545.8] Don't put all of the versions and all of the frameworks.
+[  549.8] You read this like, okay, you need five years in Ruby,
+[  553.8] five years in JavaScript, five years in Scala,
+[  556.8] and those people exist even.
+[  559.8] Try to keep it to minimum.
+[  561.8] Try to use more, I would say, feminine words to describe it,
+[  566.8] like communication, you know, like interesting creative people.
+[  571.8] One more question.
+[  582.8] My question is, how can you take the initiative with recruiters
+[  586.8] and get them to do you have any tips that sort of push them back
+[  592.8] on to their heels and sort of make them do what you want to do?
+[  597.8] Well, I found that in my personal experience,
+[  600.8] it's good to give them examples of the highly successful women in IT
+[  605.8] and say, like, look, those women exist there here.
+[  609.8] So if somebody comes to you as a recruiter,
+[  613.8] try to not do your old-school thinking of scanning this candidate resume,
+[  619.8] and if you don't find the specific words that match in your description,
+[  623.8] just reject them.
+[  625.8] Most of things that we found in our company,
+[  628.8] we just ask most of the recruiters just to file the submissions back to us,
+[  633.8] and we do the anonymous submissions.
+[  636.8] So we try to look at the resume and at the court without any names,
+[  642.8] because we found in the past that if we have a name of the person in the court submission,
+[  648.8] let's say if it's a woman named, we found the comments are more harsh
+[  652.8] and the bar is much higher.
+[  654.8] So that's why if you do anonymous submissions,
+[  656.8] it kind of like takes the gender out of the equation.
+[  660.8] Thank you.
+[  663.1] All right. Thank you.

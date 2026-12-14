@@ -1,0 +1,66 @@
+[
+ {
+  "start": 73.0,
+  "end": 99.0,
+  "text": "If you look around. For me, my personal journey into IT industry was quite challenging. I remember in the university sometimes I was not taken seriously. Some professors even accused me of cheating, because for them maybe it was hard to believe that the girl can understand a difficult subject like computer networks.",
+  "crop_x": 0.97,
+  "hook_top": 230,
+  "face_frames": 2
+ },
+ {
+  "start": 111.0,
+  "end": 132.0,
+  "text": "And he figured if he hires a girl, they would stop swearing. Well, they did for the first few months. When I came in Australia, I thought that maybe my journey is not an industry average. And maybe for women in Australia or New Zealand, it's much easier to build a career in IT.",
+  "crop_x": 0.96,
+  "hook_top": 230,
+  "face_frames": 3
+ },
+ {
+  "start": 144.0,
+  "end": 173.0,
+  "text": "And the more stories started to come, the more upset I became, because almost every single story had something about harassment, underpayment, or ignorance. Though you might think that situation is improving and population of women in IT industry is growing in recent years. But I believe that we're still in dark ages. We are not talking about prosperity yet.",
+  "crop_x": 0.96,
+  "hook_top": 230,
+  "face_frames": 3
+ },
+ {
+  "start": 170.0,
+  "end": 199.0,
+  "text": "We are not talking about prosperity yet. We are talking about survival. Because IT industry today is full of threats. You can be overrun by zombie ops team, or drown in a fast stream of over times. I think that women needs to be warned and trained against common hazards in order to survive in this male-dominated environment. Desperate times call for desperate measures. That's why I created this manual.",
+  "crop_x": 0.96,
+  "hook_top": 230,
+  "face_frames": 3
+ },
+ {
+  "start": 266.6,
+  "end": 295.3,
+  "text": "You know, any fool can get the job nowadays, like any. On your first day in office, your main task is study your battlefield terrain. So, create a detailed map of the office and premises. Memorize exit locations, plan new escape strategy, and find safety shelters. That's normally bathrooms. They can be great panic rooms as well.",
+  "crop_x": 0.97,
+  "hook_top": 230,
+  "face_frames": 2
+ },
+ {
+  "start": 455.7,
+  "end": 477.7,
+  "text": "If you feel like you want to gossip about your colleagues, it's time to call the cap. It's up for all of us to improve survival rates and make sure the population of women in IT grows steadily. That's all that I prepared for you for today. I'm very keen on your feedback. Please share it with me in any shape or form. Thank you very much for listening, my talk.",
+  "crop_x": 0.96,
+  "hook_top": 230,
+  "face_frames": 2
+ },
+ {
+  "start": 545.8,
+  "end": 571.8,
+  "text": "Don't put all of the versions and all of the frameworks. You read this like, okay, you need five years in Ruby, five years in JavaScript, five years in Scala, and those people exist even. Try to keep it to minimum. Try to use more, I would say, feminine words to describe it, like communication, you know, like interesting creative people.",
+  "crop_x": 1.0,
+  "hook_top": 230,
+  "face_frames": 2
+ },
+ {
+  "start": 571.8,
+  "end": 597.8,
+  "text": "One more question. My question is, how can you take the initiative with recruiters and get them to do you have any tips that sort of push them back on to their heels and sort of make them do what you want to do?",
+  "crop_x": 1.0,
+  "hook_top": 230,
+  "face_frames": 2
+ }
+]

@@ -1,0 +1,371 @@
+[   60.0] or so that will be me presenting the theory to you.
+[   63.9] And of course, if you have any questions,
+[   66.1] you can send me an email or we can have a chat
+[   70.3] if you would like to know more about that part of Wikidata.
+[   75.1] Then we have a short break.
+[   76.3] And after the break, there will be a second theoretical part.
+[   80.0] So where you will actually try to make
+[   82.5] your first edits and contributions to Wikidata.
+[   86.5] Sera, a teamed by data on professors of Maastricht University.
+[   92.5] For the second part, there's actually a separate video
+[   95.5] available which you will find on the page this video in.
+[  100.5] I recorded also today when it was still daylight.
+[  104.5] And so if you want to work through that workshop,
+[  108.5] the practical part of the workshop yourself,
+[  110.5] then you can go and check out that video.
+[  114.5] And the second part sits between 75 or 90 minutes.
+[  119.5] But for this particular video that I'm recording now,
+[  122.5] I will actually only do the basics of Wikidata.
+[  126.5] So that will be approximately an hour of video.
+[  131.5] You will have that.
+[  133.5] So let me go on to the opening slide of this theoretical part.
+[  140.5] As I said, I'm out of Johnson.
+[  141.5] I'm with the National Library of the Netherlands.
+[  144.5] And for the next hour, we will look at the basics of Wikidata.
+[  149.5] So what Wikidata is, what are the principles of Wikidata,
+[  152.5] both from the technical and social points of view.
+[  156.5] And with social, I mean the community point of view.
+[  164.5] And then in the second part of this first theoretical block,
+[  168.5] I will show you some case studies on how Wikidata
+[  171.5] can be relevant for the domains of research, science,
+[  175.5] and cultural heritage.
+[  178.5] Perhaps a small introduction about myself.
+[  181.5] As I said, I'm in the National Library of the Netherlands.
+[  185.5] And I'm the Wikimedia Coordinator of our library.
+[  188.5] And in that role, which I've been fulfilling for 10 years now,
+[  193.5] I try to bring two worlds together.
+[  195.5] On the one hand, there is the world of the KB,
+[  198.5] with our collections, and our data, and our books, of course,
+[  202.5] and our information, and our people.
+[  204.5] And on the other hand, there is the world of Wikipedia, for instance,
+[  209.5] and encyclopedia, but also projects like Wikidata
+[  213.5] that we'll discuss today, or the image repository of Wikidata
+[  219.5] called Wikimedia Commons.
+[  221.5] And the volunteers of the communities of creators,
+[  226.5] mostly volunteers, that work on these platforms
+[  230.5] to sustain them and to grow them.
+[  233.5] In these two worlds, I try to collaborate them together
+[  239.5] to mutual benefit.
+[  241.5] For instance, we as the KB take a lot of information
+[  243.5] from Wikipedia, Wikidata, but also make sure
+[  246.5] that we contribute to Wikidata.
+[  250.5] And one of the contributions that we also do,
+[  253.5] it's not only adding data to Wikidata,
+[  255.5] but also educating other heritage institutions
+[  259.5] and other universities about Wikidata.
+[  261.5] This is exactly the thing that I'm doing right now.
+[  264.5] So I'm sharing my knowledge with you,
+[  266.5] and hopefully the wider Wikimedia community,
+[  271.5] just as a for mutual benefit, so to say.
+[  275.5] Right, so what do I hope that you will have learned
+[  282.2] or gain some more understanding of by the end of this afternoon?
+[  286.2] First of all, that you have a basic idea of what Wikidata is,
+[  291.2] how it works, both from the technical perspective
+[  294.2] like the data perspective, and also from the community
+[  298.2] slash socials for sectors.
+[  299.2] Note that you will also have a little insight
+[  304.2] on how the community around Wikidata is organized,
+[  308.2] because I put it here on perfectly,
+[  310.2] because in many introduction talks about Wikidata,
+[  313.2] it only focuses on this real-heart data aspect of Wikidata,
+[  318.2] but for me, the community aspects are equally important,
+[  324.2] actually, and actually I think they are even more important
+[  327.2] than the technical aspects of Wikidata.
+[  330.2] And why I think so, I will discuss later on in this presentation.
+[  335.2] Then, next, the second learning goal is trying to give you
+[  342.2] a small insight into how Wikidata can be relevant
+[  345.2] for research, science, and cultural heritage.
+[  350.2] And then lastly, and this is the second part
+[  354.2] of the workshop, the practical part
+[  357.2] which a separate video is available also,
+[  360.2] is trying to guide you through making your first steps
+[  363.2] into Wikidata yourselves and doing your first contributions
+[  367.2] focused on data of professors here at the University.
+[  372.2] So let's start simply by asking ourselves what is Wikidata?
+[  378.2] Well, if you talk with people about Wikidata,
+[  381.2] you get a wide variety of answers,
+[  385.2] but depending on their view on Wikidata
+[  389.2] and the level of experience with Wikidata,
+[  392.2] but I think the most basic thing you can explain
+[  396.2] about Wikidata is that it is a database
+[  400.2] containing structured descriptions of all sorts of things.
+[  405.2] And what kinds of things are, can you think of, for instance,
+[  411.2] if it has a description, a structure description
+[  416.2] of the Eiffel Tower, or this valley in Antarctica,
+[  420.2] or this hit single by girlfriend, or this book,
+[  424.2] or this American judge, or this airport in the United States,
+[  430.2] or this gene, or this election in Catalonia,
+[  434.2] or this scientific particle, or this species of insect,
+[  438.2] or this composition by George Schumann,
+[  441.2] or this street in the Netherlands, or this family name,
+[  445.2] or this quasar in the constellation of Ursa Meyer,
+[  449.2] or this really nice scar, or this really nice metal band,
+[  453.2] or this international football association,
+[  456.2] or this cannabis seed bank in Canada,
+[  460.2] or this researcher, or this randomly chosen library
+[  464.2] from the Netherlands.
+[  466.2] So you see there are a lot of different things described in Wikidata.
+[  472.2] In total, when I last checked it, nearly 114 million distinct things
+[  478.2] are described in Wikidata.
+[  481.2] If you're just a short glimpse of what kind of groups
+[  486.2] together like classes, they are described in Wikidata.
+[  490.2] It has a lot of scientific articles to start with.
+[  493.2] The green pie chart.
+[  495.2] I will come back to that towards the end of my presentation
+[  499.2] why it is such a big chunk.
+[  501.2] But also there are roughly some 5 million people,
+[  504.2] 5 to 6 million people described in Wikidata, animal and plants,
+[  509.2] etc., etc., chemical substances, thousands and thousands of
+[  513.2] astronomical opiates, genes, really, really a lot of genes
+[  517.2] are available in Wikidata, etc., etc.
+[  522.5] So Wikidata is both very broad, but it can also be very specific,
+[  528.5] currently it has nearly 900 descriptions of Van Gogh paintings.
+[  536.5] If you take all the things that Wikidata have
+[  542.5] geographical coordinates, like longitude and latitude,
+[  546.5] and you put them on a map, you get this map, which was last created
+[  550.5] a year ago.
+[  552.5] And basically this is a map of where people live, because
+[  556.5] where people live they tend to describe their things in their surroundings
+[  562.5] and is typically along the coast.
+[  564.5] That is, yeah, you will see, for instance, also this kind of map
+[  569.5] with other sort of data points related to human civilization
+[  575.5] and where humans live.
+[  579.4] Okay, so that was a really brief introduction into Wikidata, really basic.
+[  583.4] What I would like to do next in the second part of the talk is to have a look at
+[  587.4] the principles that are guiding Wikidata.
+[  593.4] And that was our 7, and let me just start by
+[  597.4] the first one.
+[  601.4] Wikidata contains structured descriptions of things.
+[  605.4] You can think, for instance, about Wikipedia.
+[  609.4] Wikipedia also contains descriptions of things,
+[  613.4] but those descriptions are free-text. So they are not structured.
+[  617.4] And what I mean by structured, it's the following,
+[  621.4] like there is, for instance, the Eiffel Tower is described in Wikidata
+[  625.4] and you can see here that the Eiffel Tower is named after
+[  629.4] Gustav Eiffel, and it is situated in the country of France,
+[  633.4] and it is the property of the government of France.
+[  637.4] And these are structured descriptions. So it's
+[  641.4] a thing, the Eiffel Tower, and it has this property
+[  645.4] which has a value here. And so in this way,
+[  649.4] the entire Wikidata item is structured.
+[  653.4] Now what you notice here is that this description
+[  657.4] of the Eiffel Tower is in English. All the fields that you see here, all these strings
+[  661.4] and all these things here, those are all in English.
+[  665.4] Why that's important? You will find out in a moment.
+[  669.4] And then secondly, all these
+[  673.4] 140 million descriptions are stored in one big
+[  677.4] central system. At least for the user, that is the
+[  681.4] experience behind the scenes. I think there will be multiple databases working together,
+[  685.4] but for the user experience, it's one big storage
+[  689.4] of data.
+[  693.4] And data is not available only in English, but in
+[  697.4] over 200 different languages.
+[  701.4] And that's why I just showed you the English interface. You can also trigger
+[  705.4] the Dutch interface of Wikidata, and you will see
+[  709.4] all these texts here, those are all in Dutch.
+[  713.4] You can also do it in Portuguese, and even in Japanese,
+[  717.4] most of the items here are also available
+[  721.4] in Japanese as you can see here. Alright, so that was the first three.
+[  727.2] The fourth thing is that
+[  731.2] on Wikidata that it contains linked data, and how to
+[  735.2] explain this, the phrase that you use is
+[  739.2] linked data is about things, not strings, and it is
+[  743.2] made clear by looking at, for instance,
+[  747.2] after whom the Eiffel tower was named, being Gustav Eiffel.
+[  751.2] And this text you see here, Gustav Eiffel, that's not
+[  755.2] playing text, it's actually a URL. You can click on.
+[  759.2] It's a clickable link, and when you click on this link,
+[  763.2] you will go to the Wikidata item on Gustav Eiffel.
+[  767.2] And in Gustav Eiffel, there are already other blue links, as you can see here,
+[  771.2] that the user is a human, etc. You can also click on those, and they will go
+[  775.2] into the Wikidata items on, in this case, human.
+[  779.2] This is meant by, so these are all entities
+[  783.2] in semantic terms, not just old
+[  787.2] ordinary strings. These are mutually interconnected,
+[  791.2] as will be clear from this example, so there are
+[  795.2] like a billion and billions of connections between all the items
+[  799.2] in Wikidata, so it's strongly internally connected.
+[  803.2] But also Wikidata is strongly connected to the outside world, because,
+[  807.2] in this case, for the Eiffel tower, these are all databases
+[  811.2] you see here, in which the Eiffel tower is also
+[  815.2] described. And if you, for instance, look at
+[  819.2] this one, the skyscraper center building ID,
+[  823.2] and if you click on this identifier in that particular database,
+[  827.2] you will get a description of the Eiffel tower in this
+[  831.2] database. Currently, there are over 9,000 different databases
+[  835.2] known to Wikidata, so in theory,
+[  839.2] it's not to be case, but provided they would all have an item on the Eiffel tower.
+[  843.2] This list of external databases
+[  847.2] would be 9,000 rows long,
+[  851.2] but that's just an illustration of how many databases are actually available
+[  855.2] in Wikidata. Okay, number five.
+[  861.0] Wikidata is free and open, and what do I mean by free?
+[  865.0] Free is us, as in Xartis, as in you don't have to pay money
+[  869.0] for it to access it. Also, there are no trackers,
+[  873.0] but cookies and stuff in Wikidata,
+[  877.0] and you will never see an ad that you have to
+[  881.0] avoid or click on, because Wikidata
+[  885.0] is actually under the same funding as Wikipedia.
+[  889.0] It's financed by getting annual donations from about 7 million people from all over the world.
+[  897.0] Also, what is also
+[  902.6] defined by the word open here is that the fact that in Wikidata,
+[  906.6] all the data is free of copyright and also free of database rights,
+[  910.6] and that's because all the data in
+[  914.6] Wikidata is under the CC0 license.
+[  918.6] Effectively, this means that all the data is dedicated into
+[  922.6] the public domain. This has two
+[  926.6] big consequences. This principle that it is open.
+[  930.6] First of all, everybody is allowed to reuse the data
+[  934.6] in Wikidata, so you can search it, you can share it, you can
+[  938.6] copy data, you can actually download all of Wikidata,
+[  942.6] and sell that as a commercial product that's fully allowed because it's all in the
+[  946.6] public domain.
+[  950.6] Secondly, the open nature of Wikidata
+[  954.6] also means that everybody can
+[  956.6] contribute data. Everybody can add data, everybody can
+[  960.6] improve data, they can
+[  962.6] join similar items, they can delete items,
+[  966.6] they can add other kinds of information to Wikidata.
+[  970.6] And if you think that through, there are actually a lot of people that
+[  974.6] like doing that, and personally I'm quite
+[  976.6] a form of adding new data to Wikidata,
+[  980.6] and I'm not the only one in the world, because
+[  984.6] there is a strong Wikidata community.
+[  988.6] And there are about 23,000 people
+[  992.6] on the planet that work on Wikidata
+[  996.6] at least once a week, that's meant by active contributors,
+[ 1000.6] which I am one, so I have,
+[ 1004.6] you could also say that I have 23,000
+[ 1008.6] colleagues all over the world, which I can
+[ 1012.6] reach out to if I need any help, or if I can
+[ 1016.6] also give knowledge in my time,
+[ 1020.6] in my knowledge about Wikidata,
+[ 1024.6] I can give them to them. And what you also see,
+[ 1028.6] I will come back to this later in a bit more detail, but these people really like
+[ 1032.6] to meet each other, because I think every week or so,
+[ 1036.6] and perhaps more often somewhere in the world, there is a gathering
+[ 1040.6] of people working on Wikidata.
+[ 1044.6] So this is an international bunch of people really ranging from here,
+[ 1048.6] this is the Netherlands, this was an IIT, this was in Nigeria, if I remember correctly,
+[ 1052.6] this was in Nepal, I guess.
+[ 1056.6] So a really international crowd, and
+[ 1060.6] I think the community is the unique selling points
+[ 1064.6] of Wikidata, and why do I think so? In the previous
+[ 1068.6] slide, I told that
+[ 1072.6] you can, in principle, you can download Wikidata fully,
+[ 1076.6] the full database, and you can try to build a commercial product around it.
+[ 1080.6] There's actually, guess not totally
+[ 1084.6] achievable task, it's a doable effort, but what you don't don't,
+[ 1088.6] what you come by with money, is the commitment and the time
+[ 1092.6] and the enthusiasm and even the love of people for Wikidata.
+[ 1096.6] You can buy these 23,000 people to actually
+[ 1100.6] come and work at your new commercial version of Wikidata.
+[ 1104.6] And this is actually, I think, the unique part of Wikidata, that there is this
+[ 1108.6] community that is really enthusiastic about
+[ 1112.6] Wikidata is helping each other all the time, it's global,
+[ 1116.6] it's very open and very friendly people
+[ 1120.6] which money simply can't buy. And more about
+[ 1124.6] the Wikidata community in later
+[ 1128.6] in this presentation. Okay, and the final
+[ 1132.6] guiding principle of Wikidata is number seven.
+[ 1136.6] This has to do with the fact that Wikidata is both for humans.
+[ 1140.6] You can have, as a human, you can have an interaction with Wikidata
+[ 1144.6] via the web interface of Wikidata.
+[ 1148.6] So you can read this stuff, but you can also change it and edit it
+[ 1152.6] and you can merge it, etc. And all these kinds of operations, you can
+[ 1156.6] do via the graphical user interface, typically associated
+[ 1160.6] with HTML. But if you're
+[ 1164.6] a machine, or if somebody actually writes a script
+[ 1168.6] to have machine interaction with Wikidata, that's also fully possible
+[ 1172.6] because all the things you can do via the
+[ 1176.6] graphical user interface, you can also do via a set of
+[ 1180.6] APIs. So these are actually fully equivalent. If you, you can,
+[ 1184.6] everything you can do here, you can also do programming via
+[ 1188.6] the API. All right, so far for the first two
+[ 1196.3] items on the agenda of this theoretical part.
+[ 1200.3] What I would like to do next is to have a look at
+[ 1204.3] how things are actually described in Wikidata.
+[ 1208.3] All right, so let's look at how things are
+[ 1214.3] described in Wikidata.
+[ 1218.3] And this is always the classical image that is also
+[ 1222.3] available on the front page of the Wikidata website.
+[ 1226.3] To illustrate this principle, we have this thing. In this case, the Earth.
+[ 1230.3] And this has this property, in this case, the highest point.
+[ 1234.3] And this property has a value, and in this case it's
+[ 1238.3] Mount Everest. In the Wikidata terms,
+[ 1242.3] it goes as follows. The Earth, which is Q2,
+[ 1246.3] and this Q number and Wikidata, that's a unique
+[ 1250.3] identifier of the thing that is being described. So apparently
+[ 1254.3] Q, the Earth was the second thing ever to be described
+[ 1258.3] in Wikidata. Q1 is the universe. Q42
+[ 1262.3] is Douglas Adams, of course, all the way up
+[ 1266.3] to Q140 million at the moment. And this is just
+[ 1270.3] a number that goes up every time a new Wikidata item is created.
+[ 1274.3] This Q2 has this property, highest point.
+[ 1278.3] So this is this Q2 thing again, sorry.
+[ 1283.6] This has this highest point, which is a property in Wikidata.
+[ 1287.6] Denoted by the P number here, and this is apparently the 600
+[ 1291.6] intent property that was ever recorded in Wikidata.
+[ 1295.6] And the value of
+[ 1299.6] the thing is here, the Q number for Mount Everest.
+[ 1303.6] It's actually hidden by my little camera here, but
+[ 1307.6] this is, I can't read the Q number actually, but this is a Q number.
+[ 1311.6] So it's always Q, P, Q. That's the Q.
+[ 1315.6] This is the, yeah, actually the classical, cementical
+[ 1319.6] triple. So let's illustrate that a bit further by looking at
+[ 1326.6] the item of the KB in Wikidata. And the KB has this
+[ 1330.6] unique identifier. So that is the unique Q number
+[ 1334.6] of how the National Library of Netherlands is
+[ 1338.6] identified.
+[ 1342.6] And the board on top, that's called the fingerprint
+[ 1346.6] in Wikidata terms. And this is multilingual.
+[ 1350.6] As you can see, there is a description in English, in German, in Spanish, etc.
+[ 1354.6] also in Dutch, of course. And this has these fields over label.
+[ 1358.6] So this is like the title of the item, and this is also reflected
+[ 1362.6] here. So if you invite you to change this, then
+[ 1366.6] this will change. A little description, so what a
+[ 1370.6] short characterization of what the thing is the National Library of Netherlands.
+[ 1374.6] And here are these aliases, also known as alternative names,
+[ 1378.6] by which this particular item is known, like the
+[ 1382.6] KB or the Royal Library, etc. Next, if you scroll
+[ 1388.3] down, that item page, then you will see that there is
+[ 1392.3] a claim made about the country in which
+[ 1396.3] the National Library is. So this is, again, the same QB.
+[ 1400.3] Q number, this number,
+[ 1404.3] the country is identified by property 17
+[ 1408.3] in Wikidata. And the value of
+[ 1412.3] the police property is it's in the Netherlands, which has
+[ 1416.3] number Q55. And
+[ 1423.1] the place where this information comes from, the source
+[ 1427.1] reference is listed as this block. This is called the reference.
+[ 1431.1] And it says, well, the claim that the
+[ 1435.1] KB is in the Netherlands is drawn from this website,
+[ 1439.1] which was published in December 2019.
+[ 1443.1] And this information was retrieved
+[ 1447.1] on the 12th December of 2021.
+[ 1451.1] Everything that is in Wikidata should have a source
+[ 1455.1] reference. You can also see it here, for instance, this claim has a reference.
+[ 1459.1] This is not yet, but
+[ 1463.1] if you work in Wikidata, always try to add references
+[ 1467.1] to where you found the information that is being given
+[ 1471.1] in the item. If you scroll down, you see here that
+[ 1476.9] the KB is a member of a range of library associations.
+[ 1480.9] And if you look at this one, the KB is a member of the
+[ 1484.9] Conference of European National Librarians.
+[ 1488.9] And this bit, point in time, 2002, so this claim
+[ 1492.9] was true. In this year, this refinement, that's called
+[ 1496.9] a qualifier. So a qualifier is always thing that
+[ 1500.9] refines the
+[ 1504.9] how do you call that?
+[ 1508.9] The upper
+[ 1512.9] general, more general statement. And finally,
+[ 1520.4] there is a list of external identifiers, just the same as I showed you
+[ 1524.4] in the Eiffel Tower. And so these are all
+[ 1528.4] claims about the National Library.
+[ 1532.4] Okay, I actually already mentioned
+[ 1536.4] that currently there are 9,000, over 9,000
+[ 1540.4] to be said 9,045 different databases known
+[ 1544.4] to Wikidata. And all these databases have their own
+[ 1548.4] properties. As you can see here, these are all P numbers. So these all have
+[ 1552.4] their own properties. And actually this is one of
+[ 1556.4] the major functions of Wikidata is to be a hub on the Internet.
