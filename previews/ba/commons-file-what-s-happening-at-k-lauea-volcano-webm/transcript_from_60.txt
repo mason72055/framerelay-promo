@@ -1,0 +1,334 @@
+[   60.4] Communicating the results of our work to the public, emergency managers, and the scientific
+[   65.8] community is another important aspect of our mission.
+[   70.7] The HBO facilities at Uaikahuna Bluff within Hawaii Volcanoes National Park were evacuated
+[   77.4] during the 2018 eruption.
+[   79.9] The main building on the Bluff was damaged, and we are currently operating out of temporary
+[   84.7] facilities until new buildings are constructed.
+[   89.7] Our plans call for a new primary USGS science center facility to be built in Hilo, as well
+[   96.6] as a smaller field station within Hawaii Volcanoes National Park.
+[  101.4] We hope that these new facilities come online within the next several years.
+[  106.1] Besides working out of temporary facilities, at the present time, most of us are also teleworking
+[  112.3] when we're not doing field work.
+[  116.1] Volcanoes Awareness Month was actually initiated back in 2010, primarily through the efforts
+[  122.6] of Janet Babb.
+[  124.6] Janet retired from HBO this past March, but Volcanoes Awareness Month lives on and has
+[  130.0] grown over the years.
+[  132.5] Activities typically include presentations by HBO staff, given it in person at community
+[  137.8] centers throughout the Big Island, as well as HBO-led field trips.
+[  143.6] However, Volcanoes Awareness Month routine is a little different this year.
+[  149.0] First and foremost, all of our talks and even our field trips are virtual this year, instead
+[  154.2] of in person, and this is because of the ongoing COVID-19 pandemic.
+[  159.9] So we miss interacting with the community directly, and we hope to do so again in the future,
+[  166.8] but for this year right now, we hope you find these HBO presentations enjoyable and informative.
+[  173.2] Second, HBO staff have also been pretty busy responding to the current Kilauea eruption
+[  181.6] that began on the evening of December 20th, 2020, and which continues to feed a lava lake
+[  187.8] within Hallei Mountain Mountain.
+[  190.6] The response to this eruption compressed activities related to Volcanoes Awareness Month
+[  196.7] down to Volcanoes Awareness Week, but we're getting these out now, and we hope that you
+[  204.9] will find them informative and interesting.
+[  210.0] And we hope that they provide some additional insights about what's happening with the current
+[  214.6] eruption, as well as in general about the past, present, and future of volcanic activity
+[  221.4] in Hawaii.
+[  223.9] So we have three virtual talks planned, focusing on Kilauea and Mauna Loa Volcanoes.
+[  230.5] We have recorded conference presentations from December's American Geophysical Union Conference,
+[  237.2] and we even have a virtual hike Kilauea Summit with Don Swanson.
+[  242.2] The hike with Don was always one of the highlights of Volcano Awareness Month.
+[  247.2] And so this virtual field trip made possible thanks to Don and the recording by Katie Mulliken
+[  255.3] is not being missed, so that's great.
+[  259.0] So without further ado, let's start the festivities with this roughly one hour long presentation
+[  265.4] about what's happening at Kilauea Volcano.
+[  269.1] And I will turn it over to my fellow HBO colleagues to give you updates on the geology,
+[  274.9] the gas geochemistry, the ground deformation, and the seismology.
+[  280.6] Mahalo.
+[  289.2] My name is Matthew Patrick.
+[  290.5] I'm a geologist at Hawaiian Volcano Observatory, and I'll be talking about some of the geologic
+[  295.1] observations of the ongoing summit eruption at Kilauea that HBO has been making.
+[  300.2] The eruption's been going on about a month now.
+[  304.5] This is a view of Kilauea caldera, and in the southwest corner, we have Halemaumau Crater,
+[  310.4] and this is where the active lava lake has been.
+[  313.3] And this thermal map we'll be talking about later what these colors represent, but it's
+[  320.1] important to realize that if you go back just three years ago, Halemaumau looked very different.
+[  327.4] This is before the very large eruption that we had in 2018.
+[  332.2] So before 2018, we had Halemaumau Crater here.
+[  335.4] It's very circular, about 6-tenths of a mile across, and pretty shallow, just 80 to 90 yards
+[  340.6] deep.
+[  341.6] And we had this lava lake that had been active for about a decade.
+[  351.1] But then in 2018, we had this very large eruption on the lower flank of the volcano on the lower
+[  357.0] east rift zone that drained magma from the summit magma chamber at a very high rate,
+[  362.9] and it caused the caldera floor and the floor of Halemaumau to collapse.
+[  368.0] And so this is what it looked like after that.
+[  371.6] So you can see big changes at the summit here, the floor of Halemaumau collapsed, dropped
+[  377.7] more than 500 yards, so a really significant distance, and you can see big changes to the
+[  384.2] topography of the other parts of the caldera floor.
+[  388.6] And what's also really interesting is in the summer of 2019, we started to see water seep
+[  394.9] into that very deep pit.
+[  398.5] And that water lake, which is really unprecedented for the past 200 years, was there right up
+[  405.2] until the current eruption.
+[  410.9] So I think the other talks will mention some of the activity that happened before the eruption.
+[  418.7] But at least on the surface, there really wasn't any change, any detectable change in, say,
+[  423.8] the temperature of the water lake or our hot steam cracks appearing, let's say, really
+[  430.9] wasn't any indication of that.
+[  432.6] So the magma came up to the surface pretty quick.
+[  437.4] And from me personally, the first indication that I got of the eruption was an automated
+[  443.5] alert on my smartphone because we have this thermal camera that's running, and it has an
+[  448.5] algorithm that kind of detects enormously high temperatures.
+[  452.1] And I got an alert at dinner time saying, hey, there could be lava, as you can see here.
+[  459.6] And in this case, the computer was actually right.
+[  464.6] And then we all obviously headed out in the field to start our work.
+[  475.4] So HBO geologist got to Jagger Museum Overlook about 10.30.
+[  479.7] And what we could see was this enormous, just towering steam plume.
+[  484.6] And we could, it was pretty obvious that this was that water lake being boiled off, presumably
+[  489.2] by lava that was pouring into the bottom of the crater.
+[  492.6] Yeah, this steam plume was really impressive.
+[  495.2] And actually somewhat similar, we happened to be down in the 2018 Lower East Rift Sun
+[  500.6] eruption when we saw a green lake in Capoho crater boil off, another towering steam plume.
+[  508.7] But it's important to realize that that water lake was quite large, was boiled off in just
+[  513.4] about an hour and a half.
+[  517.9] So on that first night around 11, we got to the western caldera rim, and this is what
+[  521.7] we saw.
+[  522.7] So this is the first view in Holly Mountain.
+[  525.7] And we could see here numerous fissures of fountains that were active, and they were all
+[  531.9] pouring lava into the bottom of the crater.
+[  533.9] The water lake is gone at this point, it's about 11 PM.
+[  537.2] And what we have is the development of a lava lake, a closer view of that dominant
+[  547.0] fountaining source on the north side of the crater.
+[  549.9] It's about 50 yards high.
+[  551.6] And you can see it's producing this really vigorous cascade of lava that's just pouring
+[  558.4] and plunging into the lake.
+[  563.6] So at first light, you know, we flew and we were able to get kind of the first daytime
+[  567.5] views of this eruption.
+[  570.0] And you can see the lava is filling in the bottom of the crater.
+[  574.0] But then there's also this island, and this, you know, close later looks of this island
+[  579.4] seemed to reveal that this was kind of a ejecta that may have been formed in the initial stages
+[  585.0] when lava was pouring into the lake, a water lake, and creating maybe small explosions.
+[  590.1] But still, we don't have hand samples or, you know, close views of the lake.
+[  596.0] So it's still, it's origin is still a little bit enigmatic.
+[  598.6] But you can see on this first day, we see, first morning, we can see lava from the fountains
+[  605.0] pouring into the lake and filling in the bottom of the crater.
+[  609.3] So this is a time lapse of taken from the thermal camera, looking in Halemau and it starts
+[  616.7] off with the water lake here, and we'll see the whole month of the eruption just in this
+[  622.1] sequence.
+[  623.1] So I'm going to start it and boom.
+[  626.7] So there is the start of the lava lake, and you can see it rises and fills the bottom
+[  631.8] very quickly.
+[  632.8] We have this fountain on the north side, and then that dies off and the fountain, the
+[  636.5] fountain switches to the western fissure here.
+[  639.8] And throughout this time, you can see this island, this cold island, is kind of shifting
+[  643.7] around, presumably carried by the currents in the lake.
+[  648.3] And you also see these minor islands that are active in the east part of the lake.
+[  652.5] And I should say that we're looking towards the east.
+[  655.0] So this area here, the top of the image is the east and the bottom of the image is the
+[  659.5] west.
+[  663.0] And then you can see around January 8th, the eastern side of the lake starts to be kind
+[  668.5] of abandoned or starts to crust over and solidify.
+[  672.0] And the active lava on the surface is really just limited to the western part of the lake.
+[  680.3] Watch that again.
+[  681.6] So here we have this rapid emplacement of the lake of the lava lake.
+[  684.5] We have this northern fissure that's active, we have this island that's moving around in
+[  688.1] the currents.
+[  689.1] Then we have the shift to the western fissure here at the bottom of the image.
+[  697.5] And then we'll start to see, just a little bit, we'll start to see the eastern side of
+[  704.3] the lake start to solidify.
+[  707.0] This happens around the 8th of January.
+[  709.6] So then we have active lava that's more or less limited to the western part of the lake
+[  714.5] here.
+[  720.3] So that's kind of the state of what we have now.
+[  726.5] In the past week or so, we've seen some minor changes in the vent activity at this western
+[  731.2] fissure which is the active vent area.
+[  734.0] We see occasional small collapses that can trigger minor switches in the vent location
+[  738.7] or crusting over the channel.
+[  741.2] But overall relatively minor, the western fissure remains active.
+[  746.6] So one of the things that we track when we go out is the elevation of the lava lake.
+[  752.8] This is important because we know the topography of polyamomotocrator before the eruption.
+[  760.2] So by comparing the elevation of the lake to the pre-eruption topography, we can figure
+[  765.2] out the volume and also the eruption rates.
+[  770.8] We use the laser rangefinder for that.
+[  772.6] Anyway, this is the results of all that data that HBO geologists have collected over the
+[  777.0] past month.
+[  778.0] And you can see this initial, this is the depth of the lake in meters.
+[  781.5] So roughly yards.
+[  783.3] You can see the rapid rise or filling of the lake in the initial days.
+[  788.5] And then it kind of slows down.
+[  790.9] And we've been at this kind of slower rate in the past few weeks.
+[  796.1] Right now, the lake is roughly 200 meters deep or about 650 feet deep.
+[  802.6] That's pretty deep.
+[  803.6] If you go online, you can find points of comparison here is the closest one I can find
+[  808.5] is a space needle in Seattle.
+[  809.9] I've never been there, but it's about 184 meters.
+[  812.8] So the lake is deeper than the space needle is tall.
+[  817.6] The volume is about 30 million cubic meters.
+[  819.9] So that might not be necessarily very intuitive, but point of comparison, again, 10,000 Olympic
+[  828.5] swimming pools.
+[  831.5] And I've never been to the Great Pyramid of Giza.
+[  836.3] But I've always imagined it as a place that's really enormous.
+[  841.7] And this lava lake is almost 13 times the volume of that.
+[  846.9] It's pretty impressive.
+[  850.3] So this is another view of that map of the summit caldera.
+[  855.0] And we have, this is the most recent thermal map that was made.
+[  859.9] And we have again, in the southwest portion of the caldera, we have jalemaumau crater.
+[  863.9] And we have this lava lake that's filling up a portion of that crater.
+[  868.8] And this is a thermal map.
+[  870.6] So the colors here, the blue to the yellows to the reds, show a give a sense of the temperature
+[  876.6] on the surface.
+[  878.0] And the blues that you see this eastern portion here is cooler and it's actually solidified.
+[  884.6] And the active lava here, the hotter temperatures, the hotter colors are limited to the western side.
+[  893.5] So as of today, January 20th, the eruptive activity is stable.
+[  898.0] We have seen, there's been a little bit of deflation over the past day.
+[  902.5] And that's associated with a slight decrease in the vigor of the eruption.
+[  908.2] We've seen this pattern before.
+[  909.7] We've seen how when we have these small deflation phases, they're followed by inflation.
+[  917.5] So the eruptive activity can then pick up again.
+[  922.7] So I'll be interested to see how the eruption develops over the next few days with this kind
+[  928.0] of deflation-inflation cycle.
+[  930.7] But of course, the bigger question is, how will the eruption play out in the long run, overall?
+[  937.5] Of course, jalemaumau is the home of Pele.
+[  940.4] And this is very fitting because jalemaumau has such a long history of lava lake activity.
+[  945.5] We've had, there were decades, well, almost 100 years of lava lake activity in the 1800s
+[  951.3] and early 1900s.
+[  954.0] This is an example of one of the beautiful perched lava lakes that were formed in jalemaumau.
+[  958.9] And of course, we had 10 years of continuous lava lake activity from 2008 to 2018.
+[  967.4] But what we've seen is that these previous eruptions at jalemaumau, there's a wide range
+[  974.4] in eruption durations.
+[  975.8] They can last for a day or they can last for decades.
+[  980.8] So it's still unclear how long this eruption will last.
+[  985.3] There's no indication of it stopping, but it doesn't necessarily have to last as long
+[  990.4] as these previous eruptions.
+[  991.4] In any case, we're watching this very closely.
+[  995.0] We're out in the field on a daily basis.
+[  997.6] We have a very robust monitoring network that's keeping a very close eye on the eruption.
+[ 1001.5] So thank you.
+[ 1002.5] Hi, everyone.
+[ 1003.5] I'm Tricia Nadeau, and I will be giving you a bit of an update on what the gases have
+[ 1009.2] been doing during this recent Kilauea eruption.
+[ 1013.3] So before we get to what it's doing now, give you a little bit of background on what the
+[ 1018.5] gas was doing before the eruption.
+[ 1020.8] So as many of you might know already, SO2 emissions or sulfur dioxide were very, very low since
+[ 1027.2] the 2018 eruption.
+[ 1029.8] And that meant all eruptive sites.
+[ 1032.2] We were measuring about 30 tons a day at the summit, but sites on the eastward zone were
+[ 1036.5] below detection.
+[ 1038.5] What that means is that magma was deep enough to keep that SO2 dissolved.
+[ 1044.0] So just like a bottle of soda that you might open, we essentially had the cap on our magma
+[ 1048.9] chamber, so no bubbling, no gases leaking out until the eruption.
+[ 1055.0] We did also have this water lake that you can see on the right, and it is possible that
+[ 1059.0] some SO2 that was escaping from the magma ended up dissolved in the lake water, so we couldn't
+[ 1064.1] measure it in the atmosphere.
+[ 1069.3] Now people might also be wondering if we saw anything in the degassing before the eruption
+[ 1074.1] that could have been a clue that an eruption was coming.
+[ 1076.9] And that's a fair question, because you do see signals like that at many volcanoes around
+[ 1081.1] the world, and we've even seen it at Kilauea in the past.
+[ 1085.2] This is sulfur dioxide emission right here for a lot of 2007.
+[ 1090.2] So this is the lead up to the 2008 eruption.
+[ 1093.5] And you can see that sulfur emissions were pretty low and pretty stable at only a few
+[ 1098.9] hundred tons of SO2 per day, until we hit December of 2007 when we started seeing this increase.
+[ 1105.9] Now nothing was erupting here yet, but we were seeing an increase, and then in the middle
+[ 1110.8] of March of 2008, that's when the eruption started.
+[ 1114.4] So here, seeing that increase of SO2 was a clue that there could have been an eruption
+[ 1119.2] coming, and it did come.
+[ 1121.9] This time we didn't see that.
+[ 1123.5] So this is a slightly different kind of unit.
+[ 1126.2] This is SO2 concentration.
+[ 1128.6] This is measured at a site about a kilometer downwind of Holly Mountain Mall, and it measures
+[ 1135.2] about half an hour every three hours.
+[ 1138.5] So you can see this is the day of the eruption, zero, zero, zero, all zeros.
+[ 1144.2] The eruption happened right about 930 just after our nine o'clock sampling window.
+[ 1149.7] We didn't see any change even though the eruption was about to start.
+[ 1153.9] You can see that the station definitely did measure more SO2 after that once the eruption
+[ 1158.0] had started.
+[ 1159.0] But no precursors this time around, no SO2 showed up to clue us in that something was happening.
+[ 1167.3] And now for gas emissions since the eruption started, this is back to SO2 emission rate
+[ 1172.6] again, and this graph starts the day the eruption started.
+[ 1177.5] And you can see right away, we were pretty high with SO2 emission rates.
+[ 1181.3] This is almost 40,000 tons per day of SO2.
+[ 1184.9] It did start to decrease right away.
+[ 1188.0] And for context here, we sort of crossed through this zone where we had lava lake, the previous
+[ 1194.8] lava lake level was.
+[ 1197.7] So early in that emission, early in that eruption, SO2 emissions around 2008 were close to 20,000
+[ 1206.4] tons a day.
+[ 1207.4] It started higher than the previous lava lake, crossed down through that.
+[ 1212.1] And then most of the 2008 to 2018 lava lake averaged around 5,000 tons per day.
+[ 1218.6] And we actually did with this new eruption see that for a while.
+[ 1223.2] We're a little bit lower than that right now, although there is variability.
+[ 1228.2] So we had this one point jump back up to almost 5,000, but our most recent point is 2,500.
+[ 1235.4] So in general, we're slightly lower than emissions from the previous lava lake.
+[ 1242.5] People may also be wondering about PUOOO.
+[ 1246.0] We did go check on it.
+[ 1247.3] We took a helicopter out there on January 7th to make sure that there was no excess degassing
+[ 1251.9] out there.
+[ 1253.5] And there's not.
+[ 1254.5] SO2 remains below detection limits around PUOOO.
+[ 1258.2] These sort of rainbow dots are measurements from along our flight track.
+[ 1262.5] And if there was a significant degassing plume, you would see all of the red dots concentrated
+[ 1267.8] in one place.
+[ 1269.3] But you don't.
+[ 1270.3] You see it's just noisy data.
+[ 1271.8] There's blues and reds and yellows all over the place.
+[ 1275.3] So that's telling us there's essentially no plume coming out of PUOOO in terms of sulfur
+[ 1279.9] dioxide.
+[ 1281.5] What is out there is a little bit of H2S, so hydrogen sulfide.
+[ 1286.2] And human noses are actually more sensitive to hydrogen sulfide than they are to SO2.
+[ 1291.6] So even though there's just a tiny amount of that hydrogen sulfide, if the winds change
+[ 1296.7] and below that gas toward nearby communities, people may smell a rotten egg smell.
+[ 1302.0] So that's not SO2, that's H2S, and it's only under certain wind conditions.
+[ 1308.8] We can also see SO2 emissions from space.
+[ 1311.8] So tropomy is a satellite sensor that detects SO2 once a day.
+[ 1317.4] And you can see in this image from the day before the eruption, there's no plume.
+[ 1321.5] This is just background noise.
+[ 1324.0] Once we had the eruption, we see a pretty big plume on December 22nd.
+[ 1328.7] But already by the 25th, by Christmas, we were having a bit of a decrease.
+[ 1333.5] There's lots of a plume.
+[ 1335.3] And since then we've had even less, it's certainly still detectable by satellite, but
+[ 1340.6] it is lower emissions than early in the eruption.
+[ 1343.2] So it's showing the same decrease in emissions that we've been seeing from our ground-based
+[ 1347.0] measurements.
+[ 1350.0] People who may visit the National Park or live here on the island of Hawaii may be wondering
+[ 1355.3] about gas hazards.
+[ 1357.8] And if you've lived here long enough, you likely know all about VOG.
+[ 1361.5] So the VOG is back, unfortunately, and it can be a hazard.
+[ 1365.1] But as I mentioned, the emission rates right now are actually a bit lower, just a little
+[ 1370.5] lower than that 2008 to 2018 Level Lake level of emissions.
+[ 1376.0] And there's actually much less VOG than there was during the 2018 eruption.
+[ 1380.2] That released far more SO2 than we're measuring right now.
+[ 1383.7] So the VOG is not as bad as during that eruption.
+[ 1388.0] If people are wondering more about VOG, you can head to this website called the VOG Dashboard.
+[ 1393.5] And there you can get information from the Hawaii Department of Health about how the VOG
+[ 1398.5] and the SO2 might affect your health.
+[ 1400.8] You can get forecasts about where the VOG will go on any given day, and that's what this
+[ 1405.2] image on the right is showing.
+[ 1407.4] And you can also get real-time air quality data if you're curious about whether the VOG
+[ 1412.0] is near you at any given time.
+[ 1416.5] So I've talked a lot about just sulfur dioxide, but we can actually monitor other gases in
+[ 1421.2] some other ways.
+[ 1423.2] So one of the ways we get a better picture of gas chemistry is by an occupied aircraft
+[ 1428.3] system or drones, as most people call them.
+[ 1431.8] So we have permission from the National Park Service to do some of those gas measurement
+[ 1435.4] flights within the park.
+[ 1437.5] And this picture on the left is just showing sort of a slice through the pool, and the red
+[ 1442.0] is where we encountered sulfur dioxide.
+[ 1445.2] And I could have also just as easily put this profile showing where we encountered carbon
+[ 1449.7] dioxide or hydrogen sulfide.
+[ 1453.4] And then on the right is showing where the gas concentrations were highest when we flew
+[ 1458.8] actually in and over the erupting crater.
+[ 1462.7] So that's a place that we cannot go ourselves, but that's where the drones come in handy.
+[ 1467.6] They can go places that we can't.
+[ 1469.2] So we are able to measure the chemistry right in the erupting plume, right close to the vent.
+[ 1475.6] We can also get gas chemistry using what's called infrared spectroscopy.
+[ 1479.9] So there we don't have to go so close to the vent.
+[ 1482.6] We can just measure the gas that's in between our infrared source, which when there's an eruption
+[ 1488.3] we can use lava as our infrared source and our spectrometer.
+[ 1492.8] We can also just physically go grab some of the gas and send it off to the lab to analyze
+[ 1498.2] the chemistry.
+[ 1499.8] So again, we can't go in the erupting crater to do any of this, but there are some degassing
+[ 1504.2] sites in public areas of the National Park at sulfur banks.
+[ 1508.3] So we do this sort of sampling with this bottle to sample the gases every three months anyway,
+[ 1514.8] and we added some extra sampling because we had an eruption.
+[ 1520.5] Now we can learn things about the eruption by looking at the gas chemistry and the combinations
+[ 1525.3] of gases.
+[ 1527.1] So both of our multi gas sensors, meaning our ground based station and our drone mounted
+[ 1533.3] multi gas sensors, plus that infrared spectroscopy.
+[ 1537.3] All of those methods are telling us the same thing.
+[ 1540.3] There's a low ratio of carbon dioxide to sulfur dioxide.
+[ 1544.2] So sulfur dioxide is dominating the degassing during this eruption.
+[ 1549.1] And what that means is that this lava that's erupting right now sat around in a magnet chamber
+[ 1555.8] for a while before it erupted.
+[ 1558.4] So like in this top panel.
