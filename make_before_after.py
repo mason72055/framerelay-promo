@@ -161,7 +161,7 @@ def source(spec):
 
 def ua(src):
     """-user_agent only for web addresses (ffmpeg refuses it for a local file)."""
-    return ["-user_agent", UA] if str(src).startswith("http") else []
+    return ["-user_agent", UA, "-rw_timeout", "60000000"] if str(src).startswith("http") else []   # give up on a stalled stream after 60 s
 
 
 def local_media(s, tmp):
