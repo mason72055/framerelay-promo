@@ -1,0 +1,528 @@
+[   60.0] just the massive reach and the massive engagement
+[   62.1] that we can get pushing the collections up.
+[   68.6] So, I presume all of you are familiar with Auckland Museum.
+[   74.6] We are the largest provincial museum in the country,
+[   77.2] very well funded institution.
+[   80.0] There's about 200 staff there,
+[   83.3] and that ranges from security guards,
+[   86.6] visitor hosts, collection managers, curators,
+[   89.4] through to the people who I work with in my team,
+[   91.9] which is the collection information and access team.
+[   94.6] Very lucky to be managed by Adam Moriarty,
+[   96.5] who's the head of our department.
+[   99.3] We have photographers,
+[  101.2] collection photographers in the team,
+[  102.6] we have copyright experts, we have data specialists,
+[  106.4] we have research librarians,
+[  108.5] we also have the online C&TAF team working with us,
+[  112.9] I work very closely with Victoria Passau,
+[  114.7] who's the collection manager of online C&TAF.
+[  117.4] So, this is one of the benefits of having a team
+[  119.2] of ace photographers that you work with,
+[  121.6] you get to get all these sort of slightly cheesy photos
+[  124.8] taken of you.
+[  127.6] So, just a bit of background on collections online,
+[  129.5] so this is where our open collections are hosted.
+[  133.5] So, the museum had records online from 2004,
+[  137.1] but it wasn't until 2015 that collections online was launched.
+[  141.4] And when collections online was launched,
+[  144.2] all these different databases were brought together.
+[  147.5] And there were a couple of kind of key guiding principles
+[  151.2] behind that.
+[  152.0] One of them was open as a role and close by default,
+[  155.8] so I'll talk about that shortly,
+[  157.4] and also that we're one collection on not many.
+[  159.7] In prior to 2015, I think there was 12 different
+[  164.1] sort of databases that users had to go to,
+[  166.0] it wasn't a very cohesive experience,
+[  168.7] but now all of those collections from documentary heritage
+[  171.8] and natural sciences and human history collections
+[  173.9] are all joined in together.
+[  176.2] We have CC by license over about two thirds
+[  180.8] of the collection images,
+[  182.1] so we have obviously copyright still in a bunch
+[  185.2] of the collection, but wherever possible,
+[  187.2] we try to open the license images
+[  189.2] that are available on collections online.
+[  192.8] Working and intercepting with collections online
+[  194.8] is a sort of cultural permissions policy,
+[  196.5] which I'll talk about a little bit as well,
+[  198.6] and what that means is that while we try to make
+[  202.4] as much of the collection information is open
+[  206.0] and as accessible as possible,
+[  207.4] there is some material that is culturally sensitive
+[  210.5] and that we sort of filter
+[  211.6] and we restrict the amount of information that goes out.
+[  215.4] There's been a massive amount of work gone
+[  217.5] into linking the collection, using linked open data
+[  220.7] to link all this diverse material
+[  223.6] across the different collections,
+[  226.1] and as I said, we also really strongly encourage use
+[  229.8] and reuse of the collection,
+[  231.0] so there's an open API users can download
+[  234.0] so openly license images
+[  235.3] and they can also download collection data as well.
+[  239.5] So there's two kind of things that frame the work
+[  242.9] that we do in terms of collection access
+[  245.0] and in terms of partnerships.
+[  246.9] One is this notion of being open
+[  248.5] by default and close by exception,
+[  250.0] so the default position on collection records
+[  254.6] that come out of Vernon is that all the information
+[  256.7] is available except in very particular cases
+[  260.6] where it can't be.
+[  262.4] What that means is that users,
+[  265.1] generally speaking, have as much access
+[  267.5] to information that's inside of Vernon's system
+[  270.4] as on collections online,
+[  272.7] but there are certain collections
+[  275.5] that just aren't made publicly accessible,
+[  278.0] for example, human remains,
+[  279.8] and then there's also sort of filtering system,
+[  282.1] so some culturally sensitive material
+[  286.0] may only have skeletal records.
+[  288.0] That ties into the cultural permissions policies
+[  290.7] that we have.
+[  291.6] So we have a couple of wider policies
+[  294.5] around sort of the bi-cultural
+[  297.7] and multicultural way that the museum operates.
+[  299.9] So we have a truly vast, which is a Pacific dimension
+[  302.9] at Auckland Museum.
+[  303.7] Auckland is obviously, you know,
+[  305.2] it's the largest Polynesian city in the world
+[  307.0] and we have a very, very strong Pacific community
+[  310.5] and Pacific stakeholders.
+[  311.8] So we recognize the importance of that community
+[  314.6] and the work that we do.
+[  315.9] And we also have another framework
+[  317.2] which is the Hikarai Māori,
+[  318.4] which is a bi-cultural policy.
+[  321.9] And those two sort of interact with these open access policies
+[  328.4] to kind of to guide and to navigate the way that we operate
+[  331.8] and the way that we ultimately can share our collection data.
+[  336.6] And so just to say, there's a couple of,
+[  339.0] in the notes, you'll find a couple of articles
+[  340.7] that my colleagues, Victoria and Zoe,
+[  343.2] published on Medium recently,
+[  344.5] that was based on the tweet storms
+[  346.1] that they did via the open gland Twitter account earlier this year.
+[  349.6] So if you're interested in it,
+[  351.7] there's a bunch more information in the notes
+[  354.0] that I posted in the chat.
+[  356.7] So just an overview of collections online.
+[  359.2] So at the moment, there's just over 900,000 records available
+[  363.4] across the three main collection areas,
+[  367.8] which is documentary heritage,
+[  369.1] natural sciences and human history.
+[  371.6] Human history is sort of the man-made objects,
+[  375.3] natural sciences, obviously, scientific specimens
+[  378.3] and documentary heritage is archives, manuscripts,
+[  383.0] photography, a femur,
+[  385.3] sort of the more library-based material, I guess you'd say.
+[  388.3] We have just over 400,000 CC by licensed images,
+[  393.7] and that continues to grow.
+[  394.7] I think we had about added about 50 or 1,000 images.
+[  398.5] Last year, we continue to have a very strong collection
+[  402.9] imaging output at the moment.
+[  405.7] We still have, we have three collection photographers
+[  408.8] working for us full-time, kind of churning through that work.
+[  413.0] Last year, our collections online had 220,000 users
+[  417.3] and just over half a million page views.
+[  420.0] And interestingly, and you know,
+[  421.9] this is a big part of the push
+[  424.4] around putting data out to other places.
+[  426.7] About 80% of the users find collections online
+[  429.9] records via Google searches.
+[  431.4] So that's, you know, people typing in search queries
+[  433.5] into Google, rather than necessarily coming to Auckland
+[  436.2] Museum and searching through our search interface.
+[  440.6] So the reason that I've put some of these numbers in is
+[  442.7] I think we'll just kind of keep those in the back of the mind.
+[  445.8] But as we come to kind of talk about the impact
+[  448.8] that Wikimedia in particular has for making our collections
+[  453.7] more accessible.
+[  456.5] My work around partnerships is led by
+[  460.9] a strategic priority that the museum has coming out of its
+[  463.6] five year plan, which is around leading a digital revolution
+[  467.7] by growing the local global audience engagement with the
+[  471.2] collections through Q&A and aggregation.
+[  473.0] So sharing the collections and aggregating the collections
+[  475.8] and pushing the collections out through different portals
+[  478.7] and websites and platforms is very much a key focus
+[  482.4] for the museum and that's something that the museum
+[  484.8] actively wants to pursue.
+[  487.4] Last year I had a KPI of three new collection
+[  490.4] partnerships and I started the job of the museum last year
+[  495.8] and it wasn't until my first day there that Adam told me
+[  498.2] about the second KPI, which was that there's expectation
+[  500.9] it'd be one million engagements with collection material per month.
+[  505.4] So if we just flip back to this other slide,
+[  508.6] so there's a half a million page views a year
+[  511.4] through collections online.
+[  512.3] So I was a little bit daunted by this notion that we were
+[  515.4] supposed to have a million engagements per month.
+[  518.5] We did get there in one of the ways that we did that was
+[  521.4] through these collection partnerships.
+[  525.8] So what we do is because of the open access frameworks
+[  532.6] that we have, because of the open API that we have,
+[  536.0] we're able to share collection data and collection
+[  538.8] the majority with over 20 partners who either make requests
+[  542.8] for the API or we send data out to them.
+[  546.5] We also have some curated platforms,
+[  548.2] which I'll talk a little bit about in a second.
+[  551.0] So we work with a whole range of different websites across
+[  554.7] and from aggregators, you know,
+[  557.8] sort of scientific research platforms online repositories
+[  563.7] so that we can share these collections
+[  565.8] with internet users around the world.
+[  567.3] And this is a little map which shows where the data goes out.
+[  570.3] So you can see here's a collection started in the middle.
+[  574.0] We have Wikipedia, Wikipedia, Commons and Wikipedia data.
+[  577.3] Geeber has a big natural sciences,
+[  580.6] natural science researcher platform,
+[  582.5] which data then goes out to other websites from there.
+[  585.4] Digital New Zealand, of course, is awesome platform
+[  589.4] that really helps, helps with the reach of a collection
+[  593.9] and aggregates a whole bunch of data
+[  595.7] across many, many, many, many,
+[  597.2] New Zealand climate situations.
+[  599.0] And we also have online cenotaph,
+[  600.4] which stands material off.
+[  602.2] There's also websites like Sketchfab
+[  603.9] where we can chat 3D models
+[  605.4] and we're increasingly working with internet archive,
+[  608.0] particularly via the art biodiversity heritage library.
+[  611.8] One of the reasons for our collection partnerships
+[  614.3] as well as growing collection engagement
+[  618.0] and making it,
+[  620.5] making it,
+[  621.7] is around making it more easy for users
+[  624.2] to be able to find material without necessarily having
+[  626.8] to come to Auckland Museum.
+[  628.4] So what we,
+[  631.0] the kind of the logic behind this
+[  633.2] is making sure that our collection is out there in the world
+[  636.6] and so that users can use the platforms that they're on
+[  640.8] and can find our collection material on those platforms
+[  643.6] rather than expecting them to kind of come to us
+[  646.0] and expecting them to come to Auckland Museum.
+[  647.8] So I'll talk about this in a second.
+[  650.2] But it also means that we can leverage some of the features
+[  652.4] and the technology of their specialized platforms
+[  655.7] so that the resource that we have goes
+[  658.0] into a really high-value platform
+[  659.7] of high-value features on our own platforms
+[  662.2] rather than duplicating already existing products,
+[  665.0] which are made by significant large companies and us.
+[  670.2] So here's some examples.
+[  671.3] So for example, we have online exhibitions
+[  675.6] on Google Arts and Cultures.
+[  676.8] This is a more curated experience.
+[  678.7] This is a platform that Google, Google itself runs,
+[  681.3] really nice ability to bring collection material
+[  684.0] together in a kind of highly visual way,
+[  687.1] curated, put text in, that sort of thing.
+[  689.6] We've got some new, got a new really cool exhibition
+[  693.6] that we've just launched over the weekend bags,
+[  695.7] which we'll talk about soon.
+[  697.2] This is Jeepif, so all of our natural, not all of it.
+[  700.8] I think we've got a couple of the natural science collections
+[  703.2] go up here.
+[  704.1] So scientific research is this is where they go
+[  707.0] to do their research.
+[  708.1] So they can, if they're doing biodiversity research,
+[  712.4] they can find the museum's collection records here.
+[  715.2] One of the reasons we put content up here
+[  717.1] was that our own natural science and staff
+[  718.8] were using this platform for research.
+[  722.1] The Biodiversity Heritage Library,
+[  723.6] we've started digitising out of copyright books
+[  727.9] and that's being uploaded there.
+[  729.2] And again, they have a really nice book view
+[  732.7] of the via the internet archive.
+[  734.0] So it's a place that people can go,
+[  736.2] can find the collection material and they set up
+[  739.5] for that sort of book reading experience
+[  741.8] for us collections online.
+[  742.8] It's more of an online database, really.
+[  745.7] And a more recent project is Flickr.
+[  748.8] And again, this is where we have uploaded
+[  750.7] just a subset of about 2,500 images
+[  753.8] of the really sort of arty images
+[  755.7] that our photographers have taken.
+[  757.0] We've got a critically talented team.
+[  759.1] And so that this beautiful, beautiful collection
+[  763.7] photography goes up there because that's a website
+[  766.2] that is really just focused on making imagery
+[  769.0] and photography look its best that it can.
+[  772.3] And so users can go there, they can download
+[  776.4] high-resolution images from there
+[  778.0] as high as the resolution that the photographers take.
+[  781.3] And the other thing about that is
+[  783.0] everything along here is openly licensed
+[  784.6] and I've actually used images from Flickr
+[  787.0] as the background of the slides for the presentation today.
+[  790.9] And then there's some kind of like neat and fun things.
+[  793.0] So we've just set up a Giffy account
+[  794.4] where you can kind of add the animated GIFs.
+[  800.3] One of the really neat things about these
+[  803.3] sort of pushing the data up to these different platforms
+[  805.9] is that we can then leverage the features
+[  808.0] of those platforms to create new products.
+[  809.9] So Flickr has an API.
+[  811.7] And during lockdown, we use the Flickr API
+[  814.9] to create this Google Chrome Auckland Museum extension,
+[  818.6] which if you load that up into your Google Chrome
+[  820.9] basically allows you, sits up an extension
+[  825.5] so that you're greeted with one of these collection images
+[  827.9] from the Flickr account when you open a new tab.
+[  830.2] And so it's always nice to get a nice friendly
+[  832.6] furry stuffed animal staring at you on the screen
+[  835.9] when you open a new tab in Google Chrome.
+[  838.2] Got a two or three hundred users of that already.
+[  840.3] So it's just a nice way, again,
+[  842.3] just another different way of getting collection material
+[  844.5] out to all sorts of different users.
+[  848.6] Another example here, so many of you probably have heard
+[  851.7] of the carried away, the bags exhibition
+[  853.8] that we held which closed, I think it was earlier this year.
+[  857.2] That was a massively popular exhibition
+[  860.4] featuring these incredible bags,
+[  863.6] basically, that were in the collection.
+[  865.5] And what we've been able to do is get the collection
+[  869.5] imagery of those bags that were taken
+[  871.8] for the exhibition and put those on a whole bunch
+[  873.6] of different platforms.
+[  874.4] So here's the record on collections online.
+[  876.9] Here's some records on Google Arts and Culture.
+[  879.9] This is a Flickr record.
+[  882.1] Here's one from our Pinterest account.
+[  884.0] And we've just launched this Albatross foot purse
+[  887.5] exhibition on Google Arts and Culture.
+[  889.5] And what that is a guided audio tour
+[  891.8] of a really, really fascinating purse that's in the collection.
+[  897.0] And that's got a recording of one of our curators
+[  899.7] describing the features of that purse.
+[  902.1] So just a really, I think that's a really nice illustration
+[  905.3] of the different ways that we can get the collection out.
+[  907.5] So if you're a Pinterest user, you can find the stuff.
+[  909.6] If you're not Flucky, you can find it.
+[  911.1] And yeah, Google Arts and Culture as well.
+[  912.9] What it means is that you don't have to know
+[  915.3] who Auckland Museum is.
+[  916.3] You don't have to go.
+[  917.4] You don't have to just be on collections online
+[  919.6] to see this at the dream.
+[  923.0] As well as the partnerships, we have some other volunteer
+[  926.0] projects.
+[  926.5] So during the COVID lockdown, we set up a transcription
+[  931.3] for our own volunteers at the museum.
+[  932.9] We've got a couple of hundred volunteers at the museum,
+[  936.0] and they were sort of sitting at home
+[  937.3] and they're going to have a lot to do
+[  938.9] because they had usually been at the museum.
+[  940.8] So we set up a transcription project
+[  942.7] and got all the names of the fallen soldiers
+[  946.9] that are on the hall of memories, transcribed,
+[  949.2] and those have been uploaded to online Cenotaph.
+[  951.7] We're setting up a new Zooniverse project,
+[  954.4] which will be a public one to, I think it's
+[  958.0] our memorial book plates for the documentary heritage collection.
+[  963.3] So keep your eye out on that if you'd like to get involved.
+[  966.6] And also, Siobhan helped us set up a little project
+[  972.5] with the binomial project.
+[  975.6] And that was using data from GBIF to match
+[  978.7] with the collectors of various specimens.
+[  981.3] And so Siobhan also put together some really
+[  984.1] nice training material for that.
+[  985.3] And this was another little volunteer project
+[  987.3] that we ran as well.
+[  990.2] So just going back to that KPI that I
+[  992.8] had at the start of the last financial year
+[  994.9] was 1 million collection engagements per month.
+[  998.4] And as I said, I was quite daunted when I heard that.
+[ 1000.6] But you can see that we kind of quite easily
+[ 1003.1] got through that.
+[ 1004.1] In the end of the most recent financial year,
+[ 1006.4] we had over 23 million views of Auckland Museum collection
+[ 1009.7] records and images from 2019 to 2020.
+[ 1014.3] What's really interesting is that there's
+[ 1015.9] that number from collections online that's over 500,000.
+[ 1020.2] But that number is just absolutely dwarfed by this one.
+[ 1023.9] And a big contributor to that number is Wikipedia.
+[ 1030.8] Some of the other websites that contributed
+[ 1033.5] towards this Atlas of Living Australia, which
+[ 1035.4] is another natural science research portal,
+[ 1037.8] Digital New Zealand, of course, and then the Pinterest
+[ 1040.1] and the Flickr accounts.
+[ 1041.4] But you can see from this, from these huge numbers
+[ 1046.3] of engagements and views of collection records
+[ 1048.5] that we have, Wikipedia accounts for nearly half of those.
+[ 1051.1] And that sort of speaks to the importance that Wikipedia has
+[ 1055.5] for us and has for the museum and one of the reasons why
+[ 1058.1] we're really keen to continue to engage with these platforms
+[ 1061.6] and with the wiki community.
+[ 1064.5] So I'm sorry to describe that.
+[ 1070.5] So in terms of our work with the Wikimedia Foundation
+[ 1073.7] platforms a bit more specifically,
+[ 1075.1] as I've mentioned, the huge collection views via Wikipedia.
+[ 1078.8] Those are the images that have been uploaded to Wikimedia.
+[ 1083.1] So we have over 160,000 openly licensed images.
+[ 1087.6] And again, that open access framework
+[ 1089.9] has allowed the upload of those images by volunteers.
+[ 1095.2] And then just speaking of the reach and the ability
+[ 1098.7] to just connect with absolutely new audiences.
+[ 1101.5] So we have images used on 1,300 pages.
+[ 1105.1] But the number that I find just absolutely stunning
+[ 1107.8] is it's 101 different languages.
+[ 1109.6] So there's 101 different groups of people
+[ 1114.9] that can see and engage with the collection material
+[ 1118.3] from a museum in New Zealand, which is, I think,
+[ 1121.7] it's something that I don't think people really
+[ 1124.3] would have thought was possible 10 years ago.
+[ 1126.4] So it's that massive, the global, multilingual reach,
+[ 1129.9] particularly compared with our own collections online,
+[ 1132.1] which is what makes us important to us
+[ 1134.7] and what makes us important for us to continue to work with Wikimedia.
+[ 1139.9] Just briefly here's some examples of some of the content on Wikipedia.
+[ 1144.6] So the biggest drawing, I guess, if you want to use that term image,
+[ 1152.9] we have this as a scan of the cover of the Treaty of Versailles.
+[ 1156.9] So that's that object there.
+[ 1158.3] So whenever someone searches Treaty of Versailles,
+[ 1160.9] that comes up in the search results in that info box, which
+[ 1164.6] is powered by Wikimedia.
+[ 1167.2] That consistently gets probably about a million views a month.
+[ 1172.2] Obviously, there's New Zealand collection material.
+[ 1174.4] So there's Norm Kirk speaking at an election rally,
+[ 1178.0] a very opposite thing this time of the year.
+[ 1181.6] Speaking to the colonial aspect of the collection,
+[ 1186.3] we have some nice examples of some of the military hats
+[ 1192.7] worn by soldier during the First World War.
+[ 1195.5] And then I sent us an example of the random way
+[ 1197.9] that the collection material was used.
+[ 1199.4] Here's a glass bottle from the collection,
+[ 1201.5] which is on the Wikipedia page for glass.
+[ 1203.9] So really broad range of collection material is used
+[ 1209.1] and kind of speaks a little bit to the museum
+[ 1212.5] the Encyclopedia collection, but also just speaks
+[ 1215.7] to that breadth of Wikipedia.
+[ 1222.3] So in terms of the work that the museum's done in the past,
+[ 1225.6] we hosted the first Glam, Wikimedia and Residence in New Zealand
+[ 1229.3] in 2017.
+[ 1231.3] We have had, to be honest, fairly irregular meetups
+[ 1234.8] hosted then and Mike came in for a time
+[ 1237.9] and was working as a Wikimedia as well.
+[ 1240.7] But earlier this year, I sat down with Adam
+[ 1243.9] and, sorry, it was probably towards the end of last year,
+[ 1246.5] actually sat down with Adam and we said,
+[ 1248.3] right, we really want to reengage with Wikimedia.
+[ 1250.9] We really want to kind of accelerate
+[ 1255.8] and to just increase the work that we're doing.
+[ 1259.3] Because I think if we're going to be honest,
+[ 1262.3] for the most part, the museum's work with Wikimedia,
+[ 1268.2] fairly recently, I think has been CASA,
+[ 1270.1] that's sort of been, here's an API, here's a collection
+[ 1272.5] and volunteers, just go for it, which is great
+[ 1276.1] and which we continue to help to do.
+[ 1277.8] But the museum kind of just sat back
+[ 1280.1] and in a sense expected the community to do the work
+[ 1282.9] without maybe necessarily giving back and return.
+[ 1286.8] So a commission to report by Mike,
+[ 1288.7] an Auckland Museum Wikimedia Strategy,
+[ 1290.9] we asked him to look at the work that the museum had done
+[ 1293.5] and also to give us some recommendations for the way forward.
+[ 1297.1] And one of the reasons that we commissioned that report
+[ 1299.5] was that we also recognised that,
+[ 1302.1] you know, Wikimedia has a really unique community,
+[ 1306.2] this huge community of volunteers.
+[ 1309.4] As glam professionals, we're not experts in that world.
+[ 1312.7] And what we wanted to do was go to the community
+[ 1314.9] and get the F feedback and to understand
+[ 1317.3] what the best way is that we could engage with them
+[ 1320.1] up on their terms, essentially rather than us sitting here
+[ 1322.8] and saying, you know, we're Auckland Museum
+[ 1324.7] and this is what we want to do.
+[ 1326.7] So based on these recommendations,
+[ 1328.2] this is a fantastic report that Mike wrote.
+[ 1331.3] He gave us 56 recommendations, I think.
+[ 1335.6] We've put together a new work you work plan
+[ 1337.8] which you'll find on that partnerships page
+[ 1339.5] and that link they had.
+[ 1341.3] This is a sort of medium to long-term plan.
+[ 1346.1] Picking up Mike's recommendations around
+[ 1348.6] how we can engage with the Wikimedia community
+[ 1351.7] and the work that we can do to facilitate more work.
+[ 1355.7] As I've said, we're looking to shift from a passive strategy
+[ 1358.9] towards a more active strategy
+[ 1360.4] and more engagement with the community.
+[ 1362.5] And this year we've got to focus around
+[ 1364.2] engaging with the community
+[ 1366.1] and also really just doing some,
+[ 1368.9] a bit of basic work just in enriching and enhancing
+[ 1371.3] and fixing up some of the content that's on
+[ 1373.3] Wikimedia and Wiki data.
+[ 1375.4] So in more detail,
+[ 1377.2] here's a big long list.
+[ 1378.6] I'm not going to read all of these out.
+[ 1379.7] You can go and read these.
+[ 1380.5] There's more and more and more details on the website
+[ 1382.7] and also on a Wiki Glam project page
+[ 1387.0] but we're looking to host some community meetups.
+[ 1390.7] Depending on the COVID situation, of course,
+[ 1394.0] put on some food for some of the Auckland Wikipedia
+[ 1396.6] and so I was looking on the Auckland Wikipedia group
+[ 1398.8] the other day and they haven't had a meetup
+[ 1400.1] for a couple of years.
+[ 1400.9] So hopefully we can kind of push that along a little bit.
+[ 1405.8] And we'll also be having a chat online
+[ 1408.3] with some of the contributors
+[ 1410.2] that use the AM resources and just thank them for the work
+[ 1412.9] and maybe offer some guided tools
+[ 1414.9] for the Wiki medians that are in Auckland as well.
+[ 1417.6] Now that the museum's back open after the lockdown,
+[ 1421.3] we're going to look to enrich the Wiki media content
+[ 1424.3] and some new publicity images of the museum.
+[ 1427.5] Internally, we're going to try to
+[ 1430.6] kind of enhance our own analytics
+[ 1432.4] and look at how we can measure engagement
+[ 1434.1] a little bit better and also just a bit of tidy up
+[ 1438.3] of some stuff on Wikipedia.
+[ 1440.2] A lot of the Wikipedia links link to the API
+[ 1445.6] rather than to object pages.
+[ 1446.7] So I'd like to sort that out.
+[ 1448.3] We'll make sure that the hero objects
+[ 1449.9] have really good meta data as well.
+[ 1453.0] And we're also going to work with Wiki data a little bit more
+[ 1457.2] and so part of that is getting the museum's research out
+[ 1462.4] out into Wiki data and also work around Orchid ID.
+[ 1467.4] And we've also, Susan, who was the Wiki media in residence,
+[ 1472.4] is one of my colleagues.
+[ 1473.4] She's been working on a little bit of woman and rep work as well.
+[ 1476.9] So get some of that biographical data into Wiki data data.
+[ 1481.0] Really exciting and awesome news we found out about this
+[ 1483.4] yesterday morning, but we've had a successful application
+[ 1488.7] for the Wiki site, e-scarship,
+[ 1490.4] and I'd just like to take this opportunity to thank
+[ 1493.1] the members of the community, you know,
+[ 1495.1] some of you who gave us some really strong support for that.
+[ 1498.3] It's great news for us.
+[ 1499.2] So we are going to be able to offer a Wiki media
+[ 1502.1] in residence working on Wiki site
+[ 1504.8] and looking at the research records of the museum.
+[ 1508.8] So we'll be getting the articles up into Wiki data
+[ 1511.5] as well as some of the other publications
+[ 1513.7] that we hold copyright for.
+[ 1515.4] And what we see is just a really awesome opportunity
+[ 1519.1] to get this research, which spans right across New Zealand,
+[ 1523.4] natural science and historical and cultural,
+[ 1527.1] like social and cultural history, into Wiki data.
+[ 1531.1] You can have a look at more detail on the project page,
+[ 1533.5] but we'll be looking again at holding some online events again,
+[ 1537.4] just depending on how COVID goes.
+[ 1539.4] We're going to be uploading some data into Wiki data.
+[ 1542.9] And also, we think it's really important
+[ 1545.8] that Auckland Museum plays a leadership role
+[ 1547.5] for the Glam community, and so we're committed again
+[ 1549.6] to documenting this work that we do
+[ 1552.8] and providing tools for other members of the New Zealand
+[ 1555.4] and global Glam community to be able to do this work themselves.
