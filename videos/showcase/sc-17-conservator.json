@@ -1,0 +1,378 @@
+{
+ "name": "sc-17-conservator",
+ "style": "showcase",
+ "file": "videos/showcase/sc-17-conservator.mp4",
+ "seconds": 34.0,
+ "caption": "One 37-minute talk, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Bob MacGregor and Patti Mikkelson, Public Domain. framerelay.app",
+ "yt_title": "One long talk, 3 ready-to-post clips #shorts",
+ "captions_text": "So it's a very involved process, and also there's a lot of training and a lot of chemistry involved in material science. And one of the other things that's very important to me as a conservator is that if I add any material to an original work of art, it has to be what's called reversible, which means you can take it off without harming the original.",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 567.2,
+   "label": "The whole piece",
+   "hook": "Treat the whole object, not just the paint"
+  },
+  {
+   "at": 593.2,
+   "label": "Reversible",
+   "hook": "Every repair has to come off again"
+  },
+  {
+   "at": 833.2,
+   "label": "Step one",
+   "hook": "First job: lift 150 years of grime"
+  }
+ ],
+ "source": {
+  "spec": "ia:ArtConservation_201305/Art Conservation.mp4",
+  "page": "https://archive.org/details/ArtConservation_201305",
+  "media": "https://archive.org/download/ArtConservation_201305/Art%20Conservation.mp4",
+  "title": "A Talk by Nina Roth-Wells, Painting Conservator",
+  "creator": "Bob MacGregor and Patti Mikkelson",
+  "license": "Public Domain",
+  "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "credited_as": "Bob MacGregor and Patti Mikkelson",
+  "license_checked_utc": "2026-12-28T22:54:55Z",
+  "featured_clip_start": 593.2,
+  "featured_clip_end": 619.17,
+  "crop_x": 0.42
+ },
+ "words": [
+  {
+   "w": "So",
+   "s": 0.0,
+   "e": 0.34
+  },
+  {
+   "w": "it's",
+   "s": 0.34,
+   "e": 0.66
+  },
+  {
+   "w": "a",
+   "s": 0.66,
+   "e": 0.74
+  },
+  {
+   "w": "very",
+   "s": 0.74,
+   "e": 1.0
+  },
+  {
+   "w": "involved",
+   "s": 1.0,
+   "e": 1.6
+  },
+  {
+   "w": "process,",
+   "s": 1.6,
+   "e": 2.46
+  },
+  {
+   "w": "and",
+   "s": 2.96,
+   "e": 6.7
+  },
+  {
+   "w": "also",
+   "s": 6.7,
+   "e": 7.82
+  },
+  {
+   "w": "there's",
+   "s": 7.82,
+   "e": 8.7
+  },
+  {
+   "w": "a",
+   "s": 8.7,
+   "e": 8.78
+  },
+  {
+   "w": "lot",
+   "s": 8.78,
+   "e": 8.9
+  },
+  {
+   "w": "of",
+   "s": 8.9,
+   "e": 9.02
+  },
+  {
+   "w": "training",
+   "s": 9.02,
+   "e": 9.28
+  },
+  {
+   "w": "and",
+   "s": 9.28,
+   "e": 9.7
+  },
+  {
+   "w": "a",
+   "s": 9.7,
+   "e": 9.8
+  },
+  {
+   "w": "lot",
+   "s": 9.8,
+   "e": 9.98
+  },
+  {
+   "w": "of",
+   "s": 9.98,
+   "e": 10.32
+  },
+  {
+   "w": "chemistry",
+   "s": 10.32,
+   "e": 11.78
+  },
+  {
+   "w": "involved",
+   "s": 11.78,
+   "e": 12.38
+  },
+  {
+   "w": "in",
+   "s": 12.38,
+   "e": 12.6
+  },
+  {
+   "w": "material",
+   "s": 12.6,
+   "e": 12.9
+  },
+  {
+   "w": "science.",
+   "s": 12.9,
+   "e": 13.34
+  },
+  {
+   "w": "And",
+   "s": 14.3,
+   "e": 14.32
+  },
+  {
+   "w": "one",
+   "s": 14.32,
+   "e": 14.54
+  },
+  {
+   "w": "of",
+   "s": 14.54,
+   "e": 14.68
+  },
+  {
+   "w": "the",
+   "s": 14.68,
+   "e": 14.76
+  },
+  {
+   "w": "other",
+   "s": 14.76,
+   "e": 14.98
+  },
+  {
+   "w": "things",
+   "s": 14.98,
+   "e": 15.22
+  },
+  {
+   "w": "that's",
+   "s": 15.22,
+   "e": 15.46
+  },
+  {
+   "w": "very",
+   "s": 15.46,
+   "e": 15.64
+  },
+  {
+   "w": "important",
+   "s": 15.64,
+   "e": 15.98
+  },
+  {
+   "w": "to",
+   "s": 15.98,
+   "e": 16.18
+  },
+  {
+   "w": "me",
+   "s": 16.18,
+   "e": 16.28
+  },
+  {
+   "w": "as",
+   "s": 16.28,
+   "e": 16.4
+  },
+  {
+   "w": "a",
+   "s": 16.4,
+   "e": 16.54
+  },
+  {
+   "w": "conservator",
+   "s": 16.54,
+   "e": 17.0
+  },
+  {
+   "w": "is",
+   "s": 17.0,
+   "e": 17.24
+  },
+  {
+   "w": "that",
+   "s": 17.24,
+   "e": 17.36
+  },
+  {
+   "w": "if",
+   "s": 17.36,
+   "e": 17.48
+  },
+  {
+   "w": "I",
+   "s": 17.48,
+   "e": 17.62
+  },
+  {
+   "w": "add",
+   "s": 17.62,
+   "e": 17.98
+  },
+  {
+   "w": "any",
+   "s": 17.98,
+   "e": 18.32
+  },
+  {
+   "w": "material",
+   "s": 18.32,
+   "e": 18.74
+  },
+  {
+   "w": "to",
+   "s": 18.74,
+   "e": 19.12
+  },
+  {
+   "w": "an",
+   "s": 19.12,
+   "e": 19.26
+  },
+  {
+   "w": "original",
+   "s": 19.26,
+   "e": 19.58
+  },
+  {
+   "w": "work",
+   "s": 19.58,
+   "e": 19.8
+  },
+  {
+   "w": "of",
+   "s": 19.8,
+   "e": 19.96
+  },
+  {
+   "w": "art,",
+   "s": 19.96,
+   "e": 20.26
+  },
+  {
+   "w": "it",
+   "s": 20.52,
+   "e": 20.6
+  },
+  {
+   "w": "has",
+   "s": 20.6,
+   "e": 20.78
+  },
+  {
+   "w": "to",
+   "s": 20.78,
+   "e": 20.92
+  },
+  {
+   "w": "be",
+   "s": 20.92,
+   "e": 21.06
+  },
+  {
+   "w": "what's",
+   "s": 21.06,
+   "e": 21.28
+  },
+  {
+   "w": "called",
+   "s": 21.28,
+   "e": 21.52
+  },
+  {
+   "w": "reversible,",
+   "s": 21.52,
+   "e": 21.98
+  },
+  {
+   "w": "which",
+   "s": 22.28,
+   "e": 22.4
+  },
+  {
+   "w": "means",
+   "s": 22.4,
+   "e": 22.58
+  },
+  {
+   "w": "you",
+   "s": 22.58,
+   "e": 22.72
+  },
+  {
+   "w": "can",
+   "s": 22.72,
+   "e": 22.88
+  },
+  {
+   "w": "take",
+   "s": 22.88,
+   "e": 23.16
+  },
+  {
+   "w": "it",
+   "s": 23.16,
+   "e": 23.34
+  },
+  {
+   "w": "off",
+   "s": 23.34,
+   "e": 23.8
+  },
+  {
+   "w": "without",
+   "s": 23.8,
+   "e": 24.8
+  },
+  {
+   "w": "harming",
+   "s": 24.8,
+   "e": 25.14
+  },
+  {
+   "w": "the",
+   "s": 25.14,
+   "e": 25.36
+  },
+  {
+   "w": "original.",
+   "s": 25.36,
+   "e": 25.62
+  }
+ ]
+}
