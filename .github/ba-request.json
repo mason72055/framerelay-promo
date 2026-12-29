@@ -1,43 +1,19 @@
 {
- "mode": "build",
- "builds": [
-  {
-   "style": "showcase",
-   "out": "videos/showcase",
-   "strict": false,
-   "name": "sc-17-conservator",
-   "source": "ia:ArtConservation_201305/Art Conservation.mp4",
-   "credit": "Bob MacGregor and Patti Mikkelson",
-   "kind": "talk",
-   "crop_x": 0.42,
-   "hook_top": 230,
-   "moments": [
-    {
-     "label": "The whole piece",
-     "hook": "Treat the whole object, not just the paint",
-     "clip_start": 565.2,
-     "clip_end": 593.2,
-     "lead": 2.0
-    },
-    {
-     "label": "Reversible",
-     "hook": "Every repair has to come off again",
-     "clip_start": 593.2,
-     "clip_end": 619.2,
-     "feature": true,
-     "start_text": "So it's a very",
-     "end_after": "harming the original",
-     "min_s": 6,
-     "max_s": 30
-    },
-    {
-     "label": "Step one",
-     "hook": "First job: lift 150 years of grime",
-     "clip_start": 831.2,
-     "clip_end": 852.2,
-     "lead": 2.0
-    }
-   ]
-  }
- ]
+ "mode": "scout",
+ "loose": true,
+ "quote_min_s": 6,
+ "quote_max_s": 30,
+ "min_minutes": 5,
+ "max": 11,
+ "rows": 10,
+ "inspect": 11,
+ "transcribe_from_minute": 1,
+ "transcribe_minutes": 20,
+ "max_quotes": 25,
+ "terms": [],
+ "ia_queries": [
+  "identifier:(\"Farmers_Talk_-_Gerald_Wilcox\" OR \"Farmers_Talk_-_Orb_Weaver_Farm\" OR \"Farmers_Talk_-_Salvation_Farms\" OR \"Two_Towns_Garden_Tour_-_Jan_de_Vries\" OR \"Two_Towns_Garden_Tour_-_J._Brooks_Buxton\" OR \"Two_Towns_GardenTour_-_Cynthia_Seybolt\")",
+  "identifier:(\"snafuinfinitypublic-science_oragami-CL19\" OR \"snafuinfinitycontemp-science_dark-age-universe-CL19\" OR \"contemp-science_DNA-in-Cells-CL19\" OR \"Memory_Map_-_Bridge_Street\" OR \"HIDDENTREASURES57\")"
+ ],
+ "skip": []
 }
