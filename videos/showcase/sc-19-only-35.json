@@ -1,0 +1,318 @@
+{
+ "name": "sc-19-only-35",
+ "style": "showcase",
+ "file": "videos/showcase/sc-19-only-35.mp4",
+ "seconds": 26.0,
+ "caption": "One 59-minute talk, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Patti Mikkelsen and Richard Erwin, Public Domain. framerelay.app",
+ "yt_title": "One long talk, 3 ready-to-post clips #shorts",
+ "captions_text": "we only knew about 35 stones in Eastern Cemetery that had been carved by Bartlett Adams, who we'll learn in a moment, our resident stonecutter. And as I sort of looked at those stones and I said, well, wait a minute, I've seen that design down another row. I know there's more than 35.",
+ "cutaways_in_clip": [
+  [
+   0.0,
+   1.1
+  ]
+ ],
+ "moments": [
+  {
+   "at": 234.8,
+   "label": "The hunt",
+   "hook": "Only 35 stones? He knew there were more"
+  },
+  {
+   "at": 364.1,
+   "label": "The count",
+   "hook": "From 35 stones to almost 700"
+  },
+  {
+   "at": 673.4,
+   "label": "Slate vs marble",
+   "hook": "Why the older stones look better"
+  }
+ ],
+ "source": {
+  "spec": "ia:BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+  "page": "https://archive.org/details/BartlettAdamsStoneCutter",
+  "media": "https://archive.org/download/BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+  "title": "Bartlett Adams: Stone Cutter",
+  "creator": "Patti Mikkelsen, Richard Erwin",
+  "license": "Public Domain",
+  "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "credited_as": "Patti Mikkelsen and Richard Erwin",
+  "license_checked_utc": "2026-12-29T19:58:24Z",
+  "featured_clip_start": 234.85,
+  "featured_clip_end": 252.84,
+  "crop_x": 0.45
+ },
+ "words": [
+  {
+   "w": "we",
+   "s": 0.15000000000000036,
+   "e": 0.25
+  },
+  {
+   "w": "only",
+   "s": 0.25,
+   "e": 0.4300000000000006
+  },
+  {
+   "w": "knew",
+   "s": 0.4300000000000006,
+   "e": 0.6500000000000004
+  },
+  {
+   "w": "about",
+   "s": 0.6500000000000004,
+   "e": 1.0100000000000007
+  },
+  {
+   "w": "35",
+   "s": 1.0100000000000007,
+   "e": 1.71
+  },
+  {
+   "w": "stones",
+   "s": 1.71,
+   "e": 2.2300000000000004
+  },
+  {
+   "w": "in",
+   "s": 2.2300000000000004,
+   "e": 2.7300000000000004
+  },
+  {
+   "w": "Eastern",
+   "s": 2.7300000000000004,
+   "e": 2.99
+  },
+  {
+   "w": "Cemetery",
+   "s": 2.99,
+   "e": 3.5500000000000007
+  },
+  {
+   "w": "that",
+   "s": 3.5500000000000007,
+   "e": 4.550000000000001
+  },
+  {
+   "w": "had",
+   "s": 4.550000000000001,
+   "e": 4.65
+  },
+  {
+   "w": "been",
+   "s": 4.65,
+   "e": 4.77
+  },
+  {
+   "w": "carved",
+   "s": 4.77,
+   "e": 5.050000000000001
+  },
+  {
+   "w": "by",
+   "s": 5.050000000000001,
+   "e": 5.27
+  },
+  {
+   "w": "Bartlett",
+   "s": 5.27,
+   "e": 5.630000000000001
+  },
+  {
+   "w": "Adams,",
+   "s": 5.630000000000001,
+   "e": 5.99
+  },
+  {
+   "w": "who",
+   "s": 6.25,
+   "e": 6.370000000000001
+  },
+  {
+   "w": "we'll",
+   "s": 6.370000000000001,
+   "e": 7.23
+  },
+  {
+   "w": "learn",
+   "s": 7.23,
+   "e": 7.390000000000001
+  },
+  {
+   "w": "in",
+   "s": 7.390000000000001,
+   "e": 7.530000000000001
+  },
+  {
+   "w": "a",
+   "s": 7.530000000000001,
+   "e": 7.65
+  },
+  {
+   "w": "moment,",
+   "s": 7.65,
+   "e": 7.870000000000001
+  },
+  {
+   "w": "our",
+   "s": 8.01,
+   "e": 8.09
+  },
+  {
+   "w": "resident",
+   "s": 8.09,
+   "e": 8.41
+  },
+  {
+   "w": "stonecutter.",
+   "s": 8.41,
+   "e": 9.05
+  },
+  {
+   "w": "And",
+   "s": 9.73,
+   "e": 9.89
+  },
+  {
+   "w": "as",
+   "s": 9.89,
+   "e": 10.07
+  },
+  {
+   "w": "I",
+   "s": 10.07,
+   "e": 10.290000000000001
+  },
+  {
+   "w": "sort",
+   "s": 10.290000000000001,
+   "e": 10.69
+  },
+  {
+   "w": "of",
+   "s": 10.69,
+   "e": 10.81
+  },
+  {
+   "w": "looked",
+   "s": 10.81,
+   "e": 10.97
+  },
+  {
+   "w": "at",
+   "s": 10.97,
+   "e": 11.31
+  },
+  {
+   "w": "those",
+   "s": 11.31,
+   "e": 12.01
+  },
+  {
+   "w": "stones",
+   "s": 12.01,
+   "e": 12.410000000000002
+  },
+  {
+   "w": "and",
+   "s": 12.410000000000002,
+   "e": 12.790000000000001
+  },
+  {
+   "w": "I",
+   "s": 12.790000000000001,
+   "e": 12.910000000000002
+  },
+  {
+   "w": "said,",
+   "s": 12.910000000000002,
+   "e": 13.090000000000002
+  },
+  {
+   "w": "well,",
+   "s": 13.15,
+   "e": 13.250000000000002
+  },
+  {
+   "w": "wait",
+   "s": 13.250000000000002,
+   "e": 13.430000000000001
+  },
+  {
+   "w": "a",
+   "s": 13.430000000000001,
+   "e": 13.49
+  },
+  {
+   "w": "minute,",
+   "s": 13.49,
+   "e": 13.570000000000002
+  },
+  {
+   "w": "I've",
+   "s": 13.610000000000001,
+   "e": 13.790000000000001
+  },
+  {
+   "w": "seen",
+   "s": 13.790000000000001,
+   "e": 13.950000000000001
+  },
+  {
+   "w": "that",
+   "s": 13.950000000000001,
+   "e": 14.19
+  },
+  {
+   "w": "design",
+   "s": 14.19,
+   "e": 14.709999999999999
+  },
+  {
+   "w": "down",
+   "s": 14.709999999999999,
+   "e": 15.770000000000001
+  },
+  {
+   "w": "another",
+   "s": 15.770000000000001,
+   "e": 16.39
+  },
+  {
+   "w": "row.",
+   "s": 16.39,
+   "e": 16.689999999999998
+  },
+  {
+   "w": "I",
+   "s": 16.689999999999998,
+   "e": 16.93
+  },
+  {
+   "w": "know",
+   "s": 16.93,
+   "e": 17.090000000000003
+  },
+  {
+   "w": "there's",
+   "s": 17.090000000000003,
+   "e": 17.33
+  },
+  {
+   "w": "more",
+   "s": 17.33,
+   "e": 17.490000000000002
+  },
+  {
+   "w": "than",
+   "s": 17.490000000000002,
+   "e": 17.65
+  },
+  {
+   "w": "35.",
+   "s": 17.65,
+   "e": 17.990000000000002
+  }
+ ]
+}

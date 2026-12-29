@@ -1,0 +1,388 @@
+{
+ "name": "sc-21-slate-marble",
+ "style": "showcase",
+ "file": "videos/showcase/sc-21-slate-marble.mp4",
+ "seconds": 28.7,
+ "caption": "One 59-minute talk, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Patti Mikkelsen and Richard Erwin, Public Domain. framerelay.app",
+ "yt_title": "One long talk, 3 ready-to-post clips #shorts",
+ "captions_text": "much easier to carve. The material is much softer, so the stone cutters started to prefer this material because they could carve it more quickly and easily, but unfortunately much more susceptible to weathering. So if you go into an early cemetery, a lot of times what you see is a mix of slate and marble, and although the slate stones are older, they're in much better shape.",
+ "cutaways_in_clip": [
+  [
+   0.0,
+   0.8
+  ]
+ ],
+ "moments": [
+  {
+   "at": 233.7,
+   "label": "The hunt",
+   "hook": "Only 35 stones? He knew there were more"
+  },
+  {
+   "at": 671.1,
+   "label": "Slate vs marble",
+   "hook": "Why the older stones look better"
+  },
+  {
+   "at": 985.6,
+   "label": "The only one",
+   "hook": "The only stone cutter in town"
+  }
+ ],
+ "source": {
+  "spec": "ia:BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+  "page": "https://archive.org/details/BartlettAdamsStoneCutter",
+  "media": "https://archive.org/download/BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+  "title": "Bartlett Adams: Stone Cutter",
+  "creator": "Patti Mikkelsen, Richard Erwin",
+  "license": "Public Domain",
+  "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "credited_as": "Patti Mikkelsen and Richard Erwin",
+  "license_checked_utc": "2026-12-29T20:05:34Z",
+  "featured_clip_start": 671.06,
+  "featured_clip_end": 691.74,
+  "crop_x": 0.38
+ },
+ "words": [
+  {
+   "w": "much",
+   "s": 0.11999999999999988,
+   "e": 0.45999999999999996
+  },
+  {
+   "w": "easier",
+   "s": 0.45999999999999996,
+   "e": 1.2599999999999998
+  },
+  {
+   "w": "to",
+   "s": 1.2599999999999998,
+   "e": 1.46
+  },
+  {
+   "w": "carve.",
+   "s": 1.46,
+   "e": 1.88
+  },
+  {
+   "w": "The",
+   "s": 2.04,
+   "e": 2.1
+  },
+  {
+   "w": "material",
+   "s": 2.1,
+   "e": 2.4
+  },
+  {
+   "w": "is",
+   "s": 2.4,
+   "e": 2.58
+  },
+  {
+   "w": "much",
+   "s": 2.58,
+   "e": 2.7399999999999998
+  },
+  {
+   "w": "softer,",
+   "s": 2.7399999999999998,
+   "e": 3.32
+  },
+  {
+   "w": "so",
+   "s": 3.6,
+   "e": 3.8000000000000003
+  },
+  {
+   "w": "the",
+   "s": 3.8000000000000003,
+   "e": 3.9599999999999995
+  },
+  {
+   "w": "stone",
+   "s": 3.9599999999999995,
+   "e": 4.199999999999999
+  },
+  {
+   "w": "cutters",
+   "s": 4.199999999999999,
+   "e": 4.52
+  },
+  {
+   "w": "started",
+   "s": 4.52,
+   "e": 4.859999999999999
+  },
+  {
+   "w": "to",
+   "s": 4.859999999999999,
+   "e": 5.0600000000000005
+  },
+  {
+   "w": "prefer",
+   "s": 5.0600000000000005,
+   "e": 5.5
+  },
+  {
+   "w": "this",
+   "s": 5.5,
+   "e": 5.880000000000001
+  },
+  {
+   "w": "material",
+   "s": 5.880000000000001,
+   "e": 6.24
+  },
+  {
+   "w": "because",
+   "s": 6.24,
+   "e": 6.52
+  },
+  {
+   "w": "they",
+   "s": 6.52,
+   "e": 6.68
+  },
+  {
+   "w": "could",
+   "s": 6.68,
+   "e": 6.82
+  },
+  {
+   "w": "carve",
+   "s": 6.82,
+   "e": 7.139999999999999
+  },
+  {
+   "w": "it",
+   "s": 7.139999999999999,
+   "e": 7.26
+  },
+  {
+   "w": "more",
+   "s": 7.26,
+   "e": 7.42
+  },
+  {
+   "w": "quickly",
+   "s": 7.42,
+   "e": 7.639999999999999
+  },
+  {
+   "w": "and",
+   "s": 7.639999999999999,
+   "e": 7.859999999999999
+  },
+  {
+   "w": "easily,",
+   "s": 7.859999999999999,
+   "e": 8.26
+  },
+  {
+   "w": "but",
+   "s": 8.78,
+   "e": 8.959999999999999
+  },
+  {
+   "w": "unfortunately",
+   "s": 8.959999999999999,
+   "e": 9.54
+  },
+  {
+   "w": "much",
+   "s": 9.54,
+   "e": 10.2
+  },
+  {
+   "w": "more",
+   "s": 10.2,
+   "e": 10.42
+  },
+  {
+   "w": "susceptible",
+   "s": 10.42,
+   "e": 10.86
+  },
+  {
+   "w": "to",
+   "s": 10.86,
+   "e": 11.2
+  },
+  {
+   "w": "weathering.",
+   "s": 11.2,
+   "e": 11.719999999999999
+  },
+  {
+   "w": "So",
+   "s": 12.139999999999999,
+   "e": 12.16
+  },
+  {
+   "w": "if",
+   "s": 12.16,
+   "e": 12.299999999999999
+  },
+  {
+   "w": "you",
+   "s": 12.299999999999999,
+   "e": 12.42
+  },
+  {
+   "w": "go",
+   "s": 12.42,
+   "e": 12.559999999999999
+  },
+  {
+   "w": "into",
+   "s": 12.559999999999999,
+   "e": 12.719999999999999
+  },
+  {
+   "w": "an",
+   "s": 12.719999999999999,
+   "e": 12.84
+  },
+  {
+   "w": "early",
+   "s": 12.84,
+   "e": 13.1
+  },
+  {
+   "w": "cemetery,",
+   "s": 13.1,
+   "e": 13.54
+  },
+  {
+   "w": "a",
+   "s": 13.66,
+   "e": 13.74
+  },
+  {
+   "w": "lot",
+   "s": 13.74,
+   "e": 13.879999999999999
+  },
+  {
+   "w": "of",
+   "s": 13.879999999999999,
+   "e": 14.0
+  },
+  {
+   "w": "times",
+   "s": 14.0,
+   "e": 14.2
+  },
+  {
+   "w": "what",
+   "s": 14.2,
+   "e": 14.36
+  },
+  {
+   "w": "you",
+   "s": 14.36,
+   "e": 14.5
+  },
+  {
+   "w": "see",
+   "s": 14.5,
+   "e": 14.84
+  },
+  {
+   "w": "is",
+   "s": 14.84,
+   "e": 15.38
+  },
+  {
+   "w": "a",
+   "s": 15.38,
+   "e": 15.519999999999998
+  },
+  {
+   "w": "mix",
+   "s": 15.519999999999998,
+   "e": 15.679999999999998
+  },
+  {
+   "w": "of",
+   "s": 15.679999999999998,
+   "e": 15.92
+  },
+  {
+   "w": "slate",
+   "s": 15.92,
+   "e": 16.220000000000002
+  },
+  {
+   "w": "and",
+   "s": 16.220000000000002,
+   "e": 16.48
+  },
+  {
+   "w": "marble,",
+   "s": 16.48,
+   "e": 16.880000000000003
+  },
+  {
+   "w": "and",
+   "s": 17.400000000000002,
+   "e": 17.6
+  },
+  {
+   "w": "although",
+   "s": 17.6,
+   "e": 17.92
+  },
+  {
+   "w": "the",
+   "s": 17.92,
+   "e": 18.1
+  },
+  {
+   "w": "slate",
+   "s": 18.1,
+   "e": 18.400000000000002
+  },
+  {
+   "w": "stones",
+   "s": 18.400000000000002,
+   "e": 18.720000000000002
+  },
+  {
+   "w": "are",
+   "s": 18.720000000000002,
+   "e": 18.96
+  },
+  {
+   "w": "older,",
+   "s": 18.96,
+   "e": 19.44
+  },
+  {
+   "w": "they're",
+   "s": 19.44,
+   "e": 19.740000000000002
+  },
+  {
+   "w": "in",
+   "s": 19.740000000000002,
+   "e": 19.82
+  },
+  {
+   "w": "much",
+   "s": 19.82,
+   "e": 19.96
+  },
+  {
+   "w": "better",
+   "s": 19.96,
+   "e": 20.18
+  },
+  {
+   "w": "shape.",
+   "s": 20.18,
+   "e": 20.5
+  }
+ ]
+}
