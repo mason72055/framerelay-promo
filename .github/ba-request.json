@@ -1,18 +1,233 @@
 {
- "mode": "scout",
- "loose": true,
- "quote_min_s": 6,
- "quote_max_s": 30,
- "min_minutes": 5,
- "max": 7,
- "rows": 10,
- "inspect": 7,
- "transcribe_from_minute": 1,
- "transcribe_minutes": 25,
- "max_quotes": 30,
- "terms": [],
- "ia_queries": [
-  "identifier:(CharlesDurfeeCabinetMaker OR MaineMadeAutomobiles OR WoolwichMaineTownClock OR PreservingHorseDrawnVehicles OR PreservingHorseDrawnVehiclesPart2 OR PreservingHorseDrawnVehiclesPart3 OR BartlettAdamsStoneCutter)"
- ],
- "skip": []
+ "mode": "build",
+ "builds": [
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-18-chairs",
+   "source": "ia:CharlesDurfeeCabinetMaker/CharlesDurfeeCabinetMaker.mp4",
+   "credit": "Woolwich Channel 12",
+   "kind": "tour",
+   "crop_x": 0.59,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "Square holes",
+     "hook": "The machine that cuts square holes",
+     "clip_start": 510.6,
+     "clip_end": 539.6,
+     "lead": 2.0
+    },
+    {
+     "label": "No glue",
+     "hook": "Why old chairs fall apart",
+     "clip_start": 838,
+     "clip_end": 867,
+     "feature": true,
+     "start_text": "We all know about",
+     "end_after": "so that they can move",
+     "min_s": 6,
+     "max_s": 30
+    },
+    {
+     "label": "The showpiece",
+     "hook": "A slimmed-down Windsor chair",
+     "clip_start": 865.8,
+     "clip_end": 890.2,
+     "lead": 2.0
+    }
+   ]
+  },
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-19-only-35",
+   "source": "ia:BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+   "credit": "Patti Mikkelsen and Richard Erwin",
+   "kind": "talk",
+   "crop_x": 0.45,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "The hunt",
+     "hook": "Only 35 stones? He knew there were more",
+     "clip_start": 230,
+     "clip_end": 257,
+     "feature": true,
+     "start_text": "When I joined the",
+     "end_after": "more than 35",
+     "min_s": 6,
+     "max_s": 30
+    },
+    {
+     "label": "The count",
+     "hook": "From 35 stones to almost 700",
+     "clip_start": 362.1,
+     "clip_end": 391.9,
+     "lead": 2.0
+    },
+    {
+     "label": "Slate vs marble",
+     "hook": "Why the older stones look better",
+     "clip_start": 671.4,
+     "clip_end": 693.7,
+     "lead": 2.0
+    }
+   ]
+  },
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-20-square-holes",
+   "source": "ia:CharlesDurfeeCabinetMaker/CharlesDurfeeCabinetMaker.mp4",
+   "credit": "Woolwich Channel 12",
+   "kind": "tour",
+   "crop_x": 0.45,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "The workbench",
+     "hook": "The most important part of the shop",
+     "clip_start": 158,
+     "clip_end": 170,
+     "lead": 2.0
+    },
+    {
+     "label": "Square holes",
+     "hook": "The machine that cuts square holes",
+     "clip_start": 509,
+     "clip_end": 541,
+     "feature": true,
+     "start_text": "This is actually cutting",
+     "end_after": "pieces of wood together",
+     "min_s": 6,
+     "max_s": 30
+    },
+    {
+     "label": "Raised panel",
+     "hook": "How a door panel floats free",
+     "clip_start": 644,
+     "clip_end": 670.7,
+     "lead": 2.0
+    }
+   ]
+  },
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-21-slate-marble",
+   "source": "ia:BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+   "credit": "Patti Mikkelsen and Richard Erwin",
+   "kind": "talk",
+   "crop_x": 0.45,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "The hunt",
+     "hook": "Only 35 stones? He knew there were more",
+     "clip_start": 231.7,
+     "clip_end": 253.6,
+     "lead": 2.0
+    },
+    {
+     "label": "Slate vs marble",
+     "hook": "Why the older stones look better",
+     "clip_start": 670,
+     "clip_end": 697,
+     "feature": true,
+     "start_text": "Much easier to carve",
+     "end_after": "in much better shape",
+     "min_s": 6,
+     "max_s": 30
+    },
+    {
+     "label": "The only one",
+     "hook": "The only stone cutter in town",
+     "clip_start": 983.6,
+     "clip_end": 1005.6,
+     "lead": 2.0
+    }
+   ]
+  },
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-22-bathtub-sleigh",
+   "source": "ia:PreservingHorseDrawnVehiclesPart2/PreservingHorseDrawnVehiclesPart2.mp4",
+   "credit": "Richard Erwin, Patti Mikkelsen and Gary Harriman",
+   "kind": "tour",
+   "crop_x": 0.72,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "Left outside",
+     "hook": "What ruins an old carriage",
+     "clip_start": 461.6,
+     "clip_end": 488.6,
+     "lead": 2.0
+    },
+    {
+     "label": "Bathtub sleigh",
+     "hook": "They called it a bathtub sleigh",
+     "clip_start": 820,
+     "clip_end": 850,
+     "feature": true,
+     "start_text": "This is an interesting",
+     "end_after": "felted material",
+     "min_s": 6,
+     "max_s": 30
+    },
+    {
+     "label": "Family ride",
+     "hook": "How a whole family rode in winter",
+     "clip_start": 878.1,
+     "clip_end": 903.5,
+     "lead": 2.0
+    }
+   ]
+  },
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-23-backdated",
+   "source": "ia:BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+   "credit": "Patti Mikkelsen and Richard Erwin",
+   "kind": "talk",
+   "crop_x": 0.42,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "The only one",
+     "hook": "The only stone cutter in town",
+     "clip_start": 983.6,
+     "clip_end": 1005.6,
+     "lead": 2.0
+    },
+    {
+     "label": "Backdated",
+     "hook": "Why some gravestones are backdated",
+     "clip_start": 1012,
+     "clip_end": 1043,
+     "feature": true,
+     "start_text": "There were so many",
+     "end_after": "somebody that passed away",
+     "min_s": 6,
+     "max_s": 30
+    },
+    {
+     "label": "Slate vs marble",
+     "hook": "Why the older stones look better",
+     "clip_start": 671.4,
+     "clip_end": 693.7,
+     "lead": 2.0
+    }
+   ]
+  }
+ ]
 }
