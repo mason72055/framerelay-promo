@@ -1,0 +1,394 @@
+[   60.0] and Sherlock Jr. with Buster Keaton.
+[   62.6] So without further ado, I will hand you over
+[   65.2] to Yvonne Stapp from Science for the Public.
+[   68.5] Thank you very much.
+[   71.4] Good evening and thank you all for coming out.
+[   74.9] I'm Yvonne Stapp for Science for the Public
+[   77.4] and I welcome you to tonight's lecture
+[   79.5] at the Robins Library sponsored by Friends
+[   82.4] of the Robins Library.
+[   84.1] Our speaker is Yane Condev and he is a professor
+[   88.3] and chair of the Department of Physics
+[   90.4] at Brandeis University and I believe still co-director
+[   94.2] of the Brandeis Program in Quantitative Biology.
+[   97.0] He's here to explain a vitally important biological process
+[  102.4] how the DNA molecule is folded in the cell
+[  107.4] and why it's so important in medical
+[  110.0] and biological research.
+[  112.0] Dr. Condev received his PhD in theoretical physics
+[  115.9] from Cornell University in 1995.
+[  119.1] He then became postdoctoral fellow in physics
+[  121.8] at Brown University and then a member of the School
+[  124.9] of Mathematics at Princeton University Institute
+[  128.4] for Advanced Study and was a lecturer in physics
+[  131.9] at Princeton before joining the physics department
+[  135.2] at Brandeis in 2000.
+[  138.0] Dr. Condev has received numerous awards
+[  140.8] for both his research and his teaching
+[  143.4] including a National Science Foundation career award
+[  147.5] and that's the acronym and the Catrell Scholar Award.
+[  152.2] This year he was named one of 15 Howard Hughes Medical Institute
+[  158.0] select professors in the nation.
+[  160.6] He is also co-author of a major textbook in biophysics,
+[  167.2] the physical biology of the cell, his co-author.
+[  170.8] We appreciate Dr. Condev's willingness
+[  173.5] to explain this very significant work
+[  176.8] to the general public tonight
+[  178.7] and it is a great honor to welcome him.
+[  188.0] Thanks, Yvonne and thanks to the library for inviting me
+[  192.2] and thank you all for coming out
+[  195.1] to hopefully be entertained by a little bit of science
+[  199.6] that I personally find very exciting
+[  202.2] and hopefully I will kind of be able
+[  204.4] to convey some of that excitement to you tonight.
+[  208.5] So let's see, so everyone's familiar with DNA
+[  211.2] and I mean, everyone's heard the concept of the Genome
+[  215.2] and the genetic code, is that correct?
+[  217.3] Yeah, okay, good.
+[  218.4] So as Yvonne said, I'm a physicist
+[  222.4] and the other thing I'd like to sort of convey to you
+[  224.9] is the idea that there's a lot of physicists
+[  228.4] getting involved in trying to answer
+[  231.0] fundamental biological questions
+[  233.2] and it's a very sort of exciting time in science
+[  235.3] where there's a lot of cross-stock
+[  236.6] between physics, biology, chemistry, computer science
+[  239.4] and hopefully you'll see some of that
+[  241.3] during today's presentation as well.
+[  243.8] So I think it was to be familiar with the idea
+[  246.4] of the genome and the DNA as being sort of a series
+[  250.5] of these letters and somehow these letters encode
+[  254.2] the information that the cell needs
+[  256.5] in order to do its thing.
+[  258.3] But on the other hand, DNA is also a molecule
+[  261.2] meaning it has sort of physical properties
+[  263.6] like it's width which is about two nanometers
+[  267.3] and it can be very, very long.
+[  269.0] In fact, if you were to take all the DNA
+[  271.6] that's in every one of our cells
+[  273.1] and stretch it out and put all the sort of DNA
+[  277.1] in one long line, that line would be about three meters
+[  280.4] which is about that big, actually,
+[  283.0] sorry, what am I saying, that's a meter,
+[  285.8] so three of those.
+[  289.0] And so this then raises a question
+[  294.4] and what I'm gonna try to explain today tonight
+[  298.6] is sort of why this question is interesting
+[  302.8] and the question is the following.
+[  304.0] So you have something like a few meters of DNA
+[  307.7] and this long stringy molecule
+[  312.2] has to be folded up inside the cell.
+[  314.6] Now the problem is is that the cell
+[  316.6] or the compartment which contains the DNA
+[  319.4] is about a million times smaller.
+[  322.1] So in other words, the DNA has to be folded up
+[  324.8] about a million times over so that it can be,
+[  327.9] so it can fit inside the cell.
+[  329.9] And what scientists have been very interested
+[  333.3] for the past few decades is what is the folded nature,
+[  337.7] what is the nature of this folded state?
+[  339.5] And I'll explain what I mean by that.
+[  341.1] And are there any rules to this folding?
+[  343.3] Because one thing you can imagine
+[  344.7] is that the folded state of the DNA inside the cell
+[  348.4] could just be completely random,
+[  349.8] which is what you would get if you just took this string
+[  352.7] and you just sort of randomly sort of crunched it up
+[  356.3] and so that it fits inside my hand.
+[  358.9] And what we'll see, one of the sort of surprises
+[  361.2] that has come about over the last a few decades
+[  363.7] is that actually this folded state is not random,
+[  366.7] that there's patterns to it, there's regularities to it
+[  369.8] and these regularities are turning out to be important
+[  374.0] for the function of DNA.
+[  376.3] Okay, so that's a bit of an overview
+[  377.8] of what I'm gonna talk about tonight.
+[  380.0] But in order to get us there, I thought it'd be good
+[  382.4] if I gave you a little bit a sort of very short introduction
+[  386.3] to the history of genomes and this idea
+[  390.7] that there's this long stringy molecule in our cells
+[  394.4] that contains the blueprints of life.
+[  398.0] And okay, so if we start really far back,
+[  401.7] then there's sort of the prehistory
+[  404.6] of thinking about heredity and genes
+[  408.0] and that prehistory is essentially everything
+[  410.4] that comes before Gregor Mendel.
+[  413.1] And in some ways, if you think about sort of genetics
+[  418.2] and the idea of selecting certain genes
+[  423.7] is what would be sort of the modern version,
+[  426.6] the modern sort of state and selecting certain genes
+[  429.0] because they bestow certain useful quantities
+[  432.6] to the organisms, that idea goes back
+[  436.3] when humans first started sort of cultivating plants
+[  440.0] and crossbreeding animals.
+[  443.2] Of course, people didn't know what this sort
+[  446.0] of molecular basis obviously of that was,
+[  448.2] but certainly they sort of discovered the idea
+[  451.6] that if they kept plants with useful traits,
+[  454.6] then in the next generation, those traits would be present
+[  457.0] and they could sort of slowly develop sort of species
+[  460.5] that they could develop sort of plants
+[  463.5] that were useful in the sense that they produced useful results
+[  467.5] for human sort of needs.
+[  471.9] The first time people, I mean, so presumably people way back,
+[  475.1] you know, a few thousand years ago had been thinking
+[  479.2] about sort of these problems,
+[  481.0] but the first time it appears sort of in any kind of written form
+[  484.4] is not surprisingly in the time of the Greeks
+[  487.6] and sort of the, it was Hippocrates
+[  492.7] who thought about sort of the problem of heredity
+[  496.0] and he had this kind of proposal
+[  498.0] that there are these tiny particles for every part
+[  500.8] of the body and that each parent has these particles
+[  506.8] and then when an offspring is produced,
+[  508.7] there's a mixing of these particles
+[  510.5] and Aristotle had essentially a similar idea
+[  514.8] and all the ideas leading up to Mendel
+[  517.5] had sort of one basic component to them
+[  522.2] and that was the idea that sort of these traits
+[  525.8] that are inherited and you know, what people noticed
+[  528.3] is that offspring were often similar to parents
+[  531.2] and the idea was that somehow that the parents contained
+[  535.2] some kind of a substance like you can think of it as a fluid
+[  538.1] and then when you have the offspring,
+[  540.4] you get kind of mixing of these fluids
+[  542.1] so there's this idea of mixing of traits
+[  544.1] and so that the offspring come up sort of
+[  546.5] as mixed versions of parents
+[  549.4] and these ideas didn't really go very far
+[  554.1] and it was really sort of in the mid-1800s
+[  558.7] with the work of Gregor Mendel
+[  561.2] that really sort of modern understanding of genes
+[  564.0] and genetics comes to light
+[  568.1] and so if you kind of, some of the younger members
+[  573.2] of the audience probably sort of seen this very recently,
+[  576.1] some of you might have seen this many, many years ago
+[  579.2] but Mendel was sort of looking at peas,
+[  582.7] he was growing peas in a pea garden
+[  584.6] and then he was looking at sort of statistical properties
+[  588.4] or he was measuring how likely it was
+[  591.8] that in the next generation as he was growing peas
+[  595.0] in the next generation that the plants had certain properties
+[  598.2] that the parent plants had
+[  600.0] and by sort of analyzing the peas
+[  605.8] as they were going from one generation to the other,
+[  608.3] he came up with this key idea
+[  610.9] and the key idea was that there were some kind of,
+[  614.0] you can think of it as like atoms,
+[  615.3] they're called genes today,
+[  616.3] that there were some basic factors
+[  620.1] that could not be divided, that were sort of indivisible
+[  623.2] and that these factors contained that they carried traits
+[  626.6] and that these factors,
+[  627.7] then the parents carried these factors
+[  631.2] and it was these factors that were then sort of
+[  636.9] bestowed upon the offspring
+[  639.1] and that's sort of the idea of heredity.
+[  642.0] So this was kind of Mendel's key insight
+[  644.9] that there was in today's language
+[  647.0] that there was a gene in some sense
+[  649.2] that made the pods of the beans green versus yellow
+[  654.5] and then there was a gene or this little,
+[  657.4] this entity which he didn't know what it was
+[  659.8] that made the seeds either round or wrinkled
+[  663.4] or yellow or green or made the flowers purple or white.
+[  667.2] So this was kind of the basic insight of Mendel
+[  671.3] and then after Mendel's discoveries
+[  675.1] sort of the next 50 years or so,
+[  678.4] what we have is a period in science
+[  681.3] where people who are interested in this problem
+[  683.5] of heredity and what they're focusing on
+[  687.4] is the physical nature of the gene.
+[  689.6] So what is this particle?
+[  690.9] What is this thing that makes peas have seeds
+[  695.2] that are yellow versus green?
+[  697.6] And so the kind of the big breakthrough came then
+[  701.5] at the turn of the century,
+[  703.2] so only 40 years about later,
+[  705.3] where these two guys essentially proposed the idea
+[  709.3] that these things that people were seeing
+[  711.6] in microscopes called chromosomes,
+[  713.9] again, they didn't quite know what these things were,
+[  716.6] they were these stringy objects that you could see
+[  719.6] and that you can kind of color in the cells
+[  722.0] so that therefore the name chromosomes,
+[  725.0] that the idea was that somehow these contained the genes,
+[  728.8] that these contain these objects,
+[  730.9] these little stringy objects contain
+[  733.5] these fundamental particles of heredity
+[  737.3] that Mendel had discovered by studying peas.
+[  741.3] So it was then a couple of years later
+[  744.7] in at Columbia University in the lab of Thomas Hunt,
+[  747.6] Oregon, where this sort of chromosome hypothesis
+[  750.8] or chromosome idea, the idea that these entities
+[  755.5] in cells called chromosomes carry genes,
+[  757.6] it was essentially finally sort of proven
+[  761.0] by looking at various fruit flies
+[  765.3] and mutants of fruit flies with certain properties,
+[  768.4] again, very similar to the way that Mendel was looking
+[  771.6] at peas and looking at different properties of peas,
+[  775.1] what Morgan was doing was looking at fruit flies
+[  777.5] and was breeding fruit flies,
+[  779.0] and then he found fruit flies that had,
+[  782.4] for instance, short antenna,
+[  784.0] where in normal fruit flies you have long antenna,
+[  787.4] and then he found fruit flies that had black bodies
+[  790.2] where normally you have gray bodies,
+[  791.7] and so what he was discovering here
+[  794.3] was the fact that there were genes that controlled properties
+[  797.4] like the color of the body, the redness of the eyes,
+[  800.3] whether the wings were normal
+[  801.7] or they had these vestigial wings,
+[  805.1] and so what he was able to show is that these traits,
+[  810.0] well, these traits are determined by genes,
+[  813.9] and then he was able to show that these genes
+[  815.8] are created by chromosomes,
+[  817.1] and the way he was able to show that was to show
+[  819.5] that certain traits go with flies being male or female,
+[  823.2] and so the idea, and what people had observed
+[  826.3] was that the chromosomes in males and females were different,
+[  828.7] so then he made this logical connection
+[  831.4] that genes must reside on these chromosomes
+[  833.5] because the chromosomes are somehow related
+[  835.6] to whether the flies are male or female
+[  838.4] and the genes then, which are,
+[  841.0] because the genes are going with maleness or femaleness,
+[  843.7] they must also reside on chromosomes,
+[  845.7] and then, and this is sort of where
+[  848.3] we're going to take off in our story.
+[  850.6] One of his undergraduate students,
+[  852.8] this guy, Alfred Sturtiman,
+[  854.9] the story goes that he was working in Morgan's lab,
+[  857.2] pretty much blowing off all his schoolwork,
+[  859.6] and he had this kind of crazy idea at the time
+[  863.0] was to make a genetic map, so he had this idea
+[  865.8] that genes were somehow ordered on chromosomes
+[  868.2] because these chromosomes were stringy structures,
+[  872.1] so they were like under the microscope,
+[  874.5] they look like strings, so that naturally then,
+[  876.9] so then the idea was, well, if these genes sit on chromosomes,
+[  880.3] then you can ask if you have genes A, B, and C,
+[  883.4] which order do they go in?
+[  885.2] Like, if you start from one end, is it A, B, C,
+[  887.6] or is it C, B, A, so there's this,
+[  889.8] so if you're thinking about the chromosome
+[  892.0] as being a linear structure, then there's a sense
+[  894.7] in which you have an ordering of the genes,
+[  897.4] and so what Sturtiman figured out was the ordering
+[  901.0] of these genes that carried the different properties
+[  905.2] of the fruit fly,
+[  906.2] so he was able to say which gene is close
+[  908.7] to which other gene, and the way he did that
+[  912.1] was by looking at which of these properties
+[  915.3] of the fruit flies, which of these properties
+[  918.6] went together, okay, so he noticed that fruit flies
+[  922.6] that had, for instance, that had black body
+[  924.8] were occurring more often together with the trait
+[  928.7] that they had cinnabar eyes than a fruit fly
+[  931.6] that had a black body and brown eyes,
+[  933.5] so that then from that he was able to infer
+[  936.4] that the gene for cinnabar eyes and the gene for blackness
+[  939.4] were closer together along the chromosome
+[  941.6] than the black body and the brown eyes,
+[  944.0] and so he was able to make the first chromosome map
+[  946.2] in this way, a genetic map, and the genetic map
+[  950.2] is the idea of saying where on the chromosome
+[  954.5] the different genes reside, okay, so he wasn't able
+[  957.2] to tell you exactly, you know, first of all,
+[  959.6] this is in 1913, the idea that it's DNA
+[  962.7] that's really encoding the genes was not even formulated yet,
+[  966.2] but he was able to say, aha, there's this chromosome
+[  968.9] and this gene is here, this gene is closest to it,
+[  973.0] the next gene is further away, and so forth, okay,
+[  975.8] and that was the big breakthrough of sturdaman, right,
+[  979.7] so now let's fast forward, and what's really amazing
+[  983.9] about the history of biology, in particular molecular biology,
+[  987.8] is that things are happening really, really, really fast,
+[  992.0] like compared to the field that I sort of grew up in,
+[  995.2] which is physics, where if I were doing the history of physics,
+[  998.4] you know, maybe of history of modern physics,
+[ 1000.5] I would have to sort of talk about 500 years ago
+[ 1003.4] and talk about Galileo, and then talk about Newton,
+[ 1006.2] and then talk about, you know, or before Newton
+[ 1009.3] talk about Kepler, but the history is kind of very drawn out
+[ 1012.1] until we can't come to the modern era,
+[ 1014.0] where we're sort of finally getting to the point
+[ 1016.4] where we have all the kind of fundamental laws
+[ 1018.4] of physics under our belt, the history of biology
+[ 1021.6] modern biology sort of starts with Mendel and Darwin
+[ 1024.9] in the mid-1800s, and then in about, you know,
+[ 1028.9] in 150 years, it just covers insane amount of ground.
+[ 1034.3] I mean, it just goes really, really fast,
+[ 1036.1] and for our story today, a key event is 1953
+[ 1040.1] when Watson and Crick figured out the structure of DNA.
+[ 1043.4] Before Watson and Crick, others had done experiments
+[ 1046.4] that showed that DNA is the part of the chromosome
+[ 1050.2] that contains the gene, okay, and how this information
+[ 1057.1] is encoded in the DNA is now, you know,
+[ 1060.2] figured out eight years later by Crick
+[ 1061.9] and collaborators in 1961.
+[ 1064.2] By 1977, the entire genome of a virus is sequenced,
+[ 1068.4] which means that for this particular,
+[ 1070.8] for some virus, the sequence of these letters
+[ 1074.7] and these letters correspond to the basic elements
+[ 1077.8] of the DNA, which I'll tell you about,
+[ 1080.1] the whole sequence is known, and then the same thing
+[ 1084.5] is accomplished by 1996, so in a mere 20 years
+[ 1088.5] for a much more complicated organism like Baker's yeast.
+[ 1092.4] Two years later, we have a sequence of a worm,
+[ 1096.5] and only five years later, the human genome project
+[ 1099.6] is completed by government-sponsored
+[ 1103.8] and a private organization that's announced in 2003.
+[ 1107.2] And since 2003, you know, every other week,
+[ 1112.0] you end up opening up the New York Times
+[ 1114.3] or whatever paper, and you'll find a story
+[ 1117.5] about personal genomes, about how sequencing of genomes
+[ 1120.8] is gonna fundamentally change the face of medicine
+[ 1124.0] and that's where we're at today.
+[ 1127.7] Those fundamental changes have not quite yet occurred,
+[ 1130.8] and that's one of the things that I wanna talk about
+[ 1132.8] is what are the sort of issues that we face
+[ 1136.0] in really harnessing the power that we have
+[ 1139.4] in terms of getting these sequences.
+[ 1142.6] Okay, so let me now, so that's all kind of
+[ 1148.0] in a bit of an introduction,
+[ 1150.0] but now let me try to get into the heart of things.
+[ 1152.8] So what I wanna talk about today are maps, okay?
+[ 1157.1] And one way to think about science
+[ 1159.0] is to really think about maps.
+[ 1161.2] Mostly what science has done over the past few thousand years
+[ 1164.7] is make maps of things, okay?
+[ 1167.2] We make maps of things that we can't see,
+[ 1170.1] and that's really sort of one of the fundamentally
+[ 1173.7] amazing things about science.
+[ 1175.4] Like we've mapped out the world of atoms.
+[ 1177.5] We can't see an atom, we can't even see it
+[ 1179.4] in atom under a microscope.
+[ 1180.8] By doing various kinds of experiments,
+[ 1183.4] we've figured out what's the basis
+[ 1185.6] of the periodic table of elements.
+[ 1188.2] We've mapped out the universe.
+[ 1189.7] We know how old the universe is.
+[ 1191.3] We know a lot about how the universe was formed,
+[ 1193.9] but we cannot with our senses perceive the universe
+[ 1196.4] other than looking up at the night sky
+[ 1197.9] and getting some sense of it's really big out there.
+[ 1200.9] And what I'm talking about today
+[ 1202.5] is the mapping of the stuff that's in us,
+[ 1204.7] our cells, and more particularly within our cells,
+[ 1207.3] the DNA that is the blueprint,
+[ 1210.2] that it's the information that's needed
+[ 1214.1] in order to construct life,
+[ 1218.5] in order to make life possible.
+[ 1221.5] And so today I will talk a lot about maps.
+[ 1226.8] And here's a map of a part of the human genome.
+[ 1229.8] In fact, this is a map of chromosome 14,
+[ 1232.9] where each of the so-called nucleotides,
+[ 1237.1] and there's four of them, A, T, G, C,
+[ 1240.7] is colored with a different color.
+[ 1242.7] And you can find these kinds of maps online,
+[ 1245.8] and it's fun because they're these sort of discussion forums
+[ 1250.0] where people kind of gaze at these things
+[ 1251.8] and try to see some patterns.
+[ 1253.9] But leaving that aside,
+[ 1259.3] how big is the...

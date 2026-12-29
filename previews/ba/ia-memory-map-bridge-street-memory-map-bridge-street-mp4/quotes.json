@@ -1,0 +1,26 @@
+[
+ {
+  "start": 117.3,
+  "end": 142.0,
+  "text": "The buildings on Bridge Street have changed a lot over the many years of Bridge Streets existence, from the school to the post office. Pat Quinn recounts what he remembers. Where John's restaurant is, when I grew up, they sold Model T-fords downstairs and upstairs and sang what movies.",
+  "crop_x": 0.95,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 173.8,
+  "end": 197.3,
+  "text": "Where the beverage used to be, that was a first national store, then the telephone office was down a little further, and as you continue down the street here, this over here is the center was a blue-sealed rain ring, down where the town center is now.",
+  "crop_x": 0.69,
+  "hook_top": 900,
+  "face_frames": 2
+ },
+ {
+  "start": 499.8,
+  "end": 506.9,
+  "text": "There was two houses across the road. One of them had a chicken house with 250 chickens in it.",
+  "crop_x": 0.32,
+  "hook_top": 900,
+  "face_frames": 2
+ }
+]

@@ -1,601 +1,411 @@
 [
  {
-  "spec": "commons:File:James Taylor Auckland Museum and Wikimedia 2010-10-11 for Commons.webm",
-  "title": "James Taylor Auckland Museum and Wikimedia 2010-10-11 for Commons.webm",
-  "creator": "Tom Ackroyd",
-  "license": "CC0",
-  "minutes": 28,
-  "dir": "commons-file-james-taylor-auckland-museum-and-wikimedia-2010",
+  "spec": "ia:Two_Towns_Garden_Tour_-_Jan_de_Vries/Two_Towns_Garden_Tour_-_Jan_de_Vries.mp4",
+  "title": "Two Towns Garden Tour: Jan de Vries",
+  "creator": "MMCTV",
+  "license": "CC BY 3.0",
+  "minutes": 10,
+  "dir": "ia-two-towns-garden-tour-jan-de-vries-two-towns-garden-tour-",
+  "quotes": []
+ },
+ {
+  "spec": "ia:Two_Towns_Garden_Tour_-_J._Brooks_Buxton/Two_Towns_Garden_Tour_-_J._Brooks_Buxton.mp4",
+  "title": "Two Towns Garden Tour: J. Brooks Buxton",
+  "creator": "MMCTV",
+  "license": "CC BY 3.0",
+  "minutes": 13,
+  "dir": "ia-two-towns-garden-tour-j-brooks-buxton-two-towns-garden-to",
+  "quotes": []
+ },
+ {
+  "spec": "ia:Farmers_Talk_-_Gerald_Wilcox/Farmers_Talk_-_Gerald_Wilcox.mp4",
+  "title": "Farmers Talk: Gerald Wilcox",
+  "creator": "MMCTV",
+  "license": "CC BY 3.0",
+  "minutes": 39,
+  "dir": "ia-farmers-talk-gerald-wilcox-farmers-talk-gerald-wilcox-mp4",
   "quotes": [
    {
-    "start": 599.0,
-    "end": 628.4,
-    "text": "And we also have online cenotaph, which stands material off. There's also websites like Sketchfab where we can chat 3D models and we're increasingly working with internet archive, particularly via the art biodiversity heritage library. One of the reasons for our collection partnerships as well as growing collection engagement and making it, making it, is around making it more easy for users to be able to find material without necessarily having to come to Auckland Museum.",
-    "crop_x": 0.21,
+    "start": 473.1,
+    "end": 491.7,
+    "text": "We are trying to, but again it's the not being efficient in the everyday chores. It takes all day to do everyday chores, and so you can't take time off.",
+    "crop_x": 0.35,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 533.0,
+    "end": 553.4,
+    "text": "Right. And my oldest son has supported us in many ways, and he's come down to help us out time and again to do things. But he's very much for having this on the farm.",
+    "crop_x": 0.16,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 772.4,
+    "end": 798.3,
+    "text": "They just under so much stress because we brought them home in the first of August. And he stressed just, I just wouldn't have believed it as we experienced that. So then we reached a point in which the total milkshake that we're getting was going for organic grain. And so we finally said we can't afford this. And you were close to being certified. All we needed to do was get our somatic cell count.",
+    "crop_x": 0.37,
     "hook_top": 230,
     "face_frames": 2
    },
    {
-    "start": 838.2,
-    "end": 865.5,
-    "text": "Got a two or three hundred users of that already. So it's just a nice way, again, just another different way of getting collection material out to all sorts of different users. Another example here, so many of you probably have heard of the carried away, the bags exhibition that we held which closed, I think it was earlier this year. That was a massively popular exhibition featuring these incredible bags, basically, that were in the collection.",
-    "crop_x": 0.42,
+    "start": 799.5,
+    "end": 827.1,
+    "text": "So you had gone through a three year process of transitioning and so close you couldn't make it. Do you think that had you been able to? Do you think that might have put you in a different situation today or hard to say? Well, we didn't have a veterinary sport that was really close by. So I mean, made treating animals difficult. We didn't like the idea that if you treated your best favorite cow that you had to sell her.",
+    "crop_x": 0.38,
+    "hook_top": 230,
+    "face_frames": 2
+   },
+   {
+    "start": 835.6,
+    "end": 859.9,
+    "text": "So we and there's certain soil amendments like ammonium sulfate which are as an excellent source of nitrogen and sulfur and make sure crop biologically good. But organic standpoint, you can't use it. And so and then we just didn't have the time we needed to properly cultivate.",
+    "crop_x": 0.28,
+    "hook_top": 230,
+    "face_frames": 2
+   },
+   {
+    "start": 1071.5,
+    "end": 1097.2,
+    "text": "Well we've done that in the past we bought feed. We're probably a little divided this year. It's probably we'd probably keep more of the milk cows and get rid of the rest of the cows and keep the income. But we've got enough land it's just you know can we get it off now and get a second and third cut. Yeah. And will that corn come? Hopefully well. Yeah. Yeah. We're optimistic.",
+    "crop_x": 0.34,
     "hook_top": 230,
     "face_frames": 2
    }
   ]
  },
  {
-  "spec": "ia:JuneBatemanBlackInterviewKunzFamilyBernIdahoAndTheKunzFamily/JuneBatemanBlackInterview1992.mp4",
-  "title": "June Bateman Black Interview About The Kunz Family Dairies, Williamsburg, Caribou County, Idaho and Bern, Idaho.",
-  "creator": "Bruce James Black and JoAnn Black Price",
-  "license": "CC0",
-  "minutes": 16,
-  "dir": "ia-junebatemanblackinterviewkunzfamilybernidahoandthekunzfam",
+  "spec": "ia:Two_Towns_GardenTour_-_Cynthia_Seybolt/Two_Towns_GardenTour_-_Cynthia_Seybolt.mp4",
+  "title": "Two Towns Garden Tour: Cynthia Seybolt",
+  "creator": "MMCTV",
+  "license": "CC BY 3.0",
+  "minutes": 12,
+  "dir": "ia-two-towns-gardentour-cynthia-seybolt-two-towns-gardentour",
   "quotes": [
    {
-    "start": 70.9,
-    "end": 89.3,
-    "text": "Bern was irrelevant and so I grew up with people caring about me and interested in I see the family and we had lots of family get together so it was always fun.",
-    "crop_x": 0.42,
+    "start": 282.3,
+    "end": 308.7,
+    "text": "Yeah, yeah. I understand that this was pasture until into the 1950s and so it was all very new woods and full of raspberry canes and all that kind of stuff. Oh, it was secondary, yeah, yeah, yeah. And then how did it develop? So then you have all the trees cut and there you are. And there we were and we thought we're not going to mow all. This is bad for us, bad for the environment. There are better things to do with our time.",
+    "crop_x": 0.93,
+    "hook_top": 809,
+    "face_frames": 2
+   }
+  ]
+ },
+ {
+  "spec": "ia:Farmers_Talk_-_Orb_Weaver_Farm/Farmers_Talk_-_Orb_Weaver_Farm.mp4",
+  "title": "Farmers Talk: Orb Weaver Farm",
+  "creator": "MMCTV",
+  "license": "CC BY 3.0",
+  "minutes": 35,
+  "dir": "ia-farmers-talk-orb-weaver-farm-farmers-talk-orb-weaver-farm",
+  "quotes": [
+   {
+    "start": 503.3,
+    "end": 532.6,
+    "text": "We also thought that there'd be tons of people doing what we were one to do We thought oh, you know all these back to the landers. There's gonna be people making cheese There's gonna be people, you know having small diversified farms and sort of sustainable where you know I mean using our compost and you know for our gardens and the whole cycle and we got up here and There was not what you found. Yeah How much acreage do you have here all together with the farm?",
+    "crop_x": 0.6,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 861.9,
+    "end": 888.6,
+    "text": "Yeah, you know and and that's a loss and we kind of don't really dwell on that at all But right bottom line is that's well. That's where you raise your price. Yeah, you know But we started selling the well We saw the cave cheese a little bit before 2000 But that 2000 when we really started and we realized last year that we had never raised the price in 12 years So we raised it a dollar. I mean, you know, where do you go with that?",
+    "crop_x": 0.69,
     "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 135.0,
-    "end": 164.6,
-    "text": "America was there. Now, what did you remember about the dairies? Oh, I remember the Andrew grandma. Girl, that's Andrew. Andrew. Oh, hello Andrew. Well, how are you? Is that her favorite? Things you did at the dairy? Yes, all my cousins were there.",
-    "crop_x": 0.47,
+    "start": 888.6,
+    "end": 898.6,
+    "text": "I don't want to see it over $29 and somebody's cool. I just can't deal with that So tell me a little specifically about the cheeses. What are you producing and what are the we?",
+    "crop_x": 1.0,
+    "hook_top": 900,
+    "face_frames": 2
+   }
+  ]
+ },
+ {
+  "spec": "ia:Farmers_Talk_-_Salvation_Farms/Farmers_Talk_-_Salvation_Farms.mp4",
+  "title": "Farmers Talk: Salvation Farms",
+  "creator": "MMCTV",
+  "license": "CC BY 3.0",
+  "minutes": 27,
+  "dir": "ia-farmers-talk-salvation-farms-farmers-talk-salvation-farms",
+  "quotes": [
+   {
+    "start": 166.7,
+    "end": 190.5,
+    "text": "For salvation farms, gleaning really means more of that traditional sense of the point of production really from the fields or directly from the farm whether that's their wash pack house or from the farmer's market. After a year of piloting at Pete's Greens, salvation farms was established in January of 2005. We actually worked under the fiscal umbrella of NOFA Vermont. Thank you, NOFA.",
+    "crop_x": 0.91,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 203.9,
+    "end": 215.4,
+    "text": "Salvation Farm's development was her senior project. We met with Enid to find out if NOFA would be willing to be our fiscal agent. And I like to say, I don't know what she saw over that muffin.",
+    "crop_x": 0.67,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 299.0,
-    "end": 326.9,
-    "text": "Yes, I love my father very much. She was very good to us little children. I always think that if you have new father, it's like my father's all I can do, it's good to have new children. Now what were you just, you were saying you enjoyed?",
-    "crop_x": 0.51,
+    "start": 314.1,
+    "end": 321.0,
+    "text": "Vermont that's not being harvested? How much right now is being gleaned and what could be gleaned?",
+    "crop_x": 0.49,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 426.4,
+    "end": 446.1,
+    "text": "While the Gleaning programs have really picked up in the past 10 years I guess I think mostly from Teresa's start there's still a lot of food that's not being used. I mean we have this farm alone we still have tons and tons of things every year that don't get properly distributed.",
+    "crop_x": 0.73,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 326.9,
-    "end": 354.5,
-    "text": "Oh, we love Tiko's swimming book. Neil's swimming book. This is just her life. I can't do it. Oh, don't worry about it. We can't do it. We can't do it all the time. Grab those bathing suits with dresses. Whatever they have to put on it, we get both of them. We have a lot of splashing each other and we have to keep them together and that's only what's fun.",
-    "crop_x": 0.37,
+    "start": 467.4,
+    "end": 494.2,
+    "text": "Well a farm always wants to serve its market. So in order to not in order to serve that market you want to make sure you produce enough. So there's often an overproduction and there is often an overproduction to ensure a certain quality level. That's not always why there's surplus. Surplus isn't because it's just an overabundance. It could be the production of the crop itself.",
+    "crop_x": 0.68,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 496.2,
+    "end": 516.7,
+    "text": "Beans and greens you know whether it's a loose leaf green or whether it's a large bunching green or whether it is head lettuce. Those are often things that are planted and picked successfully and there's times when you move out of those successions into another which means that you have a lot of either food or fertility still sitting right there.",
+    "crop_x": 0.77,
+    "hook_top": 900,
+    "face_frames": 2
+   }
+  ]
+ },
+ {
+  "spec": "ia:HIDDENTREASURES57/HIDDENTREASURES57.mp4",
+  "title": "Hidden Treasures #57 Homing Pigeons",
+  "creator": "WCCA",
+  "license": "CC BY 3.0",
+  "minutes": 28,
+  "dir": "ia-hiddentreasures57-hiddentreasures57-mp4",
+  "quotes": [
+   {
+    "start": 60.0,
+    "end": 82.1,
+    "text": "And before I introduce my very special guest, I would like to do some shout outs or hellos to some of our viewers. Hello to Julie's Buttermilk Barn in Paxton. I met Julie. She's a sweet woman who makes the most delicious and phenomenal cookies of any shape or form you can think of with icing.",
+    "crop_x": 0.66,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 90.6,
+    "end": 114.7,
+    "text": "You can get a double treat by visiting New Teaks at the Barn and buying a delicious cookie when you leave so you'll have a double fun. It's really great to go there. Hello to Bob's Bob's Shop at 1104 Pleasant Street at Tatnik Square in Worcester. Bob Simonovich is the owner and has been at this location for a long time. Fantastic haircuts at very reasonable prices. I'd like to also say hello to C.C.",
+    "crop_x": 0.66,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 122.9,
+    "end": 147.8,
+    "text": "And they have been in business over a century. They're the second oldest business in Worcester after the hardware store that recently closed. So I'd like to say hello to Kristen Shasha, the owner and staff, Amanda, Brad, Francois, Brady, Lily, Jan, the master frame of who you can take all your framing needs to and it's worth a visit.",
+    "crop_x": 0.66,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 169.9,
+    "end": 194.1,
+    "text": "Okay, now I'm going to introduce my very special guest, Mike Leatherdale. And he's going to tell us and answer questions about homing pigeons. A lot of things aren't known about homing pigeons and people think that they were, you know, they set up traps at Elm Park and bring them home, but it's totally different. And Mike, thank you for coming. Thank you for having me. You're welcome.",
+    "crop_x": 0.7,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 207.0,
+    "end": 233.4,
+    "text": "So you'll get to look at them and you'll see they're totally different from regular pigeons. Now what is a homing pigeon? Basically, it's a pigeon designed to be released and you can send messages with, they're basically, they have a homing, they know where they live and if you as long as you make them happy and they're home, they'll return. Oh, okay. Now how much do they cost? I understand there's a big variation. Yeah, there is.",
+    "crop_x": 0.49,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 354.5,
-    "end": 380.5,
-    "text": "Because we had so many dark cousins there, but it was fun. Now what did they raise? Can you tell us a little bit about what they did to make a living there at the ground? Summertime. My grandpa that would get the cat back and get their toys.",
-    "crop_x": 0.43,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 380.5,
-    "end": 407.7,
-    "text": "And they would take these two children's creams since they raised their auntie the jerry. And they would have this house night and morning and they'd see and then in the fall and they went back and took these cattle. They brought cheese to the people and the cows. So they then they'd sell out of the market.",
-    "crop_x": 0.51,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 407.7,
-    "end": 435.7,
-    "text": "And then they would sell their cheese and they'd talk about it later. But for the people it had to terminate them. That's the neighborhood. They called them their cows during the summertime. Grandpa and Grandma. They fed them. They fed them. And they took care of them for those three months.",
-    "crop_x": 0.53,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 435.7,
-    "end": 465.7,
-    "text": "And then the cheese they ate. They saw that the people had cows. And then they sold the other cheese. Do you remember any humorous times there at the Darris? Some real fun experiences? Well, it was just a picnic every day that we were there for us.",
-    "crop_x": 0.61,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 465.7,
-    "end": 490.7,
-    "text": "Our parents were but the children. We had good times. Grandpa would pitch up a team of horses to a wagon. All the cows would climb in the wagon. And we'd go up to the Quakeness. We had a good time. We had some gold swimming and gold swimming.",
-    "crop_x": 0.47,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 490.7,
-    "end": 518.7,
-    "text": "Or we'd just have fun, like kids do, play games. How long did it take you to get from Salt Lake up to the burn when you're traveling? It took us quite a while. What would be the 1920s or? We had a little board.",
+    "start": 232.4,
+    "end": 262.1,
+    "text": "Yeah, there is. I mean, you can get some pigeons, like you're just basic common pigeon if you would buy off a breeder, you know, for $20 to $50, but they can range anywhere from like the pedigree ones for their parents' one races or shows. Those can range anywhere from $1,000 to $10,000 for a pigeon. $10,000. It's amazing and so there's money to be made then with homing pigeons, but a lot of people just do it for the hobby, right, or does everybody race them that way?",
     "crop_x": 0.48,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 518.7,
-    "end": 546.7,
-    "text": "We used to go in. And then in later years, Charlie Stanford would run up to the Darris with supplies. And he had a truck. And he would call my mother and tell us to be ready. And we went to be ready and we'd get over about four o'clock in the morning. And then we'd come and pick us up in that truck. And away we'd go up to the Darris. You'd almost anything to get there.",
+    "start": 262.1,
+    "end": 291.8,
+    "text": "Not everybody races them, but a lot of people get into the racing because there is a lot of money in racing pigeons. I think it would be fun, yeah. And can you keep them at your home? Yes, that's where I have my coop outside of my house, that's where most people have them, my coop can hold up to about 200 pigeons, but I have right now currently about 35. 35 pigeons, and that was my next question. Should you have more than one for a company?",
     "crop_x": 0.48,
-    "hook_top": 230,
-    "face_frames": 3
+    "hook_top": 900,
+    "face_frames": 2
    },
    {
-    "start": 544.7,
-    "end": 570.7,
-    "text": "You'd almost anything to get there. Now did you have any schools or anything here? No. It was just summer. It was summer. But we've got to weigh in. So I don't want you to make it. Grandpa would hitch up a few horses in the wagon and one of the older cousins would drive or walk or maybe on the last round show.",
-    "crop_x": 0.43,
-    "hook_top": 230,
-    "face_frames": 3
+    "start": 289.3,
+    "end": 311.5,
+    "text": "Should you have more than one for a company? Yeah, yeah. A pigeon can't really live by himself. It's not really... They're a social animal. Yeah, very social animal, yes. Okay. Now, could you explain to our viewers how the pigeon finds its way back home and what you have to do to get it to go from another place back home?",
+    "crop_x": 0.64,
+    "hook_top": 900,
+    "face_frames": 2
    },
    {
-    "start": 570.7,
-    "end": 595.7,
-    "text": "And we'd all get in the wagon and go get pick up the mail. Grandpa would weigh in. Which was a few miles. Did you go to Lava Hot Springs and all that? Not Lava Hot. Excuse me. The soda springs. Yes. Yes.",
-    "crop_x": 0.44,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 595.7,
-    "end": 625.7,
-    "text": "And they had rodeos at soda springs and Grandpa used to take some of us kids to the rodeo. And when we were older, he could manage this. And he'd take us to the rodeos and we had to get to work. Can you remember anything that your grandma did that was special? Oh yes. Many things. She was kind of chasing on this road for a grandpa. And she...",
-    "crop_x": 0.46,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 622.7,
-    "end": 651.7,
-    "text": "And she... She went to make a hard shift. But always, she had lots of food on the table for everyone. And she'd feed anyone that came. There were a lot of cheap herders up in the mountains and they would always come down for a good break. That's pretty great. Did you have some Native Americans that come over there? Yes. I was coming through.",
-    "crop_x": 0.53,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 647.7,
-    "end": 677.7,
-    "text": "Yes. I was coming through. And we were... Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? No. One Indian family came by and they were in a white top buggy and they had the coolest herd of kids. They stopped to talk, you know, and they knew why they stopped because they wanted cheese.",
+    "start": 333.9,
+    "end": 363.4,
+    "text": "But to get them to return home, you buy them as young, and then you keep them at your coop. You don't let them out for a couple of weeks, you kind of let them see the area and feel it out. And then after a couple of weeks of having them, you kind of let them out on their own, and they won't take off. They'll just fly to your roof or fly around, land it to a tree real quick, and just check out the area. They do that for about a week before they actually start flying for about 45 minutes to an hour in circles around your property, and then they'll fly right back in the booth.",
     "crop_x": 0.48,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 677.7,
-    "end": 706.7,
-    "text": "They'd make delicious cheese. You know, they'd want some cheese and before they got the cheese at Merle and their glibby, they would give a question about their names. They got to know about them and I remember I was standing by it maybe one time and she was asking all these questions. At least Indians said to her them. They stopped too much.",
-    "crop_x": 0.53,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 703.7,
-    "end": 733.7,
-    "text": "They stopped too much. And drove off. So now they had it. What did it look like in the home there on the dairies? Well, it was just a little log house. It was a two-room log house but it housed many people. It was grandpa and grandma's bedroom and then the big kitchen.",
-    "crop_x": 0.54,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 729.7,
-    "end": 758.7,
-    "text": "It was grandpa and grandma's bedroom and then the big kitchen. And then there was little homes. And Shelby had a home and then Libby had a home. And then the log house, you know. And then when we saw it there, we'd sleep and she'd dance. Would you guys be careful? Your uncle George? Uncle George was a half-brother of my grandpa.",
+    "start": 363.4,
+    "end": 393.4,
+    "text": "So then they're settled into their coop. Now say, for example, you wanted one to go from your home to my home. How do you do that? You'd have to train him at both places, you'd have to train him at my house, and that's his home and let him out, and you'd have to train him at your house as well. That takes a lot more training than training them just to know one location. Oh, so you could take that pigeon basically up to New Hampshire and let it go and it'll come back home?",
     "crop_x": 0.5,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 754.7,
-    "end": 782.7,
-    "text": "Uncle George was a half-brother of my grandpa. And so I didn't really know him until later. Now do you remember much about Aunt Sylvie? Oh yes. Yes, I used to love to go to Aunt Shelby's place. I would charge children and seal and go in the house. And the out front. She was going in the grass.",
-    "crop_x": 0.44,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 780.7,
-    "end": 810.7,
-    "text": "She was going in the grass. Now did Myrtle, did she? So she had the mail. She had the U.S. Postal Service. Wait, why don't you go back with a lot of water, too? And later nears it. Grandma! She had a lot of that. And made sure of the... Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandpa? How about Grandpa?",
-    "crop_x": 0.45,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 806.7,
-    "end": 834.7,
-    "text": "Grandpa? How about Grandpa? He had a lot of water. I heard he was kind of a homey of half. He took... Grandpa was young, and he could we use it? And at the dairy's. A horse in the human. His foot was caught in his dirt. And the horse was...",
-    "crop_x": 0.65,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 831.7,
-    "end": 854.3,
-    "text": "And the horse was... the hook struck his back and so all of a sudden he was happy and he always went to Grandpa for sound advice.",
-    "crop_x": 0.65,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 897.6,
-    "end": 907.6,
-    "text": "What are some of your favorite memories of arriving there at the dairies? Yeah, I guess it's touching me.",
-    "crop_x": 0.44,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 930.7,
-    "end": 949.6,
-    "text": "We were that happy together because when we got there, they just had lots of love to the children, their grandchildren, they showed it to their students. Grandma always had a bunch of good friends that were happy.",
-    "crop_x": 0.52,
-    "hook_top": 230,
-    "face_frames": 3
-   }
-  ]
- },
- {
-  "spec": "ia:ArtConservation_201305/Art Conservation.mp4",
-  "title": "A Talk by Nina Roth-Wells, Painting Conservator",
-  "creator": "Bob MacGregor and Patti Mikkelson",
-  "license": "Public Domain",
-  "minutes": 37,
-  "dir": "ia-artconservation-201305-art-conservation-mp4",
-  "quotes": [
-   {
-    "start": 423.2,
-    "end": 452.2,
-    "text": "I'm finding people raising their hands and kind of having this be more of a conversation than a lecture if you want to do that. So I'm going to pass the picture around. I'm also going to talk a little bit about the profession of art conservation. And then I'm going to talk about what I did here, and then I'll take questions. So I'll start this over here. I'm just going to show you real quick what this has. So this is what it looked like before, and the cleaning test that I did on that first day is visible.",
-    "crop_x": 0.55,
+    "start": 418.9,
+    "end": 447.2,
+    "text": "No, because, and it's really amazing because I'm lucky if I can find my way to Hanaford supermarket, never mind, you know, a thousand miles away. Are there different varieties of homing pigeons? Yeah, there's as many as more, there's more breeds than there are, like the breeds of dogs. Really? Yeah, there's hundreds of different kinds of pigeons. Now, could you explain about the difference between a homing pigeon and a regular pigeon?",
+    "crop_x": 0.66,
     "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 565.2,
-    "end": 593.2,
-    "text": "I'm also concerned with using chemicals that won't harm the original in any way. And I'm also concerned with treating the structure and sort of treating the whole piece as important. So it's more obvious with something like a vehicle where the structure is also a major part of the piece. With a painting or a wall painting, you have to treat the canvas and the wall and the stretcher and the frame and not just the paint layers.",
-    "crop_x": 0.47,
+    "start": 447.2,
+    "end": 472.7,
+    "text": "A homing pigeon is a domesticated pigeon that will basically live to be about the ages of 15 years old, and a regular street pigeon, they'll live to the age like five years old at the most. Because there's so many more dangers out there for them. They don't eat correctly, they don't... Parasites. Right. Yeah. So, they're not their cousins, but they're not the same breed. Right. No, they're far from...",
+    "crop_x": 0.48,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 593.2,
-    "end": 619.2,
-    "text": "So it's a very involved process. So there's a lot of training and a lot of chemistry involved in material science. And one of the other things that's very important to me as a conservator is that if I add any material to an original work of art, it has to be what's called reversible, which means you can take it off without harming the original.",
-    "crop_x": 0.42,
+    "start": 472.7,
+    "end": 498.9,
+    "text": "Now, are they raised, most of the homing pigeons that you see domestically raised through the generations, in other words, someone just doesn't go out and trap a homing. Right. Right. It's been, like, the pigeons I have in their family line, you will never find anywhere back as far as you can go, where they were living on the street, you know, as a wild pigeon. All their family members have been, their pedigree have been, you know, through time.",
+    "crop_x": 0.49,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 619.2,
-    "end": 648.2,
-    "text": "So I did apply a light varnish to this painting. The varnish I used, you can take off with mineral spirits and it won't harm the original paint at all. So that's another part of conservation that's very important. So when I first got here, the painting looked like, I don't know where the picture is, but it was really, it was really looked like a brown circle.",
+    "start": 499.0,
+    "end": 521.7,
+    "text": "It's like the AKC for a dog, you know, the pedigree, the papers. Right. Basically. Yeah. And now, you said you were a member of a club, I believe. Yeah. So, there are homing pigeon clubs, are they scarce, or is there a lot of them around? There's two major ones. There's the NHPA, the National Homing Pigeon Association, which is the bigger one.",
     "crop_x": 0.48,
     "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 760.2,
-    "end": 767.2,
-    "text": "Our object was just to brighten it up a little bit so we could see the image of the painting, but not restore the slae.",
-    "crop_x": 0.34,
-    "hook_top": 230,
+    "start": 598.2,
+    "end": 618.3,
+    "text": "How do people compete with their homing pigeon? Tell us what a race would be like. Race would be basically a lot. They have a youngster's race for young birds, like this year's birds, and then they have an old-timers race, which is for the older birds, and both they work kind of the same way.",
+    "crop_x": 0.45,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 644.4,
+    "end": 673.5,
+    "text": "So people bet on the pigeons like horses, right, basically? Yeah. Yeah. So there's money to be made as well, and some of the pigeons I understand, like we were talking about, could be quite valuable, almost like you said $10,000 for some. Yeah, for more. Or more. So just like a horse, if a horse keeps on winning and winning and winning, and the pigeon keeps winning and winning and winning. And their offspring become more valuable, because they're the champion sire, you know?",
+    "crop_x": 0.51,
+    "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 831.2,
-    "end": 852.2,
-    "text": "So the first part of the cleaning was to take off the grime layer, and the grime is just the dirt, and because this was an object that was used and hasn't just hung on the wall for the last 200 years, or 150 years, it had a little bit more grime on it than your average painting.",
-    "crop_x": 0.24,
+    "start": 673.5,
+    "end": 699.2,
+    "text": "Like the sire. Just like dogs, if you have a number one German Shepherd that goes to a dog show and wins first prize every year, that his offspring is going to be worth more than the dog that came in third place every year. Now, when pigeons win the race, is the pigeons win because of their specific breed, or do they all have an equal chance? They all have a basically equal chance per se.",
+    "crop_x": 0.47,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 699.2,
+    "end": 726.3,
+    "text": "It's all in the training and how often you train them, how much exercise you get, just like with anything. You know, the more time you put into it, the more you're going to get out of it. If I find my birds four or five times a day, and I gave up my job and did that, then, you know, it would be a lucrative for me to do it. But I'm just kind of, I just do it for more or less sport. Yeah. You know, so. But that's what most people do it for. And it's a little known segment of keeping birds.",
+    "crop_x": 0.49,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 726.3,
+    "end": 756.2,
+    "text": "You know, you hear people having parrots and love birds and finches and all that stuff. But homing pigeons are unique because they're out of the cage, they're actually finding a target. Right. They're also being raced and all types of things. So it's really remarkable. Before I go on, let's show them the homing pigeons. This one right here is, it's a black eagle homing pigeon. Okay. Could you put it on? Yeah. Like that spot.",
+    "crop_x": 0.67,
     "hook_top": 900,
     "face_frames": 2
    }
   ]
  },
  {
-  "spec": "ia:how-to-wash-your-bicycle/How To Wash Your Bicycle.mp4",
-  "title": "How To Wash Your Bicycle- Bosque Mobile Bicycle Repair",
-  "creator": "Francisco Elvis Soto",
+  "spec": "ia:snafuinfinitypublic-science_oragami-CL19/public-science_oragami-CL19.mp4",
+  "title": "Origami: Art and Science",
+  "creator": "Belmont Media Center; Yvonne Stapp",
   "license": "Public Domain",
-  "minutes": 49,
-  "dir": "ia-how-to-wash-your-bicycle-how-to-wash-your-bicycle-mp4",
+  "minutes": 69,
+  "dir": "ia-snafuinfinitypublic-science-oragami-cl19-public-science-o",
   "quotes": []
  },
  {
-  "spec": "ia:brother-computerized-sewing-machine-instructional-video-2015-brother-dvd-video/XG08310012.mp4",
-  "title": "Brother Computerized Sewing Machine Instructional Video (DVD) (PAL)",
-  "creator": "Brother Industries, Ltd.",
+  "spec": "ia:contemp-science_DNA-in-Cells-CL19/contemp-science_DNA-in-Cells-CL19.mp4",
+  "title": "Science for the Public: Lecture Series - How DNA is Folded in Cells and Why it Matters",
+  "creator": "Yvonne Stapp",
   "license": "CC0",
-  "minutes": 25,
-  "dir": "ia-brother-computerized-sewing-machine-instructional-video-2",
+  "minutes": 61,
+  "dir": "ia-contemp-science-dna-in-cells-cl19-contemp-science-dna-in-",
   "quotes": []
  },
  {
-  "spec": "ia:how-to-carve-a-diy-wooden-crochet-hook-from-invasive-species/How to carve a DIY wooden crochet hook (from invasive species!).mp4",
-  "title": "How To Carve A DIY Wooden Crochet Hook (from Invasive Species!)",
-  "creator": "Tinyel",
+  "spec": "ia:snafuinfinitycontemp-science_dark-age-universe-CL19/contemp-science_dark-age-universe-CL19.mp4",
+  "title": "The Dark Age of the Universe 05/12/15",
+  "creator": "Belmont Media Center; Yvonne Stapp",
   "license": "Public Domain",
-  "minutes": 18,
-  "dir": "ia-how-to-carve-a-diy-wooden-crochet-hook-from-invasive-spec",
+  "minutes": 64,
+  "dir": "ia-snafuinfinitycontemp-science-dark-age-universe-cl19-conte",
   "quotes": []
  },
  {
-  "spec": "ia:how-to-make-your-own-crochet-hook-tutorials/01 instructions and what you need to carve your own crochet hook .mp4",
-  "title": "How to make your own crochet hook tutorials",
-  "creator": "Tinyel",
-  "license": "Public Domain",
-  "minutes": 13,
-  "dir": "ia-how-to-make-your-own-crochet-hook-tutorials-01-instructio",
-  "quotes": []
- },
- {
-  "spec": "ia:the-leo-frank-case-the-lynching-of-a-guilty-man-part-23_202212/SnapSave.io-The Leo Frank Case_ The Lynching of a Guilty Man Part 23-(1080p).ia.mp4",
-  "title": "The Leo Frank Case The Lynching Of A Guilty Man Part 23",
-  "creator": "Philip Saint Raymond",
-  "license": "Public Domain",
-  "minutes": 32,
-  "dir": "ia-the-leo-frank-case-the-lynching-of-a-guilty-man-part-23-2",
+  "spec": "ia:Memory_Map_-_Bridge_Street/Memory_Map_-_Bridge_Street.mp4",
+  "title": "Memory Map 4: Bridge Street",
+  "creator": "MMCTV",
+  "license": "CC BY 3.0",
+  "minutes": 27,
+  "dir": "ia-memory-map-bridge-street-memory-map-bridge-street-mp4",
   "quotes": [
    {
-    "start": 763.4,
-    "end": 774.9,
-    "text": "Saturday night. She said he was drunk and wouldn't let her sleep with him and she said she slept on the floor on the rug by the bed because Mr. Frank was drinking. Miss Lucille said Sunday that Mr.",
-    "crop_x": 1.0,
+    "start": 117.3,
+    "end": 142.0,
+    "text": "The buildings on Bridge Street have changed a lot over the many years of Bridge Streets existence, from the school to the post office. Pat Quinn recounts what he remembers. Where John's restaurant is, when I grew up, they sold Model T-fords downstairs and upstairs and sang what movies.",
+    "crop_x": 0.95,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 173.8,
+    "end": 197.3,
+    "text": "Where the beverage used to be, that was a first national store, then the telephone office was down a little further, and as you continue down the street here, this over here is the center was a blue-sealed rain ring, down where the town center is now.",
+    "crop_x": 0.69,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 499.8,
+    "end": 506.9,
+    "text": "There was two houses across the road. One of them had a chicken house with 250 chickens in it.",
+    "crop_x": 0.32,
     "hook_top": 900,
     "face_frames": 2
    }
   ]
- },
- {
-  "spec": "ia:the-leo-frank-case-the-lynching-of-a-guilty-man-part-21_202212/SnapSave.io-The Leo Frank Case_ The Lynching of a Guilty Man Part 21-(1080p).ia.mp4",
-  "title": "The Leo Frank Case The Lynching Of A Guilty Man Part 21",
-  "creator": "Philip Saint Raymond",
-  "license": "Public Domain",
-  "minutes": 36,
-  "dir": "ia-the-leo-frank-case-the-lynching-of-a-guilty-man-part-21-2",
-  "quotes": [
-   {
-    "start": 63.4,
-    "end": 83.2,
-    "text": "Then he reached over and got another piece of paper, a green piece, and told me what to write.\" End quote. The prosecution successfully argued that Frank waited in the factory in vain for Conley to return to help him burn the body, leaving Mary Fagan's remains for Newt Lee to discover.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 96.6,
-    "end": 118.8,
-    "text": "According to the Frank defense, the notes were written by an, quote, ignorant savage, end quote, who was, quote, besotted with liquor, end quote. But the formation of the letters and the uncannily accurate positioning of the words on each line would have been an impossible task for someone, anyone, in that state of intoxication.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 134.2,
-    "end": 151.8,
-    "text": "None of these characteristics are seen in the questioned handwriting. There are no indications of the possible effects of alcohol on the writer of the questioned notes. However, it must be noted that some writers can produce steady handwriting while under the influence of alcohol, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 179.7,
-    "end": 209.1,
-    "text": "Frank, on the other hand, was seen by as many as a dozen people, and he was the last person to see Mary Fagan. In fact, he was the only person on that day to have spent nearly all his time on the very floor of Mary's destination, where the blood and hair evidence was found. If anybody needed notes, it was Leo Frank. One can easily imagine Frank's distress once he realized that Conley was not going to return to help him burn the body.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 210.2,
-    "end": 226.4,
-    "text": "In all likelihood, Frank rewrote the notes to his liking and entered the basement with the intention of placing a note next to the body. In the dingy basement, lit by only a gas jet, Frank probably unintentionally left an extra note.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 250.4,
-    "end": 272.8,
-    "text": "Frank, not Conley, would have instinctually seen writing as having the ability to make sense of a frantic situation. The notes describe a specific person, night watchman, neutly. A long, tall, black Negro did this, end quote, end quote, the night watch, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 312.8,
-    "end": 333.9,
-    "text": "Frank asked, quote, what's the trouble? Has there been a fire? End quote. This query indicates perhaps what Frank was hoping for and expecting, that Conley had indeed returned to burn Mary Fagan's body. According to Conley, Frank told him that he would be able to gain access to the basement when he returned.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 364.5,
-    "end": 386.2,
-    "text": "He, according to Steve Ony, quote, \"'had grown up with southern blacks \"'and was a student of their expressions and folklore.\" End quote. This is a generous assignment of authority given that in the south, quote, growing up with end quote, the ubiquitous southern blacks only meant that one had maids and servants.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 396.1,
-    "end": 420.2,
-    "text": "Yet this status alone uniquely qualified Alexander. In Ony's view, as the Frank team's expert forensic folklorist concerning all things, quote, Negro, end quote. The issue requiring Alexander's particular racial, quote, expertise, end quote, was the phrase, quote, night witch, end quote, in one of the notes.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 433.1,
-    "end": 461.2,
-    "text": "And that is how the notes were at first interpreted. Investigating Officer L.S. Dobbs reported, quote, I was reading one of the notes to Lee with the following words. A tall black Negro did this. He will try to lay it on the night. And when I got to the word night, Lee says, that means the night watchman. I had just said the night, and he said, that means the night watchman, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 462.8,
-    "end": 484.6,
-    "text": "But Negro specialist Alexander overruled an actual Negro, and insisted that, quote, night witch, end quote, was not really referring to the, quote, night watch, end quote, at all, but to an actual witch in, quote, Negro superstition, end quote, somewhat akin to the universally feared boogeyman.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 504.5,
-    "end": 534.1,
-    "text": "Though Oni, in 2003, appears to have accepted the logic of that argument, there are real flaws in Alexander's theory. When Conley was asked by investigators to write the term, quote, night watch, end quote, he wrote, quote, night witch, end quote, the same misspelling as in the notes. Alexander's assertion that Leo Frank was ignorant of blacks and their culture ignores his family's a long time employment of black servants.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 578.7,
-    "end": 606.7,
-    "text": "The idea that Frank would be unfamiliar with black vernacular or folkways is incompatible with his known life experiences. Add to that the fact that common southern culture, in the form of books, newspapers, plays, music, et cetera, contained the racialized tales of the Uncle Remus variety, including blackface minstrelcy and severe mockery of quote, Negro dialect, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 648.2,
-    "end": 668.2,
-    "text": "Newt quote, Lee was not allowed to sleep, and you know what that means to a Negro. No sooner would he curl up on his bunk to dream of yellow-legged chickens, watermelons, and the fresh air of liberty, then along would come black and storms or some other member of the detective force to harass him with questions.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 769.5,
-    "end": 797.4,
-    "text": "Rastis quote, wafoe, yo, ejaculate yourself to me in dat onary manner end quote. Cicero quote, wafoe, nigga, who do yo, calculate yo is end quote. Rastis quote, yo, nigga, ma family in quality folks and I'm a person of rank end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 798.9,
-    "end": 821.7,
-    "text": "Cicero quote, huh, I'll have yo trifling rastis to know that I'm a ranker than you is end quote. And this titled, good enough, mose quote. That's a pretty shirt you has on rastis. How many yards does it take for one of them shirts end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 937.0,
-    "end": 958.3,
-    "text": "Conclusive evidence was presented at the time of the trial that the company notepads were never in the basement and that the numerical sequence was not only misrepresented but also forged. Henry Alexander had actually altered the notepad number on the photocopy to fit his theory though he never faced the serious charge of tampering with evidence.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1023.7,
-    "end": 1047.4,
-    "text": "The wording was intended to appear as if the dying girl herself was writing to her mother and fingering her assailant, the Black Knight Watchmen. But the barely literate scribbling Melnick says was in quote, a kind of minstrel show version of African American speech, end quote. Which clashed irreconcilably with its rather sophisticated intent.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1062.3,
-    "end": 1083.8,
-    "text": "The phrase quote, that long tall Black Negro did by his self end quote shows that the author intended to limit culpability for the crime to a single quote Negro end quote. The term quote, I went to make water end quote. A folk expression meaning to urinate points to a specific location where the assault occurred.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1149.0,
-    "end": 1175.2,
-    "text": "For example, as Conley is writing the notes, he says he is unaware of their actual purpose. One of the notes appears to be addressed to the victim's mother with these words. Quote, ma'am, that Negro higher down here did this. End quote. According to Conley, Frank told him that the notes were intended for his, Frank's mother. Quote, you are a good boy.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1175.2,
-    "end": 1204.8,
-    "text": "I am going to send these notes to my mother in Brooklyn, New York, who was rich and who will probably send you something. End quote. As the journal recorded it, quote, Frank left him with the impression that an easy job with good pay awaited him with Mrs. Frank Sr. in Brooklyn, end quote. When recalling his role in writing the notes, Conley insisted one of them began with quote, dear mother, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1204.8,
-    "end": 1233.4,
-    "text": "A Georgian reporter probed deeper into Conley's story. Quote. Didn't it strike you that long, tall, black Negro would be taken to mean you? End quote. Quote, yes, sir, end quote. Said Conley, readily. Quote, it did and I told Mr. Frank so. I said, look here, Mr. Frank, they're going to think that's me. But Mr. Frank said he just wanted it to send to his mother.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1230.6,
-    "end": 1252.5,
-    "text": "But Mr. Frank said he just wanted it to send to his mother. So his mother wouldn't think he'd done it. And he told me he had powerful, wealthy folks in Brooklyn. That was the first time I ever heard he had rich folks up north at all. I thought they all lived here. So I wrote what he told me. End quote. Further analysis of the notes.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 1309.6,
-    "end": 1335.6,
-    "text": "The noted journalist, editor and literary critic of the New York Herald Tribune, Arthur Burton Rasko, adds another layer of intrigue quote. To me, the notes do not have the ring of authenticity either as notes written by Mary Fagan or as composed by Conley or as dictated to him by Frank. The illiteracy of them is not consistent.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1335.6,
-    "end": 1361.9,
-    "text": "Words like mama, right, watch, and himself are misspelled, but the other words are spelled correctly. Hired is written higher whereas laid, if that is the word, is correctly used and spelled. Did appears where the incorrect done would appear more likely. The use of the word Negro is an anomaly. Lower class Negroes in the south do not use it.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1361.9,
-    "end": 1390.2,
-    "text": "They use the word nigga, especially in designating a Negro they wish to condemn and in spelling the word would use some approximation of the way they pronounce it. Who then wrote the notes? Whoever wrote them, I think, achieved a very clumsy attempt to fake illiteracy. Why? Because if the body was to be burned by Conley, according to plan, as Conley testified, there was no point in writing the notes.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1390.2,
-    "end": 1413.9,
-    "text": "If the end quote, body quote, was to be destroyed by cremation in the furnace, there was no reason for leaving any evidence of any kind, including a phony description of the slayer. But if Conley had failed to return after lunch as he had promised to do, there was reason for Frank to leave such notes. Time was pressing.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1432.0,
-    "end": 1461.3,
-    "text": "Imperfectly simulating what he believes is a quote, niggery, end quote, style of writing, as it was later described by one of Frank's supporters. And Leo Frank continued to drop clues leading right back to himself. In his own trial statement, he described the physical appearance of the original notes as he held them in his hand. Quote, now, both of those notes were written as though they had been written through a piece of carbon paper. End quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1459.7,
-    "end": 1477.9,
-    "text": "End quote. If anyone knows the look and appearance of carbon copies, it is someone who manages a pencil factory and whose very livelihood depends on the writing quality of its only product. Indeed, Frank's observation on that score would have to be considered expert testimony.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   }
-  ]
- },
- {
-  "spec": "ia:otawara-s-audacious-cinematic-dream-rekindling-film-in-a-town/Ōtawara_s_Audacious_Cinematic_Dream__Rekindling_Film_in_a_Town_.mp4",
-  "title": "Ōtawara S Audacious Cinematic Dream Rekindling Film In A Town",
-  "creator": "Jeffrey A Brick",
-  "license": "Public Domain",
-  "minutes": 34,
-  "dir": "ia-otawara-s-audacious-cinematic-dream-rekindling-film-in-a-",
-  "quotes": []
  }
 ]

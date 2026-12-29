@@ -1,0 +1,422 @@
+[   60.0] after he taught at Oxford and at Cambridge Universities,
+[   64.0] and then at MIT, where he became a tenured professor
+[   67.9] in mechanical engineering.
+[   69.6] And then he was lured to Harvard with all his titles there.
+[   74.0] Dr. Mahatavan's list of awards and distinctions
+[   78.4] are very extensive.
+[   80.6] I'll just mention a few.
+[   82.5] You can see more on his website.
+[   84.6] There's a link to that on our website for tonight's event page.
+[   88.8] He received a 2009 MacArthur Genius Grant.
+[   93.5] He's received the Guggenheim Memorial Fellowship,
+[   96.6] and Harvard's George Bledley Prize.
+[   99.6] He has presented many times at prestigious invited lectures,
+[  106.7] and he has served on numerous editorial and advisory boards,
+[  111.4] I shouldn't say, has.
+[  112.6] He has continues to do this and is probably
+[  115.9] one of the busiest people on the planet.
+[  118.5] A distinguishing feature of Dr. Mahatavan's genius
+[  122.2] is his ability to discover and explain
+[  125.6] complex relationships between form and function in nature,
+[  130.7] especially the underlying geometry of structures
+[  134.0] and processes at the very smallest to the very largest scales.
+[  138.5] Most of what we see, we see superficially.
+[  142.2] Dr. Mahatavan reveals the underlying secrets
+[  145.4] of how things fold, how they flow, how they drape,
+[  149.9] how they grow, and many other everyday processes
+[  154.4] that evade our senses.
+[  156.4] Tonight, he explains how origami, a type of folding
+[  160.2] generally associated with art, is present
+[  163.4] in many natural structures, and it has numerous applications.
+[  168.2] You will, I think, be surprised at how beautiful nature really
+[  173.4] is when he finishes talking tonight,
+[  176.1] how the understanding of the relationship between form
+[  179.7] and function makes us appreciate a much deeper
+[  183.3] level of nature, and please welcome Dr. Mahatavan.
+[  197.8] And generous introduction.
+[  200.4] So from now, it's downhill.
+[  203.7] OK, so what I'd like to do over the next hour or so
+[  207.7] is try and give you a flavor of the world of origami
+[  212.9] as I see it.
+[  213.7] I'm going to talk naturally about some of the work
+[  216.0] that I've been involved in, but I'd also
+[  217.8] like to essentially give you a sense of what
+[  220.1] other people around aren't doing.
+[  223.8] The title that I gave you on staff
+[  227.5] was a origami art science of technology,
+[  229.8] and I'm going to sort of take you for a walk
+[  233.4] through this garden over the next some time.
+[  237.9] You all know of origami primarily through art,
+[  243.6] and this is one of a set of very beautiful origami folded
+[  250.4] sculptures, if you will, thanks to this fantastic Japanese artist
+[  254.2] Kamiya, which you can actually find on the website.
+[  256.8] So if you think about it from the point of view of art,
+[  258.8] it's quite remarkable that you can take
+[  260.2] a piece of paper which starts out being featureless
+[  264.1] and end up over there.
+[  265.8] If you think about it from a point of view of science,
+[  268.2] I'm going to spend some time on it.
+[  270.3] You can actually see it in very different places.
+[  272.8] You see it over here in the context of a leaf.
+[  275.7] You see it over here in the context of just a drying
+[  278.7] piece of jello.
+[  279.8] And this, of course, takes a lot more effort
+[  283.0] to make than this.
+[  285.2] This is a piece of paper, which has been folded
+[  287.0] into a very simple kind of origami, which
+[  289.5] is named for the inventor, Coriomura,
+[  293.0] who invented this a long time ago.
+[  294.6] And this is essentially a mathematical model, which
+[  297.2] has been rendered on a computer.
+[  298.9] So you have it in art.
+[  300.6] I'm going to show you that you actually
+[  302.0] see origami appearing very naturally
+[  304.5] in a number of scientific settings.
+[  307.3] And then I'm going to tell you a little bit about work
+[  309.6] that I haven't directly been involved in,
+[  311.7] but has become one of the primary motive forces for essentially
+[  318.5] how origami is being thought of today, which
+[  321.1] is in the context of technology.
+[  322.6] So this is a video actually due to an artist,
+[  326.7] but inspired by science.
+[  328.8] So what you see over here is happening in real time.
+[  332.0] So there's a little piece of metal or plastic foil, which
+[  336.8] has hinges.
+[  338.2] And you put it on water.
+[  339.4] And these hinges essentially swell in the presence of water.
+[  343.2] And this thing starts to open up.
+[  344.9] And you can see three or four generations of it opening up.
+[  347.7] So there is clearly an artistic sense
+[  351.0] that appeals to it as soon as you see it.
+[  353.5] But there is also a scientific question associated
+[  355.9] with how one might engineer, how one might control,
+[  360.0] and how one might make functional some of these patterns.
+[  363.3] So as I said, I'll take you for a little walk
+[  367.4] through some of these examples over the next 45 minutes or so.
+[  372.4] I want to start by telling you a little bit about the history
+[  375.6] of this beautiful art, because in fact, the artists
+[  379.1] kept it alive for a very long time.
+[  381.8] And a theme that I hope you will see right
+[  384.1] through is that science and technology
+[  386.8] are usually the last in the room.
+[  388.8] Artists and artisans essentially have
+[  390.4] been thinking about these problems for a very long time.
+[  394.3] And it's only very recently in the last 40 or 50 years
+[  397.0] that people started thinking about it scientifically,
+[  398.6] in fact, in the context of technology.
+[  400.8] It's not even the last 10 years, I would say.
+[  403.4] So origami as art essentially started pretty much
+[  407.0] with the invention of paper, which we
+[  409.2] think happened in China almost 2,000 years ago.
+[  414.1] And in Chinese, origami or the art of paper folding
+[  418.5] is called xi.
+[  420.8] It came to Japan a few centuries later.
+[  425.4] People think about 400 or 600 years later.
+[  429.6] And in both China and Japan, origami
+[  431.9] was associated with a number of different kinds
+[  435.7] of ceremonial locations.
+[  437.2] So you built these paper models, you gave them as offerings,
+[  441.8] you set them afloat on water, and one
+[  445.0] of the more famous origami pieces of folding sculpture
+[  449.6] are associated with butterflies, which
+[  450.9] are typically associated with these ceremonial locations.
+[  453.9] And in Japanese, the word origami comes
+[  457.2] from the origin etymologically, from oru, which means fold,
+[  461.7] and kami, which means paper.
+[  463.2] So mura ori, which I described to you a couple of minutes ago,
+[  465.9] which I'll come back to, is called mura ori,
+[  468.2] because ori is fold, and the fold is due to Dr. Corio mura.
+[  474.6] OK, so if I think about characterizing origami
+[  478.6] from the perspective of instructions for a child
+[  482.0] or the child in all of us anyway, you
+[  484.6] would basically take a featureless piece of paper,
+[  487.2] and you try to characterize the folds
+[  490.5] and the colors over here distinguish
+[  492.9] whether I have mountain folds or valley folds.
+[  495.8] And you need to essentially put these folds in place
+[  499.2] at the right place, at the right time.
+[  501.5] So you need a particular sequence.
+[  503.7] Otherwise, you'll get frustrated.
+[  505.6] And in fact, if you're able to do this,
+[  507.8] and I think children do this far better than adults,
+[  510.8] then you can get shapes like the crane or the butterfly.
+[  514.0] And this is an example of a very large photograph,
+[  517.7] a very large number of cranes inspired
+[  520.0] by this very sad and moving story of Japanese child
+[  526.2] who was essentially a survivor of one of the atomic bomb
+[  529.8] explosions in 1945, Sagako, Sasai, and she essentially
+[  533.9] wished for 1,000 cranes to be built.
+[  536.6] And she survived about 10 years beyond the war.
+[  540.2] And there's a wonderful book which I encourage you to read.
+[  542.4] OK, so that's a little bit of the cultural history
+[  545.3] of origami compressed into three or four minutes.
+[  549.8] And as I said, this whole art form
+[  552.7] had persisted, had been sustained by artists,
+[  555.9] but really took off in Japan over the last 100 years
+[  559.7] or so, thanks to this person over here,
+[  562.5] Akira Yoshizawa, who passed away just a few years ago.
+[  566.2] And he essentially used his abilities
+[  569.7] to fold to create a very large number of patterns, which he then
+[  573.7] put down in a large number of books,
+[  576.1] and also introduced some new techniques.
+[  579.2] The origami that most of you are probably familiar with
+[  581.8] is associated with what is called dry folding.
+[  584.1] You take a piece of paper, and then you fold it, and that's it.
+[  589.3] Yoshizawa, Akira Yoshizawa, essentially introduced
+[  591.4] the notion of wet folding.
+[  592.8] So you essentially moisten the paper.
+[  595.4] And when you moisten the paper, then it becomes easier to fold.
+[  599.4] And the folds also are not so strong,
+[  602.4] so they are much, much more rounded.
+[  604.4] So for example, you see this bull,
+[  606.8] and you can see there are a lot more rounded surfaces
+[  611.3] rather than in a crane, which you might make of,
+[  613.2] which has very, very sharp corners and sharp creases.
+[  615.8] And I'll come back to this in a few minutes
+[  618.8] in the context of how we understand this
+[  621.7] from the point of view of physics.
+[  622.9] So that's the history, very, very much compressed,
+[  627.5] but it's very important because essentially it was sustained
+[  630.2] by artists and artists in this form.
+[  633.5] If I think about it from the point of view of science,
+[  636.1] I think we're from the point of view of mathematics,
+[  638.2] and I ask, what is it that makes origami possible?
+[  641.2] What are the elements of origami?
+[  644.2] In fact, the first and the most important thing
+[  646.6] is that you have to start with an object
+[  648.7] which is like a sheet of paper,
+[  651.0] has lateral dimensions which are large
+[  653.8] and one dimension which is extremely small.
+[  656.2] That's critical.
+[  657.4] So even though it's typically done with paper
+[  660.2] as an art form, in fact, it can be done with anything.
+[  662.7] It can be done with a thin sheet of aluminum,
+[  664.8] it can be done with a thin sheet of steel
+[  667.5] if you have enough ability to apply forces.
+[  670.0] So it's approximately two-dimensional.
+[  672.3] I say approximately two-dimensional
+[  673.8] because even though mathematically
+[  675.5] you might be able to idealize it as a surface,
+[  678.0] in fact its thickness is present.
+[  679.8] It's very small but it's present and that's important
+[  682.6] because that essentially is responsible
+[  684.6] for the second aspect associated with the elements of origami
+[  688.5] which I can break up into a few different parts
+[  691.1] because it makes it easy to follow.
+[  692.8] So a sheet of paper or a piece of fabric
+[  696.6] such as the one that you wear is relatively easy
+[  701.6] to bend out of the plane,
+[  703.6] but it's essentially impossible to stretch.
+[  705.3] You can apply a large force on it
+[  707.2] but it doesn't essentially change its length
+[  709.3] and it's very hard to essentially try
+[  711.6] and change angles in it so you can't also shear it.
+[  714.5] So that's an important part of our ability
+[  718.1] to essentially make what I'm gonna tell you in a minute
+[  720.4] is the critical basic structure
+[  723.1] or the basic structures of origami
+[  724.8] and this property that it's hard to stretch
+[  727.4] or hard to shear is essentially independent of the material.
+[  730.0] It simply depends on it being approximately two-dimensional.
+[  733.3] You can take a piece of metal,
+[  734.6] you can take a piece of paper, you can take a piece of plastic
+[  737.0] and they all have this fundamental characteristic
+[  739.6] that it's very hard to essentially change
+[  741.9] the elements of length or angles in the piece
+[  745.3] but it's very easy to essentially bend it
+[  747.6] out of the plane.
+[  748.5] As I said, it's very easy to bend.
+[  750.6] If I bend it smoothly and I let it go,
+[  753.4] it just comes right back so it has no memory
+[  756.2] but if I bend it very strongly
+[  757.8] then I can essentially get creases.
+[  760.0] And we need these creases because without these creases
+[  762.4] we're not gonna get shapes which persist
+[  764.7] and a critical part of origami is of course
+[  766.6] that once I essentially bend it substantially
+[  769.1] I form these sharp creases and those creases have a memory.
+[  774.2] That crease, individual crease having a memory
+[  777.5] is essentially the beginning of the origins of shape
+[  780.5] because I'm not gonna be able to make shape
+[  782.4] with a thin sheet of paper
+[  783.9] unless after I did something to it
+[  786.0] it remembered what I did.
+[  787.7] It doesn't have to have a perfect memory
+[  789.7] but it has to have some.
+[  791.0] So this is essentially the fundamental reason
+[  794.2] why we need a thin sheet in the context
+[  796.2] of having the elements of origami
+[  798.5] and there's one bit of terminology
+[  800.5] which if you open any origami book
+[  802.2] you will find very early on
+[  804.2] which is what are the fundamental units of origami
+[  807.0] and the fundamental units of origami
+[  808.4] are basically mountains and valleys.
+[  810.1] And in fact you can really think of them as the same
+[  812.3] because every mountain becomes a valley
+[  813.9] and every valley becomes a mountain when you flip it around.
+[  816.3] And if you look at the structure
+[  817.5] I'm sorry that this picture has faded a little bit.
+[  820.0] If you look at the structure of a pattern for folding
+[  822.4] what you will see primarily
+[  824.2] first thing is the lines along which you fold
+[  828.2] red could correspond for example
+[  829.8] to mountains and blue corresponds to valleys.
+[  832.2] And then in addition somebody has to also tell you the order.
+[  836.3] That's of course not there
+[  837.7] but those are the two things that you will see
+[  839.4] when you open up a book.
+[  841.8] And with those two in principle
+[  844.5] you should be able to build complex origamis
+[  847.6] and I again want to tell you a little bit about the etymology
+[  851.0] because it's kind of fun.
+[  852.5] The word complex in the English language
+[  854.6] comes from the Latin root com
+[  858.6] which means together and the plicare which means fold.
+[  861.5] So it's interesting because we use the word complex
+[  864.2] all the time but it has a very natural sense
+[  867.1] in which it directly relates to origami.
+[  869.8] Just like origami is as I said folding paper
+[  872.4] complex is essentially to fold together, okay.
+[  875.4] So complex origami is taking these individual folds
+[  879.6] and putting them together.
+[  881.2] So it is important that it's been done sequentially
+[  884.1] and therefore the order in space
+[  886.2] and the order in time matters.
+[  887.8] Otherwise you get frustrated physically
+[  890.4] and intellectually, okay.
+[  893.0] You do this like a person an origami giant
+[  897.2] like Camilla does and then if I'm thinking
+[  900.1] about straight folds you can create
+[  902.0] these beautiful monsters like these wonderful dragons, okay.
+[  907.0] And then you can ask the following question.
+[  909.1] I've told you, I've shown you now a few examples
+[  911.4] and perhaps all the examples that you might have been familiar
+[  914.4] with in the context of origami are associated
+[  916.2] with straight folds.
+[  918.8] So now there's a natural question that you can ask
+[  922.5] which is can you have curved folds, all right.
+[  926.6] I see some people nodding.
+[  928.5] I'll actually ask the question
+[  930.2] and I'm gonna first show you an answer.
+[  931.5] In fact the curved folds are very common.
+[  933.0] You just haven't perhaps paid attention to them, okay.
+[  936.8] The first and very common curved fold
+[  940.1] is every collar that you've ever seen.
+[  943.4] Because you take off the collar, you straighten it,
+[  946.0] you will see that you're essentially folding along a crease.
+[  949.4] And when you fold along a crease,
+[  950.9] the inside drapes your neck
+[  953.4] and the outside is essentially forming a kind of a wing.
+[  957.3] That's example number one, very, very common curved fold.
+[  961.6] Example number two, these are very pedestrian examples.
+[  965.6] This one I like particularly,
+[  966.9] if you've ever been to essentially
+[  969.2] McDonald's and bought a box of fries,
+[  971.7] you see that it starts out the box, starts out flat.
+[  975.3] But then just before the person puts the fries inside,
+[  979.5] he or she opens up the box.
+[  981.2] And when they open up the box, I'm sorry,
+[  983.1] I don't have the flattened version of it.
+[  985.1] You can see now that the bottom is curved in one direction
+[  988.9] and the sides are curved in the opposite direction.
+[  992.1] And that gives it now volume.
+[  993.7] And of course, that volume allows you to put fries in it.
+[  997.1] Now, of course, curved folds don't just
+[  999.0] arise in these humdrum examples.
+[ 1001.5] You can actually see them in very beautiful sculptures.
+[ 1004.3] So this is a beautiful sculpture done by a colleague,
+[ 1008.5] Eric Demaine and his father, who are at MIT.
+[ 1013.0] And it's actually exhibited at the MoMA in New York.
+[ 1015.0] So this is a very beautiful example
+[ 1016.9] of how you can take a piece of paper
+[ 1018.8] and fold it with a lot of effort along curves
+[ 1021.8] and outcome something really beautiful.
+[ 1023.9] But it also has these extraordinarily wonderful
+[ 1026.6] everyday origins.
+[ 1027.5] So OK, so why is origami possible?
+[ 1032.4] Or what makes origami possible is the fact
+[ 1035.9] that essentially it's made of a thin sheet of something.
+[ 1038.2] And that thin sheet of something suffices
+[ 1040.5] in order to basically have memory when
+[ 1042.8] I crease it sufficiently.
+[ 1044.0] And it's hard to stretch and hard to bend.
+[ 1045.8] So I want to now make that a little bit
+[ 1047.8] mathematical and quantitative.
+[ 1050.0] I apologize for that.
+[ 1051.7] But I simply want to say that every piece of origami
+[ 1054.5] that you essentially have, forget these equations,
+[ 1058.4] every piece of origami that you have
+[ 1060.2] can be thought of as constructed of little pieces
+[ 1063.1] of flat paper, linked up to cones.
+[ 1066.4] And those cones are linked up to cylinders.
+[ 1068.8] So you just basically think of any piece of origami
+[ 1071.4] and it will have these three elements.
+[ 1073.1] So just like if you go to a tailor or a fancy couturier,
+[ 1078.2] and they'll tell you that you have to basically have
+[ 1081.2] these kinds of cuts and those kinds of stitches
+[ 1084.0] in order to essentially drape the body,
+[ 1086.1] every piece of origami has, as its elements,
+[ 1089.0] pieces of cones, pieces of cylinders,
+[ 1091.0] and pieces of flats put together.
+[ 1092.5] So the ingredients are very simple,
+[ 1094.7] but the way they come together is quite remarkable.
+[ 1098.5] All right, so I want to now tell you
+[ 1100.9] about a wonderful little aspect of origami, which
+[ 1104.8] is very easy to understand and has profound consequences.
+[ 1108.3] And I want to tell you about a little theorem in origami.
+[ 1111.4] And I want to essentially motivate it by asking,
+[ 1114.8] I told you about individual lines
+[ 1116.8] along which you can crease.
+[ 1118.2] But of course, these lines are not all apart from each other.
+[ 1121.8] Because if they were all apart from each other,
+[ 1123.4] all I'm going to get is a set of mountains and valleys.
+[ 1126.0] These lines then meet.
+[ 1127.4] And when they meet now, a question that you can ask
+[ 1129.9] is what happens at the locations where these creases meet?
+[ 1133.1] And in particular, you can ask,
+[ 1135.5] are there any interesting criteria associated
+[ 1138.1] with taking a piece of paper, which started out flat?
+[ 1141.7] And then I folded it.
+[ 1142.7] In this case, I just folded it in a very simple form.
+[ 1146.0] It's also flat.
+[ 1147.9] So are there any criteria which distinguish when
+[ 1151.2] and if you can do this?
+[ 1153.1] I'll give you an example over here with this piece of paper.
+[ 1156.3] I have another example, which I'll come back to in a minute,
+[ 1159.9] which is this bag.
+[ 1162.6] It starts out flat.
+[ 1164.6] I open it initially this way, and then I open it.
+[ 1167.8] This way, and then eventually it is
+[ 1169.8] capable of storing whatever you needed to store in it.
+[ 1173.3] And these folds allow you to essentially go from one set
+[ 1178.4] of flat conditions to another set of flat conditions.
+[ 1181.6] And the question you can ask is, is there anything special
+[ 1184.2] about that?
+[ 1184.8] The crane started out flat, featureless.
+[ 1188.4] You folded it, and it had the shape of now a bird.
+[ 1192.2] But it was also flat.
+[ 1193.2] So what happens when creases meet is a natural question
+[ 1196.6] that you can ask.
+[ 1197.8] In an architectural setting, if I wanted to cover a roof,
+[ 1201.4] I want to know, is it possible to essentially open it
+[ 1204.1] so that it becomes flat?
+[ 1205.9] And then is it possible to close or do something else which
+[ 1208.9] also perhaps might keep it flat?
+[ 1210.8] So in the crane, for example, this is the formed crane.
+[ 1214.4] This is the set of folds, which essentially gives you the crane.
+[ 1217.5] And one can ask, is there something
+[ 1219.0] specific about flat foldability?
+[ 1223.5] So this is now two little results, which I'm going to tell you.
+[ 1228.8] I'm going to show you by basically demonstrating.
+[ 1231.4] The equations are there just so that you
+[ 1234.8] know that one can make this quantitative.
+[ 1236.8] But the intuition, the concept, is very simple.
+[ 1239.4] So I have here, so this was a flat sheet of paper.
+[ 1243.0] Initially, I folded it.
+[ 1244.3] And when I folded it, I got one, two, three mountain folds
+[ 1249.9] and one valley fold.
+[ 1250.9] And of course, it's exactly the same.
+[ 1252.2] I flip it around where I have now one mountain and three valleys.
+[ 1255.7] And these three mountains and one valley, or vice versa,
+[ 1258.4] met at the point.
