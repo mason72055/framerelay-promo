@@ -166,5 +166,13 @@
    "tiktok: scheduled 2026-12-17T00:37:00.000Z",
    "instagram: scheduled 2026-12-17T00:37:00.000Z"
   ]
+ },
+ "sc-17-conservator": {
+  "date": "2026-12-28",
+  "results": [
+   "youtube: ERROR You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
+   "tiktok: scheduled 2026-12-29T04:41:30.000Z",
+   "instagram: scheduled 2026-12-29T04:41:30.000Z"
+  ]
  }
 }
