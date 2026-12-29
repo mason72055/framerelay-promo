@@ -1,0 +1,273 @@
+{
+ "name": "sc-23-backdated",
+ "style": "showcase",
+ "file": "videos/showcase/sc-23-backdated.mp4",
+ "seconds": 20.4,
+ "caption": "One 59-minute talk, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Patti Mikkelsen and Richard Erwin, Public Domain. framerelay.app",
+ "yt_title": "One long talk, 3 ready-to-post clips #shorts",
+ "captions_text": "There were so many people that he was serving who had people had passed away in the last 10 years that didn't have a stone in the cemetery, they could now go to him and say, can you cut a stone for somebody that passed away?",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 673.4,
+   "label": "Slate vs marble",
+   "hook": "Why the older stones look better"
+  },
+  {
+   "at": 985.6,
+   "label": "The only one",
+   "hook": "The only stone cutter in town"
+  },
+  {
+   "at": 1019.4,
+   "label": "Backdated",
+   "hook": "Why some gravestones are backdated"
+  }
+ ],
+ "source": {
+  "spec": "ia:BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+  "page": "https://archive.org/details/BartlettAdamsStoneCutter",
+  "media": "https://archive.org/download/BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+  "title": "Bartlett Adams: Stone Cutter",
+  "creator": "Patti Mikkelsen, Richard Erwin",
+  "license": "Public Domain",
+  "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "credited_as": "Patti Mikkelsen and Richard Erwin",
+  "license_checked_utc": "2026-12-29T19:53:08Z",
+  "featured_clip_start": 1019.39,
+  "featured_clip_end": 1031.75,
+  "crop_x": 0.42
+ },
+ "words": [
+  {
+   "w": "There",
+   "s": 0.15000000000000036,
+   "e": 0.16999999999999993
+  },
+  {
+   "w": "were",
+   "s": 0.16999999999999993,
+   "e": 0.27000000000000046
+  },
+  {
+   "w": "so",
+   "s": 0.27000000000000046,
+   "e": 0.4900000000000002
+  },
+  {
+   "w": "many",
+   "s": 0.4900000000000002,
+   "e": 0.6299999999999999
+  },
+  {
+   "w": "people",
+   "s": 0.6299999999999999,
+   "e": 1.0900000000000007
+  },
+  {
+   "w": "that",
+   "s": 1.0900000000000007,
+   "e": 1.71
+  },
+  {
+   "w": "he",
+   "s": 1.71,
+   "e": 1.87
+  },
+  {
+   "w": "was",
+   "s": 1.87,
+   "e": 2.0300000000000002
+  },
+  {
+   "w": "serving",
+   "s": 2.0300000000000002,
+   "e": 2.5300000000000002
+  },
+  {
+   "w": "who",
+   "s": 2.5300000000000002,
+   "e": 3.170000000000001
+  },
+  {
+   "w": "had",
+   "s": 3.170000000000001,
+   "e": 3.3899999999999997
+  },
+  {
+   "w": "people",
+   "s": 3.3899999999999997,
+   "e": 3.8099999999999996
+  },
+  {
+   "w": "had",
+   "s": 3.8099999999999996,
+   "e": 4.010000000000001
+  },
+  {
+   "w": "passed",
+   "s": 4.010000000000001,
+   "e": 4.3500000000000005
+  },
+  {
+   "w": "away",
+   "s": 4.3500000000000005,
+   "e": 4.750000000000001
+  },
+  {
+   "w": "in",
+   "s": 4.750000000000001,
+   "e": 5.170000000000001
+  },
+  {
+   "w": "the",
+   "s": 5.170000000000001,
+   "e": 5.29
+  },
+  {
+   "w": "last",
+   "s": 5.29,
+   "e": 5.89
+  },
+  {
+   "w": "10",
+   "s": 5.89,
+   "e": 6.170000000000001
+  },
+  {
+   "w": "years",
+   "s": 6.170000000000001,
+   "e": 6.510000000000001
+  },
+  {
+   "w": "that",
+   "s": 6.510000000000001,
+   "e": 6.69
+  },
+  {
+   "w": "didn't",
+   "s": 6.69,
+   "e": 6.8500000000000005
+  },
+  {
+   "w": "have",
+   "s": 6.8500000000000005,
+   "e": 6.990000000000001
+  },
+  {
+   "w": "a",
+   "s": 6.990000000000001,
+   "e": 7.11
+  },
+  {
+   "w": "stone",
+   "s": 7.11,
+   "e": 7.31
+  },
+  {
+   "w": "in",
+   "s": 7.31,
+   "e": 7.430000000000001
+  },
+  {
+   "w": "the",
+   "s": 7.430000000000001,
+   "e": 7.53
+  },
+  {
+   "w": "cemetery,",
+   "s": 7.53,
+   "e": 8.07
+  },
+  {
+   "w": "they",
+   "s": 8.530000000000001,
+   "e": 8.57
+  },
+  {
+   "w": "could",
+   "s": 8.57,
+   "e": 8.689999999999998
+  },
+  {
+   "w": "now",
+   "s": 8.689999999999998,
+   "e": 8.89
+  },
+  {
+   "w": "go",
+   "s": 8.89,
+   "e": 9.030000000000001
+  },
+  {
+   "w": "to",
+   "s": 9.030000000000001,
+   "e": 9.149999999999999
+  },
+  {
+   "w": "him",
+   "s": 9.149999999999999,
+   "e": 9.25
+  },
+  {
+   "w": "and",
+   "s": 9.25,
+   "e": 9.370000000000001
+  },
+  {
+   "w": "say,",
+   "s": 9.370000000000001,
+   "e": 9.61
+  },
+  {
+   "w": "can",
+   "s": 9.870000000000001,
+   "e": 10.129999999999999
+  },
+  {
+   "w": "you",
+   "s": 10.129999999999999,
+   "e": 10.25
+  },
+  {
+   "w": "cut",
+   "s": 10.25,
+   "e": 10.39
+  },
+  {
+   "w": "a",
+   "s": 10.39,
+   "e": 10.489999999999998
+  },
+  {
+   "w": "stone",
+   "s": 10.489999999999998,
+   "e": 10.73
+  },
+  {
+   "w": "for",
+   "s": 10.73,
+   "e": 10.989999999999998
+  },
+  {
+   "w": "somebody",
+   "s": 10.989999999999998,
+   "e": 11.43
+  },
+  {
+   "w": "that",
+   "s": 11.43,
+   "e": 11.530000000000001
+  },
+  {
+   "w": "passed",
+   "s": 11.530000000000001,
+   "e": 11.71
+  },
+  {
+   "w": "away?",
+   "s": 11.71,
+   "e": 12.009999999999998
+  }
+ ]
+}
