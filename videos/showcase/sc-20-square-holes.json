@@ -1,0 +1,338 @@
+{
+ "name": "sc-20-square-holes",
+ "style": "showcase",
+ "file": "videos/showcase/sc-20-square-holes.mp4",
+ "seconds": 30.9,
+ "caption": "One 20-minute tour, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Woolwich Channel 12, CC0. framerelay.app",
+ "yt_title": "One long tour, 3 ready-to-post clips #shorts",
+ "captions_text": "it's a mortising machine. And this is for actually cutting square holes. That's very interesting. Yes, it is interesting. But in woodworking, a lot of joinery that I do is tenons, which are square pieces going into square holes, and then they lock together and fasten. And that's how one way of getting two pieces of wood together.",
+ "cutaways_in_clip": [
+  [
+   0.0,
+   0.8
+  ]
+ ],
+ "moments": [
+  {
+   "at": 160.0,
+   "label": "The workbench",
+   "hook": "The most important part of the shop"
+  },
+  {
+   "at": 513.8,
+   "label": "Square holes",
+   "hook": "The machine that cuts square holes"
+  },
+  {
+   "at": 646.0,
+   "label": "Raised panel",
+   "hook": "How a door panel floats free"
+  }
+ ],
+ "source": {
+  "spec": "ia:CharlesDurfeeCabinetMaker/CharlesDurfeeCabinetMaker.mp4",
+  "page": "https://archive.org/details/CharlesDurfeeCabinetMaker",
+  "media": "https://archive.org/download/CharlesDurfeeCabinetMaker/CharlesDurfeeCabinetMaker.mp4",
+  "title": "Charles Durfee Cabinet Maker",
+  "creator": "Woolwich Channel 12",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "credited_as": "Woolwich Channel 12",
+  "license_checked_utc": "2026-12-29T20:02:14Z",
+  "featured_clip_start": 513.75,
+  "featured_clip_end": 536.62,
+  "crop_x": 0.45
+ },
+ "words": [
+  {
+   "w": "it's",
+   "s": 0.15000000000000036,
+   "e": 0.25
+  },
+  {
+   "w": "a",
+   "s": 0.25,
+   "e": 0.3700000000000001
+  },
+  {
+   "w": "mortising",
+   "s": 0.3700000000000001,
+   "e": 0.7699999999999996
+  },
+  {
+   "w": "machine.",
+   "s": 0.7699999999999996,
+   "e": 1.17
+  },
+  {
+   "w": "And",
+   "s": 1.4100000000000001,
+   "e": 1.4100000000000001
+  },
+  {
+   "w": "this",
+   "s": 1.4100000000000001,
+   "e": 1.5300000000000002
+  },
+  {
+   "w": "is",
+   "s": 1.5300000000000002,
+   "e": 1.67
+  },
+  {
+   "w": "for",
+   "s": 1.67,
+   "e": 1.9500000000000002
+  },
+  {
+   "w": "actually",
+   "s": 1.9500000000000002,
+   "e": 2.3899999999999997
+  },
+  {
+   "w": "cutting",
+   "s": 2.3899999999999997,
+   "e": 3.1100000000000003
+  },
+  {
+   "w": "square",
+   "s": 3.1100000000000003,
+   "e": 3.5500000000000007
+  },
+  {
+   "w": "holes.",
+   "s": 3.5500000000000007,
+   "e": 3.91
+  },
+  {
+   "w": "That's",
+   "s": 5.949999999999999,
+   "e": 6.51
+  },
+  {
+   "w": "very",
+   "s": 6.51,
+   "e": 6.67
+  },
+  {
+   "w": "interesting.",
+   "s": 6.67,
+   "e": 7.07
+  },
+  {
+   "w": "Yes,",
+   "s": 7.41,
+   "e": 7.43
+  },
+  {
+   "w": "it",
+   "s": 7.51,
+   "e": 7.59
+  },
+  {
+   "w": "is",
+   "s": 7.59,
+   "e": 7.73
+  },
+  {
+   "w": "interesting.",
+   "s": 7.73,
+   "e": 8.19
+  },
+  {
+   "w": "But",
+   "s": 8.51,
+   "e": 8.51
+  },
+  {
+   "w": "in",
+   "s": 8.51,
+   "e": 8.79
+  },
+  {
+   "w": "woodworking,",
+   "s": 8.79,
+   "e": 9.35
+  },
+  {
+   "w": "a",
+   "s": 9.91,
+   "e": 10.11
+  },
+  {
+   "w": "lot",
+   "s": 10.11,
+   "e": 10.29
+  },
+  {
+   "w": "of",
+   "s": 10.29,
+   "e": 10.45
+  },
+  {
+   "w": "joinery",
+   "s": 10.45,
+   "e": 10.95
+  },
+  {
+   "w": "that",
+   "s": 10.95,
+   "e": 11.21
+  },
+  {
+   "w": "I",
+   "s": 11.21,
+   "e": 11.39
+  },
+  {
+   "w": "do",
+   "s": 11.39,
+   "e": 11.670000000000002
+  },
+  {
+   "w": "is",
+   "s": 11.670000000000002,
+   "e": 12.11
+  },
+  {
+   "w": "tenons,",
+   "s": 12.11,
+   "e": 13.71
+  },
+  {
+   "w": "which",
+   "s": 13.77,
+   "e": 13.89
+  },
+  {
+   "w": "are",
+   "s": 13.89,
+   "e": 14.170000000000002
+  },
+  {
+   "w": "square",
+   "s": 14.170000000000002,
+   "e": 15.030000000000001
+  },
+  {
+   "w": "pieces",
+   "s": 15.030000000000001,
+   "e": 16.01
+  },
+  {
+   "w": "going",
+   "s": 16.01,
+   "e": 16.39
+  },
+  {
+   "w": "into",
+   "s": 16.39,
+   "e": 16.99
+  },
+  {
+   "w": "square",
+   "s": 16.99,
+   "e": 17.69
+  },
+  {
+   "w": "holes,",
+   "s": 17.69,
+   "e": 18.15
+  },
+  {
+   "w": "and",
+   "s": 18.27,
+   "e": 18.61
+  },
+  {
+   "w": "then",
+   "s": 18.61,
+   "e": 18.77
+  },
+  {
+   "w": "they",
+   "s": 18.77,
+   "e": 18.93
+  },
+  {
+   "w": "lock",
+   "s": 18.93,
+   "e": 19.13
+  },
+  {
+   "w": "together",
+   "s": 19.13,
+   "e": 19.55
+  },
+  {
+   "w": "and",
+   "s": 19.55,
+   "e": 19.97
+  },
+  {
+   "w": "fasten.",
+   "s": 19.97,
+   "e": 20.49
+  },
+  {
+   "w": "And",
+   "s": 20.59,
+   "e": 20.59
+  },
+  {
+   "w": "that's",
+   "s": 20.59,
+   "e": 20.81
+  },
+  {
+   "w": "how",
+   "s": 20.81,
+   "e": 20.97
+  },
+  {
+   "w": "one",
+   "s": 20.97,
+   "e": 21.19
+  },
+  {
+   "w": "way",
+   "s": 21.19,
+   "e": 21.37
+  },
+  {
+   "w": "of",
+   "s": 21.37,
+   "e": 21.49
+  },
+  {
+   "w": "getting",
+   "s": 21.49,
+   "e": 21.63
+  },
+  {
+   "w": "two",
+   "s": 21.63,
+   "e": 21.95
+  },
+  {
+   "w": "pieces",
+   "s": 21.95,
+   "e": 22.23
+  },
+  {
+   "w": "of",
+   "s": 22.23,
+   "e": 22.41
+  },
+  {
+   "w": "wood",
+   "s": 22.41,
+   "e": 22.55
+  },
+  {
+   "w": "together.",
+   "s": 22.55,
+   "e": 22.87
+  }
+ ]
+}
