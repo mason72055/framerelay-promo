@@ -1,0 +1,313 @@
+{
+ "name": "sc-24-pigeon-price",
+ "style": "showcase",
+ "file": "videos/showcase/sc-24-pigeon-price.mp4",
+ "seconds": 23.4,
+ "caption": "One 28-minute interview, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: WCCA, CC BY. framerelay.app",
+ "yt_title": "One long interview, 3 ready-to-post clips #shorts",
+ "captions_text": "you can get some pigeons like you're just basic common pigeon if you would buy off a breeder you know for 20 to 50 dollars but they can range anywhere from like the pedigree ones for their their parents won races or shows those can range anywhere from a thousand to ten thousand dollars",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 234.2,
+   "label": "The price",
+   "hook": "A pigeon can cost $10,000"
+  },
+  {
+   "at": 449.2,
+   "label": "Lifespan",
+   "hook": "Homing pigeons can live 15 years"
+  },
+  {
+   "at": 622.0,
+   "label": "Race day",
+   "hook": "How a pigeon race actually works"
+  }
+ ],
+ "source": {
+  "spec": "ia:HIDDENTREASURES57/HIDDENTREASURES57.mp4",
+  "page": "https://archive.org/details/HIDDENTREASURES57",
+  "media": "https://archive.org/download/HIDDENTREASURES57/HIDDENTREASURES57.mp4",
+  "title": "Hidden Treasures #57 Homing Pigeons",
+  "creator": "WCCA",
+  "license": "CC BY 3.0",
+  "license_url": "http://creativecommons.org/licenses/by/3.0/",
+  "credited_as": "WCCA",
+  "license_checked_utc": "2026-12-29T22:37:50Z",
+  "featured_clip_start": 234.2,
+  "featured_clip_end": 249.62,
+  "crop_x": 0.47
+ },
+ "words": [
+  {
+   "w": "you",
+   "s": 0.0,
+   "e": 0.54
+  },
+  {
+   "w": "can",
+   "s": 0.54,
+   "e": 0.6799999999999997
+  },
+  {
+   "w": "get",
+   "s": 0.6799999999999997,
+   "e": 0.8199999999999994
+  },
+  {
+   "w": "some",
+   "s": 0.8199999999999994,
+   "e": 1.0
+  },
+  {
+   "w": "pigeons",
+   "s": 1.0,
+   "e": 1.3399999999999999
+  },
+  {
+   "w": "like",
+   "s": 1.3399999999999999,
+   "e": 1.58
+  },
+  {
+   "w": "you're",
+   "s": 1.58,
+   "e": 1.7800000000000002
+  },
+  {
+   "w": "just",
+   "s": 1.7800000000000002,
+   "e": 1.96
+  },
+  {
+   "w": "basic",
+   "s": 1.96,
+   "e": 2.24
+  },
+  {
+   "w": "common",
+   "s": 2.24,
+   "e": 2.58
+  },
+  {
+   "w": "pigeon",
+   "s": 2.58,
+   "e": 2.84
+  },
+  {
+   "w": "if",
+   "s": 2.84,
+   "e": 3.0199999999999996
+  },
+  {
+   "w": "you",
+   "s": 3.0199999999999996,
+   "e": 3.0999999999999996
+  },
+  {
+   "w": "would",
+   "s": 3.0999999999999996,
+   "e": 3.2
+  },
+  {
+   "w": "buy",
+   "s": 3.2,
+   "e": 3.38
+  },
+  {
+   "w": "off",
+   "s": 3.38,
+   "e": 3.54
+  },
+  {
+   "w": "a",
+   "s": 3.54,
+   "e": 3.66
+  },
+  {
+   "w": "breeder",
+   "s": 3.66,
+   "e": 4.14
+  },
+  {
+   "w": "you",
+   "s": 4.14,
+   "e": 4.64
+  },
+  {
+   "w": "know",
+   "s": 4.64,
+   "e": 4.76
+  },
+  {
+   "w": "for",
+   "s": 4.76,
+   "e": 4.94
+  },
+  {
+   "w": "20",
+   "s": 4.94,
+   "e": 5.2
+  },
+  {
+   "w": "to",
+   "s": 5.2,
+   "e": 5.36
+  },
+  {
+   "w": "50",
+   "s": 5.36,
+   "e": 5.62
+  },
+  {
+   "w": "dollars",
+   "s": 5.62,
+   "e": 6.04
+  },
+  {
+   "w": "but",
+   "s": 6.04,
+   "e": 6.659999999999999
+  },
+  {
+   "w": "they",
+   "s": 6.659999999999999,
+   "e": 6.839999999999999
+  },
+  {
+   "w": "can",
+   "s": 6.839999999999999,
+   "e": 7.0200000000000005
+  },
+  {
+   "w": "range",
+   "s": 7.0200000000000005,
+   "e": 7.36
+  },
+  {
+   "w": "anywhere",
+   "s": 7.36,
+   "e": 7.8
+  },
+  {
+   "w": "from",
+   "s": 7.8,
+   "e": 8.120000000000001
+  },
+  {
+   "w": "like",
+   "s": 8.120000000000001,
+   "e": 8.260000000000002
+  },
+  {
+   "w": "the",
+   "s": 8.260000000000002,
+   "e": 8.379999999999999
+  },
+  {
+   "w": "pedigree",
+   "s": 8.379999999999999,
+   "e": 8.7
+  },
+  {
+   "w": "ones",
+   "s": 8.7,
+   "e": 9.120000000000001
+  },
+  {
+   "w": "for",
+   "s": 9.120000000000001,
+   "e": 9.52
+  },
+  {
+   "w": "their",
+   "s": 9.52,
+   "e": 9.760000000000002
+  },
+  {
+   "w": "their",
+   "s": 9.760000000000002,
+   "e": 10.04
+  },
+  {
+   "w": "parents",
+   "s": 10.04,
+   "e": 10.399999999999999
+  },
+  {
+   "w": "won",
+   "s": 10.399999999999999,
+   "e": 10.600000000000001
+  },
+  {
+   "w": "races",
+   "s": 10.600000000000001,
+   "e": 11.04
+  },
+  {
+   "w": "or",
+   "s": 11.04,
+   "e": 11.34
+  },
+  {
+   "w": "shows",
+   "s": 11.34,
+   "e": 11.82
+  },
+  {
+   "w": "those",
+   "s": 11.82,
+   "e": 12.419999999999998
+  },
+  {
+   "w": "can",
+   "s": 12.419999999999998,
+   "e": 12.66
+  },
+  {
+   "w": "range",
+   "s": 12.66,
+   "e": 12.879999999999999
+  },
+  {
+   "w": "anywhere",
+   "s": 12.879999999999999,
+   "e": 13.2
+  },
+  {
+   "w": "from",
+   "s": 13.2,
+   "e": 13.400000000000002
+  },
+  {
+   "w": "a",
+   "s": 13.400000000000002,
+   "e": 13.5
+  },
+  {
+   "w": "thousand",
+   "s": 13.5,
+   "e": 13.920000000000002
+  },
+  {
+   "w": "to",
+   "s": 13.920000000000002,
+   "e": 14.280000000000001
+  },
+  {
+   "w": "ten",
+   "s": 14.280000000000001,
+   "e": 14.66
+  },
+  {
+   "w": "thousand",
+   "s": 14.66,
+   "e": 14.98
+  },
+  {
+   "w": "dollars",
+   "s": 14.98,
+   "e": 15.420000000000002
+  }
+ ]
+}
