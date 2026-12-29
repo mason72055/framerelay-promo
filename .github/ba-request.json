@@ -1,19 +1,143 @@
 {
- "mode": "scout",
- "loose": true,
- "quote_min_s": 6,
- "quote_max_s": 30,
- "min_minutes": 5,
- "max": 11,
- "rows": 10,
- "inspect": 11,
- "transcribe_from_minute": 1,
- "transcribe_minutes": 20,
- "max_quotes": 25,
- "terms": [],
- "ia_queries": [
-  "identifier:(\"Farmers_Talk_-_Gerald_Wilcox\" OR \"Farmers_Talk_-_Orb_Weaver_Farm\" OR \"Farmers_Talk_-_Salvation_Farms\" OR \"Two_Towns_Garden_Tour_-_Jan_de_Vries\" OR \"Two_Towns_Garden_Tour_-_J._Brooks_Buxton\" OR \"Two_Towns_GardenTour_-_Cynthia_Seybolt\")",
-  "identifier:(\"snafuinfinitypublic-science_oragami-CL19\" OR \"snafuinfinitycontemp-science_dark-age-universe-CL19\" OR \"contemp-science_DNA-in-Cells-CL19\" OR \"Memory_Map_-_Bridge_Street\" OR \"HIDDENTREASURES57\")"
- ],
- "skip": []
+ "mode": "build",
+ "builds": [
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-24-pigeon-price",
+   "source": "ia:HIDDENTREASURES57/HIDDENTREASURES57.mp4",
+   "credit": "WCCA",
+   "kind": "interview",
+   "crop_x": 0.47,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "The price",
+     "hook": "A pigeon can cost $10,000",
+     "clip_start": 231,
+     "clip_end": 253,
+     "feature": true,
+     "start_text": "you can get some pigeons",
+     "end_after": "for a pigeon",
+     "min_s": 6,
+     "max_s": 30
+    },
+    {
+     "label": "Lifespan",
+     "hook": "Homing pigeons can live 15 years",
+     "clip_start": 447.2,
+     "clip_end": 462,
+     "lead": 2.0
+    },
+    {
+     "label": "Race day",
+     "hook": "How a pigeon race actually works",
+     "clip_start": 620,
+     "clip_end": 642,
+     "lead": 2.0
+    }
+   ]
+  },
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-25-farm-surplus",
+   "source": "ia:Farmers_Talk_-_Salvation_Farms/Farmers_Talk_-_Salvation_Farms.mp4",
+   "credit": "MMCTV",
+   "kind": "interview",
+   "crop_x": 0.73,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "Left behind",
+     "hook": "Tons of farm food never gets used",
+     "clip_start": 424,
+     "clip_end": 449,
+     "feature": true,
+     "start_text": "there's still a lot",
+     "end_after": "properly distributed",
+     "min_s": 6,
+     "max_s": 30
+    }
+   ]
+  },
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-26-pigeon-race",
+   "source": "ia:HIDDENTREASURES57/HIDDENTREASURES57.mp4",
+   "credit": "WCCA",
+   "kind": "interview",
+   "crop_x": 0.47,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "The price",
+     "hook": "A pigeon can cost $10,000",
+     "clip_start": 233.4,
+     "clip_end": 250,
+     "lead": 2.0
+    },
+    {
+     "label": "Lifespan",
+     "hook": "Homing pigeons can live 15 years",
+     "clip_start": 447.2,
+     "clip_end": 462,
+     "lead": 2.0
+    },
+    {
+     "label": "Race day",
+     "hook": "How a pigeon race actually works",
+     "clip_start": 616,
+     "clip_end": 646,
+     "feature": true,
+     "start_text": "Everybody meets up",
+     "end_after": "was the fastest",
+     "min_s": 6,
+     "max_s": 30
+    }
+   ]
+  },
+  {
+   "style": "showcase",
+   "out": "videos/showcase",
+   "strict": false,
+   "name": "sc-27-pigeon-life",
+   "source": "ia:HIDDENTREASURES57/HIDDENTREASURES57.mp4",
+   "credit": "WCCA",
+   "kind": "interview",
+   "crop_x": 0.47,
+   "hook_top": 900,
+   "moments": [
+    {
+     "label": "The price",
+     "hook": "A pigeon can cost $10,000",
+     "clip_start": 233.4,
+     "clip_end": 250,
+     "lead": 2.0
+    },
+    {
+     "label": "Lifespan",
+     "hook": "Homing pigeons can live 15 years",
+     "clip_start": 445,
+     "clip_end": 467,
+     "feature": true,
+     "start_text": "A homing pigeon is",
+     "end_after": "dangers out there for them",
+     "min_s": 6,
+     "max_s": 30
+    },
+    {
+     "label": "Race day",
+     "hook": "How a pigeon race actually works",
+     "clip_start": 620,
+     "clip_end": 642,
+     "lead": 2.0
+    }
+   ]
+  }
+ ]
 }
