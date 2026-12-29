@@ -19,7 +19,7 @@
      "clip_end": 253,
      "feature": true,
      "start_text": "you can get some pigeons",
-     "end_after": "for a pigeon",
+     "end_after": "ten thousand dollars",
      "min_s": 6,
      "max_s": 30
     },
@@ -48,7 +48,7 @@
    "credit": "MMCTV",
    "kind": "interview",
    "crop_x": 0.73,
-   "hook_top": 900,
+   "hook_top": 60,
    "moments": [
     {
      "label": "Left behind",
@@ -58,44 +58,6 @@
      "feature": true,
      "start_text": "there's still a lot",
      "end_after": "properly distributed",
-     "min_s": 6,
-     "max_s": 30
-    }
-   ]
-  },
-  {
-   "style": "showcase",
-   "out": "videos/showcase",
-   "strict": false,
-   "name": "sc-26-pigeon-race",
-   "source": "ia:HIDDENTREASURES57/HIDDENTREASURES57.mp4",
-   "credit": "WCCA",
-   "kind": "interview",
-   "crop_x": 0.47,
-   "hook_top": 900,
-   "moments": [
-    {
-     "label": "The price",
-     "hook": "A pigeon can cost $10,000",
-     "clip_start": 233.4,
-     "clip_end": 250,
-     "lead": 2.0
-    },
-    {
-     "label": "Lifespan",
-     "hook": "Homing pigeons can live 15 years",
-     "clip_start": 447.2,
-     "clip_end": 462,
-     "lead": 2.0
-    },
-    {
-     "label": "Race day",
-     "hook": "How a pigeon race actually works",
-     "clip_start": 616,
-     "clip_end": 646,
-     "feature": true,
-     "start_text": "Everybody meets up",
-     "end_after": "was the fastest",
      "min_s": 6,
      "max_s": 30
     }
@@ -125,7 +87,7 @@
      "clip_start": 445,
      "clip_end": 467,
      "feature": true,
-     "start_text": "A homing pigeon is",
+     "start_text": "A homing pigeon will",
      "end_after": "dangers out there for them",
      "min_s": 6,
      "max_s": 30
