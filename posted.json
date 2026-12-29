@@ -174,5 +174,13 @@
    "tiktok: scheduled 2026-12-29T04:41:30.000Z",
    "instagram: scheduled 2026-12-29T04:41:30.000Z"
   ]
+ },
+ "sc-18-chairs": {
+  "date": "2026-12-29",
+  "results": [
+   "youtube: ERROR Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+   "tiktok: scheduled 2026-12-30T00:37:00.000Z",
+   "instagram: scheduled 2026-12-30T00:37:00.000Z"
+  ]
  }
 }
