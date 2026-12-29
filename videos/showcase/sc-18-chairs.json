@@ -1,0 +1,228 @@
+{
+ "name": "sc-18-chairs",
+ "style": "showcase",
+ "file": "videos/showcase/sc-18-chairs.mp4",
+ "seconds": 23.3,
+ "caption": "One 20-minute tour, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Woolwich Channel 12, CC0. framerelay.app",
+ "yt_title": "One long tour, 3 ready-to-post clips #shorts",
+ "captions_text": "We all know about chairs falling apart and that's usually why. That's actually another reason that this is made with no glue. These panels are just able to float inside the frame so that they can move",
+ "cutaways_in_clip": [],
+ "moments": [
+  {
+   "at": 512.6,
+   "label": "Square holes",
+   "hook": "The machine that cuts square holes"
+  },
+  {
+   "at": 841.0,
+   "label": "No glue",
+   "hook": "Why old chairs fall apart"
+  },
+  {
+   "at": 867.8,
+   "label": "The showpiece",
+   "hook": "A slimmed-down Windsor chair"
+  }
+ ],
+ "source": {
+  "spec": "ia:CharlesDurfeeCabinetMaker/CharlesDurfeeCabinetMaker.mp4",
+  "page": "https://archive.org/details/CharlesDurfeeCabinetMaker",
+  "media": "https://archive.org/download/CharlesDurfeeCabinetMaker/CharlesDurfeeCabinetMaker.mp4",
+  "title": "Charles Durfee Cabinet Maker",
+  "creator": "Woolwich Channel 12",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "credited_as": "Woolwich Channel 12",
+  "license_checked_utc": "2026-12-29T19:37:47Z",
+  "featured_clip_start": 840.97,
+  "featured_clip_end": 856.26,
+  "crop_x": 0.59
+ },
+ "words": [
+  {
+   "w": "We",
+   "s": 0.1499999999999999,
+   "e": 0.1499999999999999
+  },
+  {
+   "w": "all",
+   "s": 0.1499999999999999,
+   "e": 0.3099999999999996
+  },
+  {
+   "w": "know",
+   "s": 0.3099999999999996,
+   "e": 0.46999999999999975
+  },
+  {
+   "w": "about",
+   "s": 0.46999999999999975,
+   "e": 0.7899999999999996
+  },
+  {
+   "w": "chairs",
+   "s": 0.7899999999999996,
+   "e": 1.4700000000000002
+  },
+  {
+   "w": "falling",
+   "s": 1.4700000000000002,
+   "e": 1.7899999999999996
+  },
+  {
+   "w": "apart",
+   "s": 1.7899999999999996,
+   "e": 2.1299999999999994
+  },
+  {
+   "w": "and",
+   "s": 2.1299999999999994,
+   "e": 2.27
+  },
+  {
+   "w": "that's",
+   "s": 2.27,
+   "e": 2.47
+  },
+  {
+   "w": "usually",
+   "s": 2.47,
+   "e": 2.73
+  },
+  {
+   "w": "why.",
+   "s": 2.73,
+   "e": 3.11
+  },
+  {
+   "w": "That's",
+   "s": 3.9899999999999998,
+   "e": 4.23
+  },
+  {
+   "w": "actually",
+   "s": 4.23,
+   "e": 4.67
+  },
+  {
+   "w": "another",
+   "s": 4.67,
+   "e": 4.890000000000001
+  },
+  {
+   "w": "reason",
+   "s": 4.890000000000001,
+   "e": 5.229999999999999
+  },
+  {
+   "w": "that",
+   "s": 5.229999999999999,
+   "e": 5.629999999999999
+  },
+  {
+   "w": "this",
+   "s": 5.629999999999999,
+   "e": 6.27
+  },
+  {
+   "w": "is",
+   "s": 6.27,
+   "e": 7.17
+  },
+  {
+   "w": "made",
+   "s": 7.17,
+   "e": 7.43
+  },
+  {
+   "w": "with",
+   "s": 7.43,
+   "e": 8.069999999999999
+  },
+  {
+   "w": "no",
+   "s": 8.069999999999999,
+   "e": 8.85
+  },
+  {
+   "w": "glue.",
+   "s": 8.85,
+   "e": 9.19
+  },
+  {
+   "w": "These",
+   "s": 9.43,
+   "e": 9.569999999999999
+  },
+  {
+   "w": "panels",
+   "s": 9.569999999999999,
+   "e": 10.69
+  },
+  {
+   "w": "are",
+   "s": 10.69,
+   "e": 10.95
+  },
+  {
+   "w": "just",
+   "s": 10.95,
+   "e": 11.149999999999999
+  },
+  {
+   "w": "able",
+   "s": 11.149999999999999,
+   "e": 11.83
+  },
+  {
+   "w": "to",
+   "s": 11.83,
+   "e": 12.03
+  },
+  {
+   "w": "float",
+   "s": 12.03,
+   "e": 12.29
+  },
+  {
+   "w": "inside",
+   "s": 12.29,
+   "e": 12.75
+  },
+  {
+   "w": "the",
+   "s": 12.75,
+   "e": 13.249999999999998
+  },
+  {
+   "w": "frame",
+   "s": 13.249999999999998,
+   "e": 13.729999999999999
+  },
+  {
+   "w": "so",
+   "s": 13.729999999999999,
+   "e": 14.549999999999999
+  },
+  {
+   "w": "that",
+   "s": 14.549999999999999,
+   "e": 14.709999999999999
+  },
+  {
+   "w": "they",
+   "s": 14.709999999999999,
+   "e": 14.85
+  },
+  {
+   "w": "can",
+   "s": 14.85,
+   "e": 14.99
+  },
+  {
+   "w": "move",
+   "s": 14.99,
+   "e": 15.290000000000001
+  }
+ ]
+}

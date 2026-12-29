@@ -342,6 +342,51 @@
     "license_checked_utc": "2026-12-28T23:00:06Z"
    },
    "promo": "holiday50"
+  },
+  {
+   "id": "sc-18-chairs",
+   "type": "showcase",
+   "file": "videos/showcase/sc-18-chairs.mp4",
+   "caption": "One 20-minute tour, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Woolwich Channel 12, CC0. framerelay.app",
+   "yt_title": "One long tour, 3 ready-to-post clips #shorts",
+   "source": {
+    "page": "https://archive.org/details/CharlesDurfeeCabinetMaker",
+    "title": "Charles Durfee Cabinet Maker",
+    "credited_as": "Woolwich Channel 12",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "license_checked_utc": "2026-12-29T19:37:47Z"
+   }
+  },
+  {
+   "id": "sc-22-bathtub-sleigh",
+   "type": "showcase",
+   "file": "videos/showcase/sc-22-bathtub-sleigh.mp4",
+   "caption": "One 19-minute tour, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Richard Erwin, Patti Mikkelsen and Gary Harriman, Public Domain. framerelay.app",
+   "yt_title": "One long tour, 3 ready-to-post clips #shorts",
+   "source": {
+    "page": "https://archive.org/details/PreservingHorseDrawnVehiclesPart2",
+    "title": "Preserving Horse Drawn Vehicles Part 2",
+    "credited_as": "Richard Erwin, Patti Mikkelsen and Gary Harriman",
+    "license": "Public Domain",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "license_checked_utc": "2026-12-29T19:49:36Z"
+   }
+  },
+  {
+   "id": "sc-23-backdated",
+   "type": "showcase",
+   "file": "videos/showcase/sc-23-backdated.mp4",
+   "caption": "One 59-minute talk, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Patti Mikkelsen and Richard Erwin, Public Domain. framerelay.app",
+   "yt_title": "One long talk, 3 ready-to-post clips #shorts",
+   "source": {
+    "page": "https://archive.org/details/BartlettAdamsStoneCutter",
+    "title": "Bartlett Adams: Stone Cutter",
+    "credited_as": "Patti Mikkelsen and Richard Erwin",
+    "license": "Public Domain",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "license_checked_utc": "2026-12-29T19:53:08Z"
+   }
   }
  ],
  "hashtags": "#podcasting #youtubeshorts #contentcreator #repurposing"

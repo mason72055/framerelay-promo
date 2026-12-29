@@ -1,0 +1,238 @@
+{
+ "name": "sc-22-bathtub-sleigh",
+ "style": "showcase",
+ "file": "videos/showcase/sc-22-bathtub-sleigh.mp4",
+ "seconds": 28.1,
+ "caption": "One 19-minute tour, 3 moments worth posting, each turned into a vertical clip with captions.\nExample clip. Not a FrameRelay customer or endorsement.\nSource: Richard Erwin, Patti Mikkelsen and Gary Harriman, Public Domain. framerelay.app",
+ "yt_title": "One long tour, 3 ready-to-post clips #shorts",
+ "captions_text": "This is an interesting example of a very early sleigh. It's what's sometimes known as a bathtub sleigh, very close to the ground, heavy runners, and the inside of it is covered with a sort of felted material",
+ "cutaways_in_clip": [
+  [
+   0.0,
+   3.7
+  ]
+ ],
+ "moments": [
+  {
+   "at": 463.6,
+   "label": "Left outside",
+   "hook": "What ruins an old carriage"
+  },
+  {
+   "at": 826.8,
+   "label": "Bathtub sleigh",
+   "hook": "They called it a bathtub sleigh"
+  },
+  {
+   "at": 880.1,
+   "label": "Family ride",
+   "hook": "How a whole family rode in winter"
+  }
+ ],
+ "source": {
+  "spec": "ia:PreservingHorseDrawnVehiclesPart2/PreservingHorseDrawnVehiclesPart2.mp4",
+  "page": "https://archive.org/details/PreservingHorseDrawnVehiclesPart2",
+  "media": "https://archive.org/download/PreservingHorseDrawnVehiclesPart2/PreservingHorseDrawnVehiclesPart2.mp4",
+  "title": "Preserving Horse Drawn Vehicles Part 2",
+  "creator": "Richard Erwin,Patti Mikkelsen,Gary Harriman",
+  "license": "Public Domain",
+  "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "credited_as": "Richard Erwin, Patti Mikkelsen and Gary Harriman",
+  "license_checked_utc": "2026-12-29T19:49:36Z",
+  "featured_clip_start": 826.79,
+  "featured_clip_end": 846.9,
+  "crop_x": 0.72
+ },
+ "words": [
+  {
+   "w": "This",
+   "s": 0.15000000000000036,
+   "e": 0.5099999999999998
+  },
+  {
+   "w": "is",
+   "s": 0.5099999999999998,
+   "e": 0.6699999999999999
+  },
+  {
+   "w": "an",
+   "s": 0.6699999999999999,
+   "e": 0.8099999999999996
+  },
+  {
+   "w": "interesting",
+   "s": 0.8099999999999996,
+   "e": 1.2700000000000005
+  },
+  {
+   "w": "example",
+   "s": 1.2700000000000005,
+   "e": 1.7700000000000005
+  },
+  {
+   "w": "of",
+   "s": 1.7700000000000005,
+   "e": 2.05
+  },
+  {
+   "w": "a",
+   "s": 2.05,
+   "e": 2.13
+  },
+  {
+   "w": "very",
+   "s": 2.13,
+   "e": 2.45
+  },
+  {
+   "w": "early",
+   "s": 2.45,
+   "e": 2.9300000000000006
+  },
+  {
+   "w": "sleigh.",
+   "s": 2.9300000000000006,
+   "e": 3.7700000000000005
+  },
+  {
+   "w": "It's",
+   "s": 4.430000000000001,
+   "e": 4.989999999999999
+  },
+  {
+   "w": "what's",
+   "s": 4.989999999999999,
+   "e": 6.11
+  },
+  {
+   "w": "sometimes",
+   "s": 6.11,
+   "e": 6.39
+  },
+  {
+   "w": "known",
+   "s": 6.39,
+   "e": 6.749999999999999
+  },
+  {
+   "w": "as",
+   "s": 6.749999999999999,
+   "e": 6.930000000000001
+  },
+  {
+   "w": "a",
+   "s": 6.930000000000001,
+   "e": 7.05
+  },
+  {
+   "w": "bathtub",
+   "s": 7.05,
+   "e": 7.6499999999999995
+  },
+  {
+   "w": "sleigh,",
+   "s": 7.6499999999999995,
+   "e": 8.27
+  },
+  {
+   "w": "very",
+   "s": 8.309999999999999,
+   "e": 8.850000000000001
+  },
+  {
+   "w": "close",
+   "s": 8.850000000000001,
+   "e": 9.129999999999999
+  },
+  {
+   "w": "to",
+   "s": 9.129999999999999,
+   "e": 9.39
+  },
+  {
+   "w": "the",
+   "s": 9.39,
+   "e": 9.530000000000001
+  },
+  {
+   "w": "ground,",
+   "s": 9.530000000000001,
+   "e": 9.93
+  },
+  {
+   "w": "heavy",
+   "s": 10.150000000000002,
+   "e": 10.370000000000001
+  },
+  {
+   "w": "runners,",
+   "s": 10.370000000000001,
+   "e": 10.91
+  },
+  {
+   "w": "and",
+   "s": 11.830000000000002,
+   "e": 12.330000000000002
+  },
+  {
+   "w": "the",
+   "s": 12.330000000000002,
+   "e": 12.79
+  },
+  {
+   "w": "inside",
+   "s": 12.79,
+   "e": 13.350000000000001
+  },
+  {
+   "w": "of",
+   "s": 13.350000000000001,
+   "e": 13.61
+  },
+  {
+   "w": "it",
+   "s": 13.61,
+   "e": 14.310000000000002
+  },
+  {
+   "w": "is",
+   "s": 14.310000000000002,
+   "e": 14.990000000000002
+  },
+  {
+   "w": "covered",
+   "s": 14.990000000000002,
+   "e": 17.35
+  },
+  {
+   "w": "with",
+   "s": 17.35,
+   "e": 17.970000000000002
+  },
+  {
+   "w": "a",
+   "s": 17.970000000000002,
+   "e": 18.23
+  },
+  {
+   "w": "sort",
+   "s": 18.23,
+   "e": 18.61
+  },
+  {
+   "w": "of",
+   "s": 18.61,
+   "e": 18.75
+  },
+  {
+   "w": "felted",
+   "s": 18.75,
+   "e": 19.37
+  },
+  {
+   "w": "material",
+   "s": 19.37,
+   "e": 20.110000000000003
+  }
+ ]
+}

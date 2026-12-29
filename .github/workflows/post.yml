@@ -1,6 +1,9 @@
 name: Schedule next promo video
 on:
   schedule:
+    # GitHub often starts these hours late, so there are three tries; post.py stops if today is already done
+    - cron: "7 16 * * *"
+    - cron: "37 18 * * *"
     - cron: "7 22 * * *"   # every day ~4:07 PM Central (after the Sunday batch lands); post.py schedules the post for 6:37 PM Central
   workflow_dispatch:
     inputs:
@@ -16,6 +19,7 @@ on:
         description: "Type yes to only list the channels (posts nothing)"
         default: "no"
         required: false
+concurrency: {group: post, cancel-in-progress: false}
 permissions:
   contents: write
 jobs:
