@@ -1,601 +1,366 @@
 [
  {
-  "spec": "commons:File:James Taylor Auckland Museum and Wikimedia 2010-10-11 for Commons.webm",
-  "title": "James Taylor Auckland Museum and Wikimedia 2010-10-11 for Commons.webm",
-  "creator": "Tom Ackroyd",
+  "spec": "ia:CharlesDurfeeCabinetMaker/CharlesDurfeeCabinetMaker.mp4",
+  "title": "Charles Durfee Cabinet Maker",
+  "creator": "Woolwich Channel 12",
   "license": "CC0",
-  "minutes": 28,
-  "dir": "commons-file-james-taylor-auckland-museum-and-wikimedia-2010",
+  "minutes": 20,
+  "dir": "ia-charlesdurfeecabinetmaker-charlesdurfeecabinetmaker-mp4",
   "quotes": [
    {
-    "start": 599.0,
-    "end": 628.4,
-    "text": "And we also have online cenotaph, which stands material off. There's also websites like Sketchfab where we can chat 3D models and we're increasingly working with internet archive, particularly via the art biodiversity heritage library. One of the reasons for our collection partnerships as well as growing collection engagement and making it, making it, is around making it more easy for users to be able to find material without necessarily having to come to Auckland Museum.",
-    "crop_x": 0.21,
+    "start": 107.7,
+    "end": 126.2,
+    "text": "So you would guess ten years like that? Yes, anything made out of wood. That's very good, yes. So that's it in a nutshell. I've done a lot of different kinds of projects. As I said, stairs, boats, kitchen cabinets, mantel pieces. Oh, and do you make chairs or make furniture?",
+    "crop_x": 0.83,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 139.2,
+    "end": 165.4,
+    "text": "That's actually almost a sub-specialty for furniture making. Perhaps you could show us some of the tools used, some machines and some hands-on here in a few moments. Okay, well, I'll take you on a little shop tour. How would that be? Yeah. You know, what do we got here, Charlie? Well, this is my workbench. As ordinary as it looks, it's actually the most important part of the shop.",
+    "crop_x": 0.05,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 297.5,
+    "end": 326.5,
+    "text": "This is a jointer that's used for flattening and boards and straightening boards. It's one of the basic machines of woodworking. In the old days, they would do all this by hand, of course. And they'd have apprentices who could do it. Well, these are my apprentices now. They don't need to be fair, I guess. Do you have anybody helping you on here from time to time? Very, once in a long time ago, I have a big job. I will get somebody in to help. Usually, I'm on my own.",
+    "crop_x": 0.13,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 510.6,
+    "end": 539.6,
+    "text": "Now over behind you is something that people might not recognize. It's a mortising machine. This is actually cutting square holes. That's very interesting. Yes, it is interesting, but in woodworking a lot of joinery that I do is tenons, which are square pieces going into square holes. Then they lock together and fasten. That's one way of getting two pieces of wood together. This actually cuts the hole. It's a special-less machine.",
+    "crop_x": 0.54,
+    "hook_top": 686,
+    "face_frames": 2
+   },
+   {
+    "start": 592.8,
+    "end": 618.3,
+    "text": "That's very interesting. That's very typical of the kinds of things I do. Very traditional pattern. Any good-knowing window would recognize this kind of piece of furniture. It's a pretty beautiful thing. Okay, Charlie. Before you went through the round hole, now how do you make a square hole? Well, watch this. Okay. This is the mortising machine that we were looking at before.",
+    "crop_x": 1.0,
     "hook_top": 230,
     "face_frames": 2
    },
    {
-    "start": 838.2,
-    "end": 865.5,
-    "text": "Got a two or three hundred users of that already. So it's just a nice way, again, just another different way of getting collection material out to all sorts of different users. Another example here, so many of you probably have heard of the carried away, the bags exhibition that we held which closed, I think it was earlier this year. That was a massively popular exhibition featuring these incredible bags, basically, that were in the collection.",
-    "crop_x": 0.42,
+    "start": 644.0,
+    "end": 670.7,
+    "text": "So that's how it works. Well, okay. Well, here's an example of the kinds of things that I would do with that mortising machine. This is a sample, of course. It's the corner of a door. Here's the frame of the door and the panel. And of course it would be a large piece. And the panel usually floats free. That's a raised panel, flat on the backside.",
+    "crop_x": 0.73,
+    "hook_top": 889,
+    "face_frames": 2
+   },
+   {
+    "start": 799.3,
+    "end": 827.3,
+    "text": "This is a demonstration just to try it out. Can you see the dovetails? No. Yeah, at least here. Yeah. Well, the whole thing is called the dovetail. Yeah. Right. These are actually called the tails and these parts are called the pins. Okay. That's just some good technical woodworking talk for you. Well, yeah. They did not want to come up pat very well. No, they didn't. It shows you how well it's made. Well, of course, yeah. And of course, this time of year they're all swollen up. And moisture. That's right. That's right.",
+    "crop_x": 0.44,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 840.3,
+    "end": 868.8,
+    "text": "We all know about chairs falling apart and that's usually why. That's actually another reason that this is made with no glue. So these panels are just able to float inside the frame so that they can move on their own also. Wow. Another important design consideration. Isn't it interesting Pat? Yeah. Well, these are some of the things that I've made in the past.",
+    "crop_x": 0.11,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 865.8,
+    "end": 890.2,
+    "text": "Yeah. Well, these are some of the things that I've made in the past. They are pieces that I've just made for shows, mostly as a matter of fact. And they've stayed here to show the customers who've come. This is an adaptation of a Windsor chair. It's got a painted finish, milk paint. It's fairly slimmed down.",
+    "crop_x": 0.86,
+    "hook_top": 230,
+    "face_frames": 3
+   }
+  ]
+ },
+ {
+  "spec": "ia:MaineMadeAutomobiles/MaineMadeAutoPd.mp4",
+  "title": "Maine Made Automobiles",
+  "creator": "Richard Erwin",
+  "license": "CC0",
+  "minutes": 59,
+  "dir": "ia-mainemadeautomobiles-mainemadeautopd-mp4",
+  "quotes": [
+   {
+    "start": 60.0,
+    "end": 83.3,
+    "text": "I am doing a copy of the book, and it's an excellent history, very interesting to read, I'm sure. A lot of you are familiar with all of the hard work that he put into that, so we're very pleased to have such a learned neighbor here to talk to us tonight, and I'll turn the program over to him right now.",
+    "crop_x": 0.75,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 270.1,
+    "end": 294.3,
+    "text": "This is made of German silver, 1880 patent on how to steer a hostel's carriage, and is at the world's fair. This is at the main state museum now. I don't think the steering will hold up too much if you hit it very hard, but it's in a nice glass case up there. Everybody knows what a patent model is probably.",
+    "crop_x": 0.0,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 329.5,
+    "end": 349.7,
+    "text": "The ether is backed down to go back into the boiler again. Spoon brake in the rear wheel there, hospital or a mud get on it. You might not stop too good going downhill, but we had to try everything that they did, and I'm glad they did because we're trying a lot of different things.",
+    "crop_x": 0.93,
+    "hook_top": 900,
+    "face_frames": 2
+   }
+  ]
+ },
+ {
+  "spec": "ia:WoolwichMaineTownClock/WoolwichClock.mp4",
+  "title": "Woolwich Town Clock",
+  "creator": "Roger Baffer",
+  "license": "Public Domain",
+  "minutes": 29,
+  "dir": "ia-woolwichmainetownclock-woolwichclock-mp4",
+  "quotes": []
+ },
+ {
+  "spec": "ia:PreservingHorseDrawnVehicles/PreservingHorseDrawnCarriage.mp4",
+  "title": "Preserving Horse Drawn Vehicles",
+  "creator": "Richard Erwin,Patti Mikkelsen,Gary Harriman",
+  "license": "Public Domain",
+  "minutes": 7,
+  "dir": "ia-preservinghorsedrawnvehicles-preservinghorsedrawncarriage",
+  "quotes": []
+ },
+ {
+  "spec": "ia:PreservingHorseDrawnVehiclesPart3/PreservingHorseDrawnVehiclesPart3.mp4",
+  "title": "Preserving Horse Drawn Vehicles Part 3",
+  "creator": "Richard Erwin,Patti Mikkelsen,Gary Harriman",
+  "license": "Public Domain",
+  "minutes": 9,
+  "dir": "ia-preservinghorsedrawnvehiclespart3-preservinghorsedrawnveh",
+  "quotes": [
+   {
+    "start": 236.4,
+    "end": 265.6,
+    "text": "And so the hearse played a vital role. Maintenance of the hearse was taken care of by the town. And also the purchase of the hearse was taken care of by the town. By 1856, the population grows. And we decide we need a second hearse 22 years later. And the town purchases its second hearse. In 1878, the town purchased its third hearse.",
+    "crop_x": 0.52,
+    "hook_top": 230,
+    "face_frames": 2
+   },
+   {
+    "start": 397.9,
+    "end": 420.1,
+    "text": "So it remained in that condition until 1997 when Marjorie Mason's husband, Carl Mason, gave the Historical Society significant donation, which would allow us to restore the hearse and to purchase the new lamps that you see on the hearse today.",
+    "crop_x": 0.56,
+    "hook_top": 900,
+    "face_frames": 2
+   }
+  ]
+ },
+ {
+  "spec": "ia:PreservingHorseDrawnVehiclesPart2/PreservingHorseDrawnVehiclesPart2.mp4",
+  "title": "Preserving Horse Drawn Vehicles Part 2",
+  "creator": "Richard Erwin,Patti Mikkelsen,Gary Harriman",
+  "license": "Public Domain",
+  "minutes": 19,
+  "dir": "ia-preservinghorsedrawnvehiclespart2-preservinghorsedrawnveh",
+  "quotes": [
+   {
+    "start": 461.6,
+    "end": 488.6,
+    "text": "Carriages sometimes were left outdoors which tended to rot their wheels, rot their seats, rot all the leather and rust the metal. We are fortunate, we have some vehicles that are restored and we have some vehicles that are in our original condition which is interesting to see the original condition and also the restorations or the conservation of the vehicles.",
+    "crop_x": 0.78,
+    "hook_top": 618,
+    "face_frames": 2
+   },
+   {
+    "start": 603.0,
+    "end": 633.0,
+    "text": "And that's the way it's sprung. That and a fairly springy shafts. But there's no real springs in it. This would be that the doctors would go in. Anybody who had a farm that had a vehicle, a pleasure vehicle, this is what they would probably have driven to market or to see their friends. It will hold two people, not much in the way of luggage.",
+    "crop_x": 1.0,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 820.6,
+    "end": 847.6,
+    "text": "So it's really really much like a carriage on runners, but built to be that way. This is an interesting example of a very early sleigh. It's sometimes known as a bathtub sleigh, very close to the ground, heavy runners. And the inside of it is covered with a sort of felted material.",
+    "crop_x": 0.32,
+    "hook_top": 230,
+    "face_frames": 2
+   },
+   {
+    "start": 878.1,
+    "end": 903.5,
+    "text": "So we just put a tray in there to illustrate it. And you could have the children snuggling down at the front here. Often there would be a driver's seat across the middle and a couple of women sitting in the back. They were pretty snug. And it was used in the winter and then obviously put away.",
+    "crop_x": 1.0,
     "hook_top": 230,
     "face_frames": 2
    }
   ]
  },
  {
-  "spec": "ia:JuneBatemanBlackInterviewKunzFamilyBernIdahoAndTheKunzFamily/JuneBatemanBlackInterview1992.mp4",
-  "title": "June Bateman Black Interview About The Kunz Family Dairies, Williamsburg, Caribou County, Idaho and Bern, Idaho.",
-  "creator": "Bruce James Black and JoAnn Black Price",
-  "license": "CC0",
-  "minutes": 16,
-  "dir": "ia-junebatemanblackinterviewkunzfamilybernidahoandthekunzfam",
+  "spec": "ia:BartlettAdamsStoneCutter/BartlettAdamsArchive.mp4",
+  "title": "Bartlett Adams: Stone Cutter",
+  "creator": "Patti Mikkelsen, Richard Erwin",
+  "license": "Public Domain",
+  "minutes": 59,
+  "dir": "ia-bartlettadamsstonecutter-bartlettadamsarchive-mp4",
   "quotes": [
    {
-    "start": 70.9,
-    "end": 89.3,
-    "text": "Bern was irrelevant and so I grew up with people caring about me and interested in I see the family and we had lots of family get together so it was always fun.",
-    "crop_x": 0.42,
+    "start": 148.7,
+    "end": 174.8,
+    "text": "I'd love to have you join us. So Eastern Cemetery, which is city owned by Portland, active from the mid-1600s to mid-1800s, it's a six acre property. Our earliest settlers and many prominent locals are buried there. There's about 2,000 grave markers that survive in a very wide range of conditions, and as I mentioned, we do tours of the cemetery.",
+    "crop_x": 0.68,
     "hook_top": 900,
     "face_frames": 2
    },
    {
-    "start": 135.0,
-    "end": 164.6,
-    "text": "America was there. Now, what did you remember about the dairies? Oh, I remember the Andrew grandma. Girl, that's Andrew. Andrew. Oh, hello Andrew. Well, how are you? Is that her favorite? Things you did at the dairy? Yes, all my cousins were there.",
-    "crop_x": 0.47,
+    "start": 174.8,
+    "end": 204.8,
+    "text": "I joined the group about a year ago and was interested to know a little bit about who carved the stones. Spirits Alive, we're in the process right now of a comprehensive survey of the grounds which has really learned about the health of all the stones there. What's the age? What does it say? What's the carving? Where are they located? That's the third survey that's been done. It's taken us a few years, and we're still in the process, we're getting photographs of them all as well.",
+    "crop_x": 0.4,
     "hook_top": 900,
-    "face_frames": 3
+    "face_frames": 2
    },
    {
-    "start": 299.0,
-    "end": 326.9,
-    "text": "Yes, I love my father very much. She was very good to us little children. I always think that if you have new father, it's like my father's all I can do, it's good to have new children. Now what were you just, you were saying you enjoyed?",
-    "crop_x": 0.51,
+    "start": 204.8,
+    "end": 231.1,
+    "text": "But back in the late 1800s and then 100 years later, in the late 1975 approximately, complete surveys have been done of the grounds where people went in and kind of identified the burial plots and what stone was where. So we kind of know who's buried where in the cemetery, but no one's really ever looked at who carved the stones. That's really kind of a new wrinkle to this.",
+    "crop_x": 0.52,
     "hook_top": 900,
-    "face_frames": 3
+    "face_frames": 2
    },
    {
-    "start": 326.9,
-    "end": 354.5,
-    "text": "Oh, we love Tiko's swimming book. Neil's swimming book. This is just her life. I can't do it. Oh, don't worry about it. We can't do it. We can't do it all the time. Grab those bathing suits with dresses. Whatever they have to put on it, we get both of them. We have a lot of splashing each other and we have to keep them together and that's only what's fun.",
-    "crop_x": 0.37,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 354.5,
-    "end": 380.5,
-    "text": "Because we had so many dark cousins there, but it was fun. Now what did they raise? Can you tell us a little bit about what they did to make a living there at the ground? Summertime. My grandpa that would get the cat back and get their toys.",
-    "crop_x": 0.43,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 380.5,
-    "end": 407.7,
-    "text": "And they would take these two children's creams since they raised their auntie the jerry. And they would have this house night and morning and they'd see and then in the fall and they went back and took these cattle. They brought cheese to the people and the cows. So they then they'd sell out of the market.",
-    "crop_x": 0.51,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 407.7,
-    "end": 435.7,
-    "text": "And then they would sell their cheese and they'd talk about it later. But for the people it had to terminate them. That's the neighborhood. They called them their cows during the summertime. Grandpa and Grandma. They fed them. They fed them. And they took care of them for those three months.",
-    "crop_x": 0.53,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 435.7,
-    "end": 465.7,
-    "text": "And then the cheese they ate. They saw that the people had cows. And then they sold the other cheese. Do you remember any humorous times there at the Darris? Some real fun experiences? Well, it was just a picnic every day that we were there for us.",
-    "crop_x": 0.61,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 465.7,
-    "end": 490.7,
-    "text": "Our parents were but the children. We had good times. Grandpa would pitch up a team of horses to a wagon. All the cows would climb in the wagon. And we'd go up to the Quakeness. We had a good time. We had some gold swimming and gold swimming.",
-    "crop_x": 0.47,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 490.7,
-    "end": 518.7,
-    "text": "Or we'd just have fun, like kids do, play games. How long did it take you to get from Salt Lake up to the burn when you're traveling? It took us quite a while. What would be the 1920s or? We had a little board.",
-    "crop_x": 0.48,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 518.7,
-    "end": 546.7,
-    "text": "We used to go in. And then in later years, Charlie Stanford would run up to the Darris with supplies. And he had a truck. And he would call my mother and tell us to be ready. And we went to be ready and we'd get over about four o'clock in the morning. And then we'd come and pick us up in that truck. And away we'd go up to the Darris. You'd almost anything to get there.",
-    "crop_x": 0.48,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 544.7,
-    "end": 570.7,
-    "text": "You'd almost anything to get there. Now did you have any schools or anything here? No. It was just summer. It was summer. But we've got to weigh in. So I don't want you to make it. Grandpa would hitch up a few horses in the wagon and one of the older cousins would drive or walk or maybe on the last round show.",
-    "crop_x": 0.43,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 570.7,
-    "end": 595.7,
-    "text": "And we'd all get in the wagon and go get pick up the mail. Grandpa would weigh in. Which was a few miles. Did you go to Lava Hot Springs and all that? Not Lava Hot. Excuse me. The soda springs. Yes. Yes.",
-    "crop_x": 0.44,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 595.7,
-    "end": 625.7,
-    "text": "And they had rodeos at soda springs and Grandpa used to take some of us kids to the rodeo. And when we were older, he could manage this. And he'd take us to the rodeos and we had to get to work. Can you remember anything that your grandma did that was special? Oh yes. Many things. She was kind of chasing on this road for a grandpa. And she...",
-    "crop_x": 0.46,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 622.7,
-    "end": 651.7,
-    "text": "And she... She went to make a hard shift. But always, she had lots of food on the table for everyone. And she'd feed anyone that came. There were a lot of cheap herders up in the mountains and they would always come down for a good break. That's pretty great. Did you have some Native Americans that come over there? Yes. I was coming through.",
-    "crop_x": 0.53,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 647.7,
-    "end": 677.7,
-    "text": "Yes. I was coming through. And we were... Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? Don't you? No. One Indian family came by and they were in a white top buggy and they had the coolest herd of kids. They stopped to talk, you know, and they knew why they stopped because they wanted cheese.",
-    "crop_x": 0.48,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 677.7,
-    "end": 706.7,
-    "text": "They'd make delicious cheese. You know, they'd want some cheese and before they got the cheese at Merle and their glibby, they would give a question about their names. They got to know about them and I remember I was standing by it maybe one time and she was asking all these questions. At least Indians said to her them. They stopped too much.",
-    "crop_x": 0.53,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 703.7,
-    "end": 733.7,
-    "text": "They stopped too much. And drove off. So now they had it. What did it look like in the home there on the dairies? Well, it was just a little log house. It was a two-room log house but it housed many people. It was grandpa and grandma's bedroom and then the big kitchen.",
-    "crop_x": 0.54,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 729.7,
-    "end": 758.7,
-    "text": "It was grandpa and grandma's bedroom and then the big kitchen. And then there was little homes. And Shelby had a home and then Libby had a home. And then the log house, you know. And then when we saw it there, we'd sleep and she'd dance. Would you guys be careful? Your uncle George? Uncle George was a half-brother of my grandpa.",
+    "start": 231.7,
+    "end": 253.6,
+    "text": "When I joined the organization, in published works, we only knew about 35 stones in Eastern Cemetery that have been carved by Bartlett Adams, who we'll learn in a moment, our resident stone cutter. And as I sort of looked at those stones and I said, well, wait a minute, I've seen that design down another row, I know there's more than 35.",
     "crop_x": 0.5,
     "hook_top": 900,
-    "face_frames": 3
+    "face_frames": 2
    },
    {
-    "start": 754.7,
-    "end": 782.7,
-    "text": "Uncle George was a half-brother of my grandpa. And so I didn't really know him until later. Now do you remember much about Aunt Sylvie? Oh yes. Yes, I used to love to go to Aunt Shelby's place. I would charge children and seal and go in the house. And the out front. She was going in the grass.",
+    "start": 309.3,
+    "end": 335.7,
+    "text": "So to find one, you really have to dig unless it's a stone that's been uprooted. Few and far between, it's not a common practice for a Carver to sign their work. The third way to do this is to look at the stones that have already been attributed by somebody who's smarter than me and who knows what they're talking about and has figured it all out. So that's partly what I've done is looked at the work of people before me. But what I did in Eastern Cemetery was look at some of the common designs.",
+    "crop_x": 0.56,
+    "hook_top": 877,
+    "face_frames": 2
+   },
+   {
+    "start": 362.1,
+    "end": 391.9,
+    "text": "And then I would take pictures of any of the stones that I had a feeling were barlets or from his shop to bring home and then study at home. And the results of that work was I was able to bounce the number of stones in the Eastern Cemetery from 35 to almost 700. So it's really much more reflective of this being the guy that was the resident stone card for Portland.",
     "crop_x": 0.44,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 443.0,
+    "end": 471.0,
+    "text": "And eventually some of those yards would then become the town graveyard as they turned the land over. And if you think about it, it makes a lot of sense. The settlers had enough challenges with Indians in their zone, conflict there, trying to just farm the land and settle the land. So finding a carved gravestone was not a priority. And more often in the earliest days, what you saw was something homemade like this where somebody has basically taken a field stone and scratched the person's name onto the stone.",
+    "crop_x": 0.4,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 499.1,
+    "end": 522.4,
+    "text": "That's really what it's about. It's pretty plain when you see it. These are all typical, small, very thick slate stones. They have the art shoulders and highly decorated borders. And we were talking, I was talking to you about this in Boston. If you go to Boston in Quincy, the early cemeteries, they are loaded with these. It's almost all you see down there.",
+    "crop_x": 0.85,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 557.2,
+    "end": 585.5,
+    "text": "The design of these stones are still slate. They're usually larger and thinner material. The early ones are really thick. These ones are thinner. The shoulders are now squared off as opposed to being rounded as you saw in the last slide. And again, the symbolism is a reflection of what was changing in the community. They're thinking. Also in the same time frame, we have what we call portrait stones. These are really rare. So they're far less common.",
+    "crop_x": 0.49,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 780.7,
-    "end": 810.7,
-    "text": "She was going in the grass. Now did Myrtle, did she? So she had the mail. She had the U.S. Postal Service. Wait, why don't you go back with a lot of water, too? And later nears it. Grandma! She had a lot of that. And made sure of the... Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandma, can we please? Grandpa? How about Grandpa?",
+    "start": 582.4,
+    "end": 608.2,
+    "text": "These are really rare. So they're far less common. This is a portrait stone that was cut by Bartlett Adams. It's in Stroudwater, so part of Portland, for Rebecca Lewis. That's a backdated stone from 1785. But it's to symbolize the person. Sometimes it may actually look like the person. If the carver knew the person, they could make a design that was similar to that person.",
+    "crop_x": 0.22,
+    "hook_top": 806,
+    "face_frames": 2
+   },
+   {
+    "start": 608.2,
+    "end": 634.5,
+    "text": "But more often than not, when you see portrait stones from a certain carver, they look the same. They're full body, but they have a really similar look. So it's probably not a likeness of the actual person. But it's just an interesting looking design. So then we jump to the 1800s, which is the urns and willows phases. Much more architectural. I mean, it's beautiful design, but really a reflection of the architecture of the time.",
+    "crop_x": 0.27,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 644.1,
+    "end": 671.4,
+    "text": "It's more the remembrance of the person who has passed. If you look closely at some of these urns and willows, when next time you walk around in one of the early cemeteries, look for the broken branch, because almost all of the carvers would break a branch, which is to symbolize a life cut short. And marble, limestone, and sandstone also come into play in the 1800s.",
+    "crop_x": 0.71,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 671.4,
+    "end": 693.7,
+    "text": "Much easier to carve the material is much softer. So the stone cutters started to prefer this material because they could carve it more quickly and easily. But unfortunately, much more susceptible to weathering. So if you go into an early cemetery, a lot of times what you see is a mix of slate and marble. And although the slate stones are older, they're in much better shape. The marble has just been deteriorating.",
+    "crop_x": 0.46,
+    "hook_top": 867,
+    "face_frames": 3
+   },
+   {
+    "start": 702.6,
+    "end": 726.3,
+    "text": "I bet it's the salt air closer to the ocean because they're really in tough shape there and some of the ones here in pretty good shape. And doing surveys throughout the county have found some marble stones that are in really good shape away from the ocean. So the slate phase sort of comes to an end in the 1800s and is then replaced by granite which is used today, of course, and those are machine cut stones.",
+    "crop_x": 0.29,
+    "hook_top": 900,
+    "face_frames": 3
+   },
+   {
+    "start": 845.3,
+    "end": 870.6,
+    "text": "I actually got down on my hands and knees and dug a little bit because I could see the burial line on the stone. I knew if there was a signature, it was going to be close. And I found it. This time he signed this one, Bee Adams, Fesset, which is Latin for my work, or, yeah, I made this right exactly. His productivity as a journeyman was about 250 stones that we know of in Massachusetts, excuse me. And that puts it about one a week.",
+    "crop_x": 0.66,
+    "hook_top": 900,
+    "face_frames": 2
+   },
+   {
+    "start": 983.6,
+    "end": 1005.6,
+    "text": "And when you think about it, and if I find one someday, I'll be totally psyched, but I don't think he did. And if you think about it, it makes sense. He's not in competition with any other journeymen or apprentices in Massachusetts. He had all these other guys in competition. He shows up only guy in town. He can just cut stones, excuse me, cut stones, and he's fine. He stopped using sculptor in his ads as well.",
+    "crop_x": 0.45,
+    "hook_top": 867,
+    "face_frames": 2
+   },
+   {
+    "start": 1013.7,
+    "end": 1040.8,
+    "text": "And he offered more simplified designs. And I think that's a product of the demand of the market. There were so many people that he was serving who had people had passed away in the last ten years that didn't have a stone in the cemetery. They could now go to him and say, can you cut a stone for somebody that passed away? And the evidence of that is there's a lot of backdated stones at Eastern Cemetery that he did. So from 1790 to 1800, for example, there's a lot of them.",
+    "crop_x": 0.37,
+    "hook_top": 895,
+    "face_frames": 3
+   },
+   {
+    "start": 1040.8,
+    "end": 1069.6,
+    "text": "And it's all backdated from when he arrived in 1800. And he offered simplified designs basically because he needed to pump stones out. He was cutting stones quick. And so instead of these ornate things, he used simplified designs. This is the kind of work he was doing as a journeyman in Massachusetts. Look at the scrolling, and this is all hand-cut and carved. You can see all the intricate work. More typical for when he arrived in Portland, a very simple stone with a nice little design.",
     "crop_x": 0.45,
     "hook_top": 900,
     "face_frames": 3
    },
    {
-    "start": 806.7,
-    "end": 834.7,
-    "text": "Grandpa? How about Grandpa? He had a lot of water. I heard he was kind of a homey of half. He took... Grandpa was young, and he could we use it? And at the dairy's. A horse in the human. His foot was caught in his dirt. And the horse was...",
-    "crop_x": 0.65,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 831.7,
-    "end": 854.3,
-    "text": "And the horse was... the hook struck his back and so all of a sudden he was happy and he always went to Grandpa for sound advice.",
-    "crop_x": 0.65,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 897.6,
-    "end": 907.6,
-    "text": "What are some of your favorite memories of arriving there at the dairies? Yeah, I guess it's touching me.",
-    "crop_x": 0.44,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 930.7,
-    "end": 949.6,
-    "text": "We were that happy together because when we got there, they just had lots of love to the children, their grandchildren, they showed it to their students. Grandma always had a bunch of good friends that were happy.",
-    "crop_x": 0.52,
-    "hook_top": 230,
-    "face_frames": 3
-   }
-  ]
- },
- {
-  "spec": "ia:ArtConservation_201305/Art Conservation.mp4",
-  "title": "A Talk by Nina Roth-Wells, Painting Conservator",
-  "creator": "Bob MacGregor and Patti Mikkelson",
-  "license": "Public Domain",
-  "minutes": 37,
-  "dir": "ia-artconservation-201305-art-conservation-mp4",
-  "quotes": [
-   {
-    "start": 423.2,
-    "end": 452.2,
-    "text": "I'm finding people raising their hands and kind of having this be more of a conversation than a lecture if you want to do that. So I'm going to pass the picture around. I'm also going to talk a little bit about the profession of art conservation. And then I'm going to talk about what I did here, and then I'll take questions. So I'll start this over here. I'm just going to show you real quick what this has. So this is what it looked like before, and the cleaning test that I did on that first day is visible.",
-    "crop_x": 0.55,
-    "hook_top": 900,
-    "face_frames": 2
-   },
-   {
-    "start": 565.2,
-    "end": 593.2,
-    "text": "I'm also concerned with using chemicals that won't harm the original in any way. And I'm also concerned with treating the structure and sort of treating the whole piece as important. So it's more obvious with something like a vehicle where the structure is also a major part of the piece. With a painting or a wall painting, you have to treat the canvas and the wall and the stretcher and the frame and not just the paint layers.",
-    "crop_x": 0.47,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 593.2,
-    "end": 619.2,
-    "text": "So it's a very involved process. So there's a lot of training and a lot of chemistry involved in material science. And one of the other things that's very important to me as a conservator is that if I add any material to an original work of art, it has to be what's called reversible, which means you can take it off without harming the original.",
-    "crop_x": 0.42,
-    "hook_top": 900,
-    "face_frames": 3
-   },
-   {
-    "start": 619.2,
-    "end": 648.2,
-    "text": "So I did apply a light varnish to this painting. The varnish I used, you can take off with mineral spirits and it won't harm the original paint at all. So that's another part of conservation that's very important. So when I first got here, the painting looked like, I don't know where the picture is, but it was really, it was really looked like a brown circle.",
-    "crop_x": 0.48,
-    "hook_top": 900,
-    "face_frames": 2
-   },
-   {
-    "start": 760.2,
-    "end": 767.2,
-    "text": "Our object was just to brighten it up a little bit so we could see the image of the painting, but not restore the slae.",
-    "crop_x": 0.34,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 831.2,
-    "end": 852.2,
-    "text": "So the first part of the cleaning was to take off the grime layer, and the grime is just the dirt, and because this was an object that was used and hasn't just hung on the wall for the last 200 years, or 150 years, it had a little bit more grime on it than your average painting.",
-    "crop_x": 0.24,
-    "hook_top": 900,
-    "face_frames": 2
-   }
-  ]
- },
- {
-  "spec": "ia:how-to-wash-your-bicycle/How To Wash Your Bicycle.mp4",
-  "title": "How To Wash Your Bicycle- Bosque Mobile Bicycle Repair",
-  "creator": "Francisco Elvis Soto",
-  "license": "Public Domain",
-  "minutes": 49,
-  "dir": "ia-how-to-wash-your-bicycle-how-to-wash-your-bicycle-mp4",
-  "quotes": []
- },
- {
-  "spec": "ia:brother-computerized-sewing-machine-instructional-video-2015-brother-dvd-video/XG08310012.mp4",
-  "title": "Brother Computerized Sewing Machine Instructional Video (DVD) (PAL)",
-  "creator": "Brother Industries, Ltd.",
-  "license": "CC0",
-  "minutes": 25,
-  "dir": "ia-brother-computerized-sewing-machine-instructional-video-2",
-  "quotes": []
- },
- {
-  "spec": "ia:how-to-carve-a-diy-wooden-crochet-hook-from-invasive-species/How to carve a DIY wooden crochet hook (from invasive species!).mp4",
-  "title": "How To Carve A DIY Wooden Crochet Hook (from Invasive Species!)",
-  "creator": "Tinyel",
-  "license": "Public Domain",
-  "minutes": 18,
-  "dir": "ia-how-to-carve-a-diy-wooden-crochet-hook-from-invasive-spec",
-  "quotes": []
- },
- {
-  "spec": "ia:how-to-make-your-own-crochet-hook-tutorials/01 instructions and what you need to carve your own crochet hook .mp4",
-  "title": "How to make your own crochet hook tutorials",
-  "creator": "Tinyel",
-  "license": "Public Domain",
-  "minutes": 13,
-  "dir": "ia-how-to-make-your-own-crochet-hook-tutorials-01-instructio",
-  "quotes": []
- },
- {
-  "spec": "ia:the-leo-frank-case-the-lynching-of-a-guilty-man-part-23_202212/SnapSave.io-The Leo Frank Case_ The Lynching of a Guilty Man Part 23-(1080p).ia.mp4",
-  "title": "The Leo Frank Case The Lynching Of A Guilty Man Part 23",
-  "creator": "Philip Saint Raymond",
-  "license": "Public Domain",
-  "minutes": 32,
-  "dir": "ia-the-leo-frank-case-the-lynching-of-a-guilty-man-part-23-2",
-  "quotes": [
-   {
-    "start": 763.4,
-    "end": 774.9,
-    "text": "Saturday night. She said he was drunk and wouldn't let her sleep with him and she said she slept on the floor on the rug by the bed because Mr. Frank was drinking. Miss Lucille said Sunday that Mr.",
+    "start": 1084.1,
+    "end": 1113.7,
+    "text": "And you can see he poured his heart and soul into this carving, which includes a family crest. Very detailed. Even the stone design is, you know, quite nice. It could be his finest work. I mean, it's sad because it's his, you know, it's his son. And he had to cut the stone for his own child who was just six months old. But, you know, not typical for his time frame. He was doing very simple designs, and this one really stands out. This is at Eastern Cemetery, and you can see that today if you come visit us.",
     "crop_x": 1.0,
     "hook_top": 900,
     "face_frames": 2
    }
   ]
- },
- {
-  "spec": "ia:the-leo-frank-case-the-lynching-of-a-guilty-man-part-21_202212/SnapSave.io-The Leo Frank Case_ The Lynching of a Guilty Man Part 21-(1080p).ia.mp4",
-  "title": "The Leo Frank Case The Lynching Of A Guilty Man Part 21",
-  "creator": "Philip Saint Raymond",
-  "license": "Public Domain",
-  "minutes": 36,
-  "dir": "ia-the-leo-frank-case-the-lynching-of-a-guilty-man-part-21-2",
-  "quotes": [
-   {
-    "start": 63.4,
-    "end": 83.2,
-    "text": "Then he reached over and got another piece of paper, a green piece, and told me what to write.\" End quote. The prosecution successfully argued that Frank waited in the factory in vain for Conley to return to help him burn the body, leaving Mary Fagan's remains for Newt Lee to discover.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 96.6,
-    "end": 118.8,
-    "text": "According to the Frank defense, the notes were written by an, quote, ignorant savage, end quote, who was, quote, besotted with liquor, end quote. But the formation of the letters and the uncannily accurate positioning of the words on each line would have been an impossible task for someone, anyone, in that state of intoxication.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 134.2,
-    "end": 151.8,
-    "text": "None of these characteristics are seen in the questioned handwriting. There are no indications of the possible effects of alcohol on the writer of the questioned notes. However, it must be noted that some writers can produce steady handwriting while under the influence of alcohol, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 179.7,
-    "end": 209.1,
-    "text": "Frank, on the other hand, was seen by as many as a dozen people, and he was the last person to see Mary Fagan. In fact, he was the only person on that day to have spent nearly all his time on the very floor of Mary's destination, where the blood and hair evidence was found. If anybody needed notes, it was Leo Frank. One can easily imagine Frank's distress once he realized that Conley was not going to return to help him burn the body.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 210.2,
-    "end": 226.4,
-    "text": "In all likelihood, Frank rewrote the notes to his liking and entered the basement with the intention of placing a note next to the body. In the dingy basement, lit by only a gas jet, Frank probably unintentionally left an extra note.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 250.4,
-    "end": 272.8,
-    "text": "Frank, not Conley, would have instinctually seen writing as having the ability to make sense of a frantic situation. The notes describe a specific person, night watchman, neutly. A long, tall, black Negro did this, end quote, end quote, the night watch, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 312.8,
-    "end": 333.9,
-    "text": "Frank asked, quote, what's the trouble? Has there been a fire? End quote. This query indicates perhaps what Frank was hoping for and expecting, that Conley had indeed returned to burn Mary Fagan's body. According to Conley, Frank told him that he would be able to gain access to the basement when he returned.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 364.5,
-    "end": 386.2,
-    "text": "He, according to Steve Ony, quote, \"'had grown up with southern blacks \"'and was a student of their expressions and folklore.\" End quote. This is a generous assignment of authority given that in the south, quote, growing up with end quote, the ubiquitous southern blacks only meant that one had maids and servants.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 396.1,
-    "end": 420.2,
-    "text": "Yet this status alone uniquely qualified Alexander. In Ony's view, as the Frank team's expert forensic folklorist concerning all things, quote, Negro, end quote. The issue requiring Alexander's particular racial, quote, expertise, end quote, was the phrase, quote, night witch, end quote, in one of the notes.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 433.1,
-    "end": 461.2,
-    "text": "And that is how the notes were at first interpreted. Investigating Officer L.S. Dobbs reported, quote, I was reading one of the notes to Lee with the following words. A tall black Negro did this. He will try to lay it on the night. And when I got to the word night, Lee says, that means the night watchman. I had just said the night, and he said, that means the night watchman, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 462.8,
-    "end": 484.6,
-    "text": "But Negro specialist Alexander overruled an actual Negro, and insisted that, quote, night witch, end quote, was not really referring to the, quote, night watch, end quote, at all, but to an actual witch in, quote, Negro superstition, end quote, somewhat akin to the universally feared boogeyman.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 504.5,
-    "end": 534.1,
-    "text": "Though Oni, in 2003, appears to have accepted the logic of that argument, there are real flaws in Alexander's theory. When Conley was asked by investigators to write the term, quote, night watch, end quote, he wrote, quote, night witch, end quote, the same misspelling as in the notes. Alexander's assertion that Leo Frank was ignorant of blacks and their culture ignores his family's a long time employment of black servants.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 578.7,
-    "end": 606.7,
-    "text": "The idea that Frank would be unfamiliar with black vernacular or folkways is incompatible with his known life experiences. Add to that the fact that common southern culture, in the form of books, newspapers, plays, music, et cetera, contained the racialized tales of the Uncle Remus variety, including blackface minstrelcy and severe mockery of quote, Negro dialect, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 648.2,
-    "end": 668.2,
-    "text": "Newt quote, Lee was not allowed to sleep, and you know what that means to a Negro. No sooner would he curl up on his bunk to dream of yellow-legged chickens, watermelons, and the fresh air of liberty, then along would come black and storms or some other member of the detective force to harass him with questions.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 769.5,
-    "end": 797.4,
-    "text": "Rastis quote, wafoe, yo, ejaculate yourself to me in dat onary manner end quote. Cicero quote, wafoe, nigga, who do yo, calculate yo is end quote. Rastis quote, yo, nigga, ma family in quality folks and I'm a person of rank end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 798.9,
-    "end": 821.7,
-    "text": "Cicero quote, huh, I'll have yo trifling rastis to know that I'm a ranker than you is end quote. And this titled, good enough, mose quote. That's a pretty shirt you has on rastis. How many yards does it take for one of them shirts end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 937.0,
-    "end": 958.3,
-    "text": "Conclusive evidence was presented at the time of the trial that the company notepads were never in the basement and that the numerical sequence was not only misrepresented but also forged. Henry Alexander had actually altered the notepad number on the photocopy to fit his theory though he never faced the serious charge of tampering with evidence.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1023.7,
-    "end": 1047.4,
-    "text": "The wording was intended to appear as if the dying girl herself was writing to her mother and fingering her assailant, the Black Knight Watchmen. But the barely literate scribbling Melnick says was in quote, a kind of minstrel show version of African American speech, end quote. Which clashed irreconcilably with its rather sophisticated intent.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1062.3,
-    "end": 1083.8,
-    "text": "The phrase quote, that long tall Black Negro did by his self end quote shows that the author intended to limit culpability for the crime to a single quote Negro end quote. The term quote, I went to make water end quote. A folk expression meaning to urinate points to a specific location where the assault occurred.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1149.0,
-    "end": 1175.2,
-    "text": "For example, as Conley is writing the notes, he says he is unaware of their actual purpose. One of the notes appears to be addressed to the victim's mother with these words. Quote, ma'am, that Negro higher down here did this. End quote. According to Conley, Frank told him that the notes were intended for his, Frank's mother. Quote, you are a good boy.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1175.2,
-    "end": 1204.8,
-    "text": "I am going to send these notes to my mother in Brooklyn, New York, who was rich and who will probably send you something. End quote. As the journal recorded it, quote, Frank left him with the impression that an easy job with good pay awaited him with Mrs. Frank Sr. in Brooklyn, end quote. When recalling his role in writing the notes, Conley insisted one of them began with quote, dear mother, end quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1204.8,
-    "end": 1233.4,
-    "text": "A Georgian reporter probed deeper into Conley's story. Quote. Didn't it strike you that long, tall, black Negro would be taken to mean you? End quote. Quote, yes, sir, end quote. Said Conley, readily. Quote, it did and I told Mr. Frank so. I said, look here, Mr. Frank, they're going to think that's me. But Mr. Frank said he just wanted it to send to his mother.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1230.6,
-    "end": 1252.5,
-    "text": "But Mr. Frank said he just wanted it to send to his mother. So his mother wouldn't think he'd done it. And he told me he had powerful, wealthy folks in Brooklyn. That was the first time I ever heard he had rich folks up north at all. I thought they all lived here. So I wrote what he told me. End quote. Further analysis of the notes.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 2
-   },
-   {
-    "start": 1309.6,
-    "end": 1335.6,
-    "text": "The noted journalist, editor and literary critic of the New York Herald Tribune, Arthur Burton Rasko, adds another layer of intrigue quote. To me, the notes do not have the ring of authenticity either as notes written by Mary Fagan or as composed by Conley or as dictated to him by Frank. The illiteracy of them is not consistent.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1335.6,
-    "end": 1361.9,
-    "text": "Words like mama, right, watch, and himself are misspelled, but the other words are spelled correctly. Hired is written higher whereas laid, if that is the word, is correctly used and spelled. Did appears where the incorrect done would appear more likely. The use of the word Negro is an anomaly. Lower class Negroes in the south do not use it.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1361.9,
-    "end": 1390.2,
-    "text": "They use the word nigga, especially in designating a Negro they wish to condemn and in spelling the word would use some approximation of the way they pronounce it. Who then wrote the notes? Whoever wrote them, I think, achieved a very clumsy attempt to fake illiteracy. Why? Because if the body was to be burned by Conley, according to plan, as Conley testified, there was no point in writing the notes.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1390.2,
-    "end": 1413.9,
-    "text": "If the end quote, body quote, was to be destroyed by cremation in the furnace, there was no reason for leaving any evidence of any kind, including a phony description of the slayer. But if Conley had failed to return after lunch as he had promised to do, there was reason for Frank to leave such notes. Time was pressing.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1432.0,
-    "end": 1461.3,
-    "text": "Imperfectly simulating what he believes is a quote, niggery, end quote, style of writing, as it was later described by one of Frank's supporters. And Leo Frank continued to drop clues leading right back to himself. In his own trial statement, he described the physical appearance of the original notes as he held them in his hand. Quote, now, both of those notes were written as though they had been written through a piece of carbon paper. End quote.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   },
-   {
-    "start": 1459.7,
-    "end": 1477.9,
-    "text": "End quote. If anyone knows the look and appearance of carbon copies, it is someone who manages a pencil factory and whose very livelihood depends on the writing quality of its only product. Indeed, Frank's observation on that score would have to be considered expert testimony.",
-    "crop_x": 1.0,
-    "hook_top": 230,
-    "face_frames": 3
-   }
-  ]
- },
- {
-  "spec": "ia:otawara-s-audacious-cinematic-dream-rekindling-film-in-a-town/Ōtawara_s_Audacious_Cinematic_Dream__Rekindling_Film_in_a_Town_.mp4",
-  "title": "Ōtawara S Audacious Cinematic Dream Rekindling Film In A Town",
-  "creator": "Jeffrey A Brick",
-  "license": "Public Domain",
-  "minutes": 34,
-  "dir": "ia-otawara-s-audacious-cinematic-dream-rekindling-film-in-a-",
-  "quotes": []
  }
 ]

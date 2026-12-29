@@ -1,0 +1,26 @@
+[
+ {
+  "start": 60.0,
+  "end": 83.3,
+  "text": "I am doing a copy of the book, and it's an excellent history, very interesting to read, I'm sure. A lot of you are familiar with all of the hard work that he put into that, so we're very pleased to have such a learned neighbor here to talk to us tonight, and I'll turn the program over to him right now.",
+  "crop_x": 0.75,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 270.1,
+  "end": 294.3,
+  "text": "This is made of German silver, 1880 patent on how to steer a hostel's carriage, and is at the world's fair. This is at the main state museum now. I don't think the steering will hold up too much if you hit it very hard, but it's in a nice glass case up there. Everybody knows what a patent model is probably.",
+  "crop_x": 0.0,
+  "hook_top": 900,
+  "face_frames": 3
+ },
+ {
+  "start": 329.5,
+  "end": 349.7,
+  "text": "The ether is backed down to go back into the boiler again. Spoon brake in the rear wheel there, hospital or a mud get on it. You might not stop too good going downhill, but we had to try everything that they did, and I'm glad they did because we're trying a lot of different things.",
+  "crop_x": 0.93,
+  "hook_top": 900,
+  "face_frames": 2
+ }
+]
