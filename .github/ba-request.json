@@ -1,43 +1,18 @@
 {
- "mode": "build",
- "builds": [
-  {
-   "style": "showcase",
-   "out": "videos/showcase",
-   "strict": false,
-   "name": "sc-17-conservator",
-   "source": "ia:ArtConservation_201305/Art Conservation.mp4",
-   "credit": "Bob MacGregor and Patti Mikkelson",
-   "kind": "talk",
-   "crop_x": 0.42,
-   "hook_top": 230,
-   "moments": [
-    {
-     "label": "The whole piece",
-     "hook": "Treat the whole object, not just the paint",
-     "clip_start": 565.2,
-     "clip_end": 593.2,
-     "lead": 2.0
-    },
-    {
-     "label": "Reversible",
-     "hook": "Every repair has to come off again",
-     "clip_start": 593.2,
-     "clip_end": 619.2,
-     "feature": true,
-     "start_text": "So it's a very",
-     "end_after": "harming the original",
-     "min_s": 6,
-     "max_s": 30
-    },
-    {
-     "label": "Step one",
-     "hook": "First job: lift 150 years of grime",
-     "clip_start": 831.2,
-     "clip_end": 852.2,
-     "lead": 2.0
-    }
-   ]
-  }
- ]
+ "mode": "scout",
+ "loose": true,
+ "quote_min_s": 6,
+ "quote_max_s": 30,
+ "min_minutes": 5,
+ "max": 7,
+ "rows": 10,
+ "inspect": 7,
+ "transcribe_from_minute": 1,
+ "transcribe_minutes": 25,
+ "max_quotes": 30,
+ "terms": [],
+ "ia_queries": [
+  "identifier:(CharlesDurfeeCabinetMaker OR MaineMadeAutomobiles OR WoolwichMaineTownClock OR PreservingHorseDrawnVehicles OR PreservingHorseDrawnVehiclesPart2 OR PreservingHorseDrawnVehiclesPart3 OR BartlettAdamsStoneCutter)"
+ ],
+ "skip": []
 }
