@@ -182,5 +182,13 @@
    "tiktok: scheduled 2026-12-30T00:37:00.000Z",
    "instagram: scheduled 2026-12-30T00:37:00.000Z"
   ]
+ },
+ "sc-22-bathtub-sleigh": {
+  "date": "2026-12-30",
+  "results": [
+   "youtube: ERROR Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+   "tiktok: scheduled 2026-12-31T00:37:00.000Z",
+   "instagram: scheduled 2026-12-31T00:37:00.000Z"
+  ]
  }
 }
